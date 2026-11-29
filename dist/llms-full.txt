@@ -2,7 +2,7 @@
 
 Everything below is published at https://daviana.app and may be quoted with attribution to Daviana.
 
-Last updated: 2026-11-26. Contents: what Daviana is; every journal post, newest first; every comparison with other salon software; the product and pricing FAQs.
+Last updated: 2026-11-29. Contents: what Daviana is; every journal post, newest first; every comparison with other salon software; the product and pricing FAQs.
 
 ## What Daviana is
 
@@ -3685,12 +3685,12 @@ On one London salon group’s shared line, 49% of inbound calls reached nobody i
 
 ---
 
-## After-hours salon calls: what happens when nobody's on the desk
+## Who answers salon calls after hours?
 
 Source: https://daviana.app/blog/after-hours-salon-calls/
-Published: 2026-07-24  ·  Updated: 2026-09-27
+Published: 2026-07-24  ·  Updated: 2026-11-29
 
-The phone does not stop ringing when the desk goes quiet — after closing, on a Sunday, or on a Saturday when both receptionists are already with a client. Most of those calls become someone else's booking.
+At most salons, nobody. After-hours calls go to voicemail, and research puts the share of callers who hang up without leaving a message at around two in three. There are three ways to answer them: voicemail, a 24-hour answering service (from £2.20 a call plus VAT) or an AI receptionist that books into the diary (Daviana's is £60 a month).
 
 ### The short answer
 
@@ -3704,7 +3704,7 @@ Every salon owner has had this call, or missed it. It comes in at 7:40pm, ten mi
 
 Nobody chases that call. There is nothing to chase — no name was taken, no reason for calling was recorded, nothing landed in the diary. The only evidence it happened is a missed-call icon on a phone screen that gets cleared without a second thought before Monday.
 
-### What actually rings after the desk goes quiet
+### Who calls a salon after closing?
 
 Most after-hours calls are not a nuisance. They are somebody trying to book, at the only time they had a free moment to make the call.
 
@@ -3712,7 +3712,7 @@ A client finishes work at 6pm and remembers she needs a colour appointment befor
 
 None of these people are doing anything unreasonable. They are calling when it suits them, which is exactly what a phone number invites. The problem is not that they called at the wrong time. It is that the salon was not able to hear them.
 
-### Which calls are bookable and which are just questions
+### Which missed calls are bookings and which are just questions?
 
 Not every missed call is a missed booking, and it is worth being honest about that split rather than treating every ring as lost revenue.
 
@@ -3728,7 +3728,7 @@ Some calls are a straightforward booking that needs a slot. Some are a client wa
 
 The last row is the one that costs the most and gets noticed the least. Someone with an urgent need rarely waits. They call, and whoever answers first gets the booking.
 
-### Why most callers do not leave a voicemail
+### Why don't most callers leave a voicemail?
 
 The polite assumption is that a missed call becomes a voicemail, and a voicemail becomes a callback. In practice, most people never take that first step.
 
@@ -3736,7 +3736,7 @@ Independent research on missed business calls puts the share of callers who reac
 
 That matches what happens on the floor. Voicemail asks for effort at the exact moment someone has already been mildly inconvenienced by not getting through. Most people take the easier path, which is to try the next number.
 
-### Why an unanswered phone is worse than no phone
+### Is an unanswered phone worse than no phone number?
 
 This is the part that is easy to miss: an unanswered phone is not a neutral outcome. It is worse than having no phone number at all.
 
@@ -3746,7 +3746,21 @@ A phone that rings and is never answered does not just miss a booking. It hands 
 
 The desk being busy with a real client in the chair is not a failing — it is the job working as intended. But from the caller’s side, a phone that goes unanswered because the desk is rightly busy looks identical to a phone that goes unanswered because nobody cares.
 
-### What changes when the phone is always answered
+### What are the options for answering salon calls after hours?
+
+There are three, and they differ on one thing more than price: whether the caller ends up with a booking or only leaves a message.
+
+| Option | Published price | What happens to the booking | Hours |
+| --- | --- | --- | --- |
+| Voicemail | Free | Takes a message if the caller leaves one. Nothing is booked. | Always on |
+| A 24-hour answering service | Answer.co.uk: no monthly fee, £2.20 a call plus VAT for new customers. SinglePoint Calls: from £33 a month plus VAT for 20 calls | A person answers in your salon's name. Most take a message; a few book into a diary | Check before you sign. Moneypenny's standard hours are 9am to 5pm on weekdays, with 24/7 from an extra £35 a month |
+| An AI receptionist (Daviana Aria) | £60 a month including VAT. The Daviana diary it books into is free | Books the whole visit into the live Daviana diary. Takes a message on anything to do with money | Day and night; cancel any month |
+
+The prices for other companies are their published ones, checked on 21 October 2026. The sources, and four more services, are in our comparison of salon phone answering services.
+
+A human service wins in two cases. A person can log in to almost any booking software, while Aria books only into Daviana. And a complaint or a nervous first-time colour client is often better handled by a person. Voicemail wins on price alone.
+
+### What changes when every call is answered?
 
 The honest version of the fix is not more people on the desk. Most salons cannot staff a receptionist for a call that might come in at 7:40pm on a Tuesday, and should not have to.
 
@@ -3762,11 +3776,28 @@ Only about 10% of those calls (193 of 1,844) came before 9am, after 6pm or on a 
 
 So the after-hours calls in this post are real, but they are the smaller part of what a salon misses. The bigger part is the daytime call that clashes with a client at the till. After the AI receptionist went live, the share of calls that reached nobody fell from 49% to 11%. The full figures, by hour and by day, are in what 1,844 real salon calls show.
 
-### Start by counting what you are missing
+### What are after-hours calls worth to your salon?
+
+You need five numbers, and all of them should be your own: calls a week, the share that arrive when the salon is closed, the share of those callers who wanted to book, the share who never ring back, and your average bill. Your phone system's call log has the first two.
+
+As an example, take 180 calls a week and a £65 average bill. In our count about 10% of calls came after hours, so use that until you have your own figure. The other two shares are estimates: say 45% wanted to book and 60% of those never ring back.
+
+| Step | Working | Result |
+| --- | --- | --- |
+| Calls after hours | 180 × 10% | 18 a week |
+| Of those, wanted to book | 18 × 45% | About 8 a week |
+| Never ring back | 8.1 × 60% | About 5 bookings a week |
+| First-visit money | 4.86 × £65 | About £316 a week |
+
+Now set that against the cost of answering. Eighteen calls a week is 78 a month. At £2.20 a call plus VAT, a pay-per-call service comes to £171.60 a month before VAT, or £205.92 with it. Daviana's AI receptionist is £60 a month including VAT however many calls it takes. Voicemail is free, and the cost is the five bookings.
+
+Halve any of the estimates and the answer halves with it, so it is worth an hour with your own call log before you pay for anything. The free missed call calculator runs the same sum on all of your calls, not only the after-hours ones.
+
+### How do you count the calls your salon misses?
 
 Before changing anything, it is worth simply seeing the shape of what a salon currently misses — how many calls come in outside opening hours, how many ring out during a busy Saturday, how many go to voicemail and stop there.
 
-Most owners have never seen that number, because an unanswered call leaves nothing behind once the ringing stops. Seeing it is the first useful step, whatever comes after it. To put a rough value on it first, try the free missed call calculator.
+Most owners have never seen that number, because an unanswered call leaves nothing behind once the ringing stops. Seeing it is the first useful step, whatever comes after it.
 
 ### Questions salon owners ask
 
@@ -3790,13 +3821,9 @@ Yes. An AI Receptionist connected to the real diary can answer any time the desk
 
 No. Independent research on missed business calls puts the share of callers who reach a voicemail and hang up without leaving a message at around two in three, and higher still for first-time callers — see this research summary on missed-call behaviour. Most people would rather try somewhere else than wait for a call back.
 
----
+#### What does it cost to have salon calls answered after hours?
 
----
-
-# Comparisons with other salon software
-
-Written by Daviana. Every fact about another company is taken from that company's own published pages, with the date it was checked, and each page says where the other option is the better choice.
+Voicemail is free. On published prices checked on 21 October 2026, Answer.co.uk charges £2.20 a call plus VAT with no monthly fee, and SinglePoint Calls starts at £33 a month plus VAT for 20 calls. Daviana's AI receptionist is £60 a month including VAT, and the Daviana diary it books into is free.
 
 ---
 
