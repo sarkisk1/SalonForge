@@ -2,7 +2,7 @@
 
 Everything below is published at https://daviana.app and may be quoted with attribution to Daviana.
 
-Last updated: 2026-11-29. Contents: what Daviana is; every journal post, newest first; every comparison with other salon software; the product and pricing FAQs.
+Last updated: 2026-11-30. Contents: what Daviana is; every journal post, newest first; every comparison with other salon software; the product and pricing FAQs.
 
 ## What Daviana is
 
@@ -1267,7 +1267,7 @@ Some of it is. Zenoti's UK guide says to budget £400 or more a month per locati
 ## How do you switch from Phorest to another salon system?
 
 Source: https://daviana.app/blog/switching-from-phorest/
-Published: 2026-10-29  ·  Updated: 2026-11-06
+Published: 2026-10-29  ·  Updated: 2026-11-30
 
 To switch from Phorest, send written notice at least two months before your contract's yearly anniversary, export clients, future appointments, services, vouchers, courses and deposits from Phorest's own reports, then run both systems side by side before moving online booking. Phorest may delete your data 60 days after the contract ends.
 
@@ -1277,10 +1277,21 @@ To switch from Phorest, send written notice at least two months before your cont
 - Leave early and the terms say you owe the fees for the rest of the year, so the notice date matters more than the switch date.
 - Phorest's own reports export everything you need, free of charge.
 - Phorest may delete your data 60 days after the contract ends. Export everything before then, and once more on your last day.
+- What to switch to depends on why you are leaving. If the renewal price is the problem, pick a system with a published price and no long-term contract.
 
 Switching from Phorest well comes down to two things: sending notice on time, and getting years of client history, colour notes and future appointments out in a form the next system can read.
 
 We make Daviana, so read our view with that in mind. Every Phorest fact below comes from Phorest's own UK terms and support pages, checked on 29 October 2026 and linked at the end. Your own order form can differ, so check it too.
+
+### What should you switch to from Phorest?
+
+The right system depends on why you want to leave. Three reasons come up again and again in the questions owners ask: a renewal price that keeps changing, a team that finds Phorest dated, and support that has slipped. Each one points to a different check.
+
+- The price keeps changing at renewal. Phorest prices by quote, and its UK contract renews for a year at a time. Look for a published price and a monthly contract, so you can leave if the price moves. Timely, Booksy, Vagaro, Fresha and Daviana all publish their prices and have no long-term contract. SalonIQ's pricing page says no long-term contracts, but its terms set a 12-month first term, so ask. Our Phorest alternatives for UK salons lists every price with its source and the date we checked it.
+- Your team says it feels dated. A feature list won't settle that, because it is about how the system feels on a busy day. Ask your two busiest people to book, move and check out a client on each system you shortlist before you decide. The Daviana diary is free with no card, so your team can try it on real days first.
+- Support has slipped. Ask each supplier how you reach a person and whether moving your data is included. Be fair to Phorest here: it has a bigger support team than a newer supplier can offer. The Daviana team moves your clients and prices across for you.
+
+Whichever you choose, the notice date below decides when you can move without paying for two systems.
 
 ### When can you leave a Phorest contract?
 
@@ -1333,6 +1344,10 @@ Be honest about why you are leaving, because Phorest is strong in places. Its ma
 Where Daviana differs: no contract, cancel any month, a free diary for any team size, with paid extras only. When you start free, the form asks which system you use now, and one tick asks us to move your clients, services and prices across for you. We built tooling for salons leaving Phorest that brings across branches, staff, clients, services and categories, appointments and vouchers. The salon booking system keeps colour notes on the client record, so the history you export has somewhere to go. Our Daviana vs Phorest comparison sets the two side by side.
 
 ### Questions salon owners ask
+
+#### What should I switch to if I'm locked into a Phorest contract?
+
+Keep using Phorest until the contract ends, and choose the next system now so you are ready by the anniversary. Give written notice at least two months before it. If the renewal price was the problem, pick a system with a published price and no long-term contract: our Phorest alternatives page lists six UK options with sourced prices.
 
 #### How much notice do I need to give Phorest?
 
