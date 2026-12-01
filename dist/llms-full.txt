@@ -2,7 +2,7 @@
 
 Everything below is published at https://daviana.app and may be quoted with attribution to Daviana.
 
-Last updated: 2026-11-30. Contents: what Daviana is; every journal post, newest first; every comparison with other salon software; the product and pricing FAQs.
+Last updated: 2026-12-01. Contents: what Daviana is; every journal post, newest first; every comparison with other salon software; the product and pricing FAQs.
 
 ## What Daviana is
 
@@ -17,6 +17,106 @@ Daviana is one connected system that runs a whole salon. Its five products read 
 Daviana is for hair, nail and beauty salons, from one person working alone to a group with several branches. The Diary is free for any team size. ColorLab is for salons doing colour work.
 
 Daviana is free: the Diary (booking diary, till, client record and online booking, with email and app reminders) costs nothing for any team size, and Bar and Performance come with it. You pay only for the extras you switch on: texts 6p each, the AI Receptionist £60 a month, ColorLab £80 a month. All prices include VAT. No commission on bookings, no lock-in. Card payments through Daviana: 1.85% + 10p in person, 1.95% + 20p online, plus VAT. Full details: https://daviana.app/pricing/ . Start free, no card: https://daviana.app/trial/
+
+---
+
+## What is the best AI receptionist for Phorest in the UK?
+
+Source: https://daviana.app/blog/ai-receptionist-for-phorest/
+Published: 2026-12-01
+
+Phorest's own Front Desk AI answers texts and WhatsApp messages, not phone calls. To have calls answered and booked straight into Phorest, you need a third-party AI receptionist that connects to it: Salon Agent, Kickcall and MessageMind all say they book live into the Phorest diary. Test each on your own diary before you sign, and check the price in pounds.
+
+### The short answer
+
+- Phorest Front Desk AI works over Two-Way SMS and WhatsApp only. It does not pick up the phone.
+- Salon Agent, Kickcall and MessageMind answer calls and say they book into Phorest in real time.
+- Only MessageMind publishes UK prices; Salon Agent prices in US dollars and Kickcall shows none.
+- You can run Front Desk AI for messages and a separate AI receptionist for calls.
+- Daviana's Aria does not connect to Phorest: it books only into the Daviana diary.
+
+The answer has two parts: what Phorest gives you itself, and what you have to add if the problem is the phone. We make a rival booking system with its own AI receptionist, Aria, which does not work with Phorest, so read our view with that in mind. Every fact about another company below comes from its own website, checked on 1 December 2026 and linked at the end.
+
+### Does Phorest have an AI receptionist?
+
+It has an AI assistant for messages, not for calls. Phorest launched Front Desk AI as part of its AI Edition release in June 2026. Phorest's help centre says it "currently works via Two-Way SMS and WhatsApp", and your subscription must include Phorest Chat with one of those for it to work. Over those two channels it does a lot:
+
+- Books new appointments from live availability, and takes deposits through Payment Links if you have them switched on.
+- Moves and cancels appointments, following your cancellation policy.
+- Confirms appointments when clients reply to reminders, and understands "same as last time".
+- Hands over to your front desk when a conversation gets too complex.
+
+Two limits matter. On SMS it only replies to clients who have already had a message from your salon, so a new client texting out of the blue is left to your team (on WhatsApp it replies to anyone). And none of Phorest's pages mention voice calls. If clients ring while everyone is with a client, Front Desk AI does not answer.
+
+### Which AI receptionists answer calls and book into Phorest?
+
+Three products publish a Phorest connection for phone calls. Each says the booking lands in the Phorest diary during the call, rather than as a message for your team to type in later.
+
+|  | Answers calls | What it does in Phorest | Published price |
+| --- | --- | --- | --- |
+| Phorest Front Desk AI | No: Two-Way SMS and WhatsApp | Books, moves, cancels and confirms; deposit links if enabled | Not published; Phorest prices by quote |
+| Salon Agent | Yes, plus web chat and DMs | Books against live Phorest availability (also Meevo and Square) | $200 a month for the 24/7 call agent, $250 with web chat (US dollars) |
+| Kickcall | Yes | Books, moves and cancels in real time, several services in one call, takes card payments by keypad, adds to the Phorest waitlist | Not published on its Phorest page |
+| MessageMind | Yes, plus Instagram, WhatsApp, Messenger, SMS, email and web chat | Books, moves and cancels in the Phorest diary; sends deposit links and consultation forms | From £59 a month; booking integrations start on the £149 Professional plan |
+| Daviana Aria | Yes | Does not connect to Phorest; books only into the Daviana diary | £60 a month including VAT |
+
+Sources, checked 1 December 2026: Phorest help: How does Front Desk AI work with Phorest Chat? (updated 7 November 2026), Phorest: AI features (UK), Salon Business: Phorest launches AI Edition (30 June 2026), Salon Agent, Kickcall: Phorest integration, MessageMind: Phorest integration and MessageMind: pricing.
+
+Where each one wins: Front Desk AI is already inside Phorest, so there is nothing new to connect, and it already handles texts and WhatsApp well within Phorest's own rules. Salon Agent publishes its prices and is built for salons and spas. Kickcall lists the most call features, including payments by keypad and the Phorest waitlist. MessageMind covers the most channels in one inbox and publishes prices in pounds, though its pricing page does not say whether VAT is included. Salon Agent and Kickcall do not say on the pages we checked whether they support UK phone numbers, so ask before you sign.
+
+### Should you use Front Desk AI and a phone receptionist together?
+
+Often, yes. They cover different channels, so they do not compete: Front Desk AI keeps answering texts and WhatsApp, and the AI receptionist takes the calls. MessageMind's own Phorest page describes exactly this split. The one thing to check is that both follow the same rules. If your cancellation policy, deposit rules or service lengths live in Phorest, make sure the phone receptionist reads them from Phorest rather than from a separate script someone has to keep in step.
+
+### How much could an AI receptionist earn a Phorest salon? A worked example
+
+Take three numbers from your own salon: the calls you miss in a week (your phone provider's call log shows them), how many of those callers wanted to book, and your average visit value in Phorest's reports. Say you miss 40 calls a week, 30% of those callers wanted an appointment, and your average visit is £65.
+
+- Bookings at stake: 40 × 30% = 12 a week.
+- Takings at stake: 12 × £65 = £780 a week, or about £3,380 a month (× 52 ÷ 12).
+- If half of those callers would have rung back anyway, the gap is still about £1,690 a month.
+- Usage-priced plans: 40 calls of 3 minutes is 120 minutes a week, about 520 a month. On MessageMind, where a voice minute uses 10 credits, that is 5,200 of the Professional plan's 10,000 monthly credits, before any messages.
+
+The formula is: missed calls × share who wanted to book × average visit value. Compare that with the monthly price of each option above. Our missed call calculator does the sum for you, and our study of 1,844 real salon calls found that before an AI receptionist, 49% of calls to one London salon group reached nobody.
+
+### What should you test before you choose?
+
+- A booking that appears in Phorest while you watch. Ring the demo yourself and check the appointment is in the diary, with the right stylist and length, before you hang up.
+- A two-service visit. Ask for a colour and a blow-dry, or a cut with a manicure. Single-slot bookers struggle here.
+- A slot that has just gone. Book the last space from the desk while the AI is offering it, and see what it says.
+- A deposit. If your services need one, check how the caller pays it and where it shows in Phorest.
+- A question it should not answer. Ask about an allergy or a refund; it should pass you to a person.
+- The bill in pounds. Get the monthly price, what counts as usage, VAT and the notice period in writing.
+
+Our guide to the best AI receptionists for UK salons compares the receptionists built into other booking systems, and salon phone answering services covers human options, including Ansacom, which says it books into Phorest.
+
+### What if you are thinking of leaving Phorest?
+
+Then the receptionist and the diary can be one decision. Aria, Daviana's AI receptionist, answers the salon phone with a real AI voice, books the whole visit straight into the live Daviana diary and saves a note of the call on the client's record. It does not connect to Phorest, so it is only the right choice if you would move your diary as well. The Daviana diary and till are free at any team size, Aria is £60 a month including VAT, there is no contract, and our team moves your clients, services and prices across for you.
+
+Before you move, check your Phorest notice date: its UK terms renew the contract a year at a time unless written notice arrives two months before the year ends. Our guide to switching from Phorest covers notice, exports and timing, and Phorest alternatives compares where to go.
+
+### Questions salon owners ask
+
+#### Does Phorest have an AI receptionist that answers the phone?
+
+No. Phorest's Front Desk AI works over Two-Way SMS and WhatsApp only, according to Phorest's own help centre. It books, moves, cancels and confirms appointments by message, but it does not answer voice calls.
+
+#### Which AI receptionists book calls into Phorest?
+
+Salon Agent, Kickcall and MessageMind all say they answer calls and book into the Phorest diary in real time. Ansacom, a human answering service, also says it books into Phorest. Test any of them on your own diary before you sign.
+
+#### How much does an AI receptionist for Phorest cost?
+
+On published prices, Salon Agent's call agent is $200 a month in US dollars and MessageMind starts at £59 a month, with booking integrations from its £149 Professional plan. Kickcall does not publish a price on its Phorest page, and Phorest prices Front Desk AI by quote.
+
+#### Can I use Phorest Front Desk AI and another AI receptionist together?
+
+Yes. Front Desk AI covers texts and WhatsApp, and a phone AI receptionist covers calls, so they do not overlap. Make sure both read your cancellation policy, deposits and service lengths from Phorest.
+
+#### Does Daviana's Aria work with Phorest?
+
+No. Aria books only into the Daviana diary. It is the right choice only if you would move your booking system to Daviana as well, where the diary is free and our team moves your clients, services and prices across.
 
 ---
 
