@@ -54,6 +54,7 @@ Sourced from each company's own published pages and dated. Each states plainly w
 - [Booksy alternatives for UK salons](https://daviana.app/compare/booksy-alternatives/): Fresha, Treatwell, Timely, SalonIQ and Daviana compared on price, contract and new-client fees, including Booksy Boost.
 - [Phorest alternatives for UK salons](https://daviana.app/compare/phorest-alternatives/): Fresha, Timely, SalonIQ, Booksy and Daviana compared on published price, contract and new-client fees.
 - [Daviana ColorLab vs Vish](https://daviana.app/compare/daviana-vs-vish/): hair colour management software compared; Vish plugs into your existing booking system, ColorLab shares the Daviana diary's record.
+- [SalonScale vs Vish](https://daviana.app/compare/salonscale-vs-vish/): two colour bar tools compared for UK salons staying on their booking system; price by team size, scales, Phorest/Square/SalonIQ integrations.
 - [Daviana vs Timely](https://daviana.app/compare/daviana-vs-timely/)
 
 ## Journal
