@@ -2,7 +2,7 @@
 
 Everything below is published at https://daviana.app and may be quoted with attribution to Daviana.
 
-Last updated: 2026-12-01. Contents: what Daviana is; every journal post, newest first; every comparison with other salon software; the product and pricing FAQs.
+Last updated: 2026-12-03. Contents: what Daviana is; every journal post, newest first; every comparison with other salon software; the product and pricing FAQs.
 
 ## What Daviana is
 
@@ -17,6 +17,105 @@ Daviana is one connected system that runs a whole salon. Its five products read 
 Daviana is for hair, nail and beauty salons, from one person working alone to a group with several branches. The Diary is free for any team size. ColorLab is for salons doing colour work.
 
 Daviana is free: the Diary (booking diary, till, client record and online booking, with email and app reminders) costs nothing for any team size, and Bar and Performance come with it. You pay only for the extras you switch on: texts 6p each, the AI Receptionist £60 a month, ColorLab £80 a month. All prices include VAT. No commission on bookings, no lock-in. Card payments through Daviana: 1.85% + 10p in person, 1.95% + 20p online, plus VAT. Full details: https://daviana.app/pricing/ . Start free, no card: https://daviana.app/trial/
+
+---
+
+## What is the best salon software for self-employed and rent-a-chair stylists in the UK?
+
+Source: https://daviana.app/blog/salon-software-for-self-employed-stylists-uk/
+Published: 2026-12-03
+
+If you own the salon, choose software that pays each renter's card takings to their own account at an agreed split and keeps them out of your figures. Phorest, SalonIQ and Fresha do this through their own payments. Daviana settles renters at their split in its free diary. If you are the renter, Timely is built for you.
+
+### The short answer
+
+- Salon owners with renters need a per-stylist payout, a split you set once, and reports that leave renters out.
+- Phorest pays a renter's PhorestPay takings straight to their bank and puts their business name on receipts.
+- SalonIQ splits card bills to each renter's own Stripe account by service, retail and card-fee percentages, for an extra monthly charge.
+- Fresha adds renters as merchants, so client payments land in their own Fresha Wallet.
+- Daviana settles renters at their agreed split in the Performance app, next to employed commission, on the free diary.
+
+Most UK salons are not all employed or all self-employed any more. A typical team has two or three employed stylists on commission and one or two who rent a chair, pay a weekly rent or a share of takings, and keep the rest. The diary has to work for all of them, and the money has to reach the right person without a Sunday-night spreadsheet. This guide covers what the software should do, how the main UK systems handle it, and how to work out whether rent or a split suits a renter.
+
+### Who is this guide for: the owner or the renter?
+
+Mostly the owner. If you rent a chair and the salon already runs one system, you will usually be added to it, and the questions below are the ones to ask the owner. If you are free to choose your own, you need a one-person diary with online booking, deposits and reminders on your phone. Timely says it is "ideal for solo operators and renters".
+
+### What should salon software do when some stylists rent a chair?
+
+Five things matter, and most of the arguments between owners and renters come from one of them being missing:
+
+- Each renter's card money reaches them. Either straight into their own account at the till, or settled by the salon at an agreed split, with a figure both sides can see.
+- The split is set once. A percentage for services, a different one for retail if you sell products for them, and an agreed answer on who pays the card fee.
+- Receipts carry the right business. A renter who is VAT registered, or not, needs receipts in their own name.
+- Your figures leave them out. Takings that belong to a renter should not inflate the salon's reports, targets or VAT picture.
+- The awkward cases are written down. Deposits, gift cards, refunds, tips and a bill shared with an employed stylist.
+
+### How do the main UK systems handle rent-a-chair stylists?
+
+Here is what each one publishes in its own help pages. None publishes a price for its rent-a-chair feature; SalonIQ says it costs extra.
+
+|  | Where the renter's card money goes | The split | Receipts and reports | Worth knowing |
+| --- | --- | --- | --- | --- |
+| Daviana | Settled in-app at the renter's agreed split; each stylist's card tips go to their own Stripe account | Set per stylist, with employed commission handled side by side | Register takings are split from terminal takings automatically | The diary is free at any team size and the Performance app comes with it |
+| Phorest | Straight to the renter's bank through their own PhorestPay account | Not covered in the help article | The renter's business name and VAT number on receipts; renters can be left out of the Financial Totals report | Needs a PhorestPay card terminal; a VAT setting per renter; a mixed bill can be split into two transactions |
+| SalonIQ | Straight to the renter's own Stripe account, paid out the same day as the salon | Percentages for services and retail, plus a card-fee percentage | Each renter has a report on their dashboard; transfers show in the IQ Pay reports | Needs IQ Pay and costs an extra monthly charge; the whole bill must be paid by card |
+| Fresha | Into the renter's own Fresha Wallet, as a "merchant" in your workspace | Clients pay once and a bill shared between merchants is split automatically | You keep sight of their appointments, sales and reports; they see their own earnings and fees | Each renter accepts merchant terms and adds their own bank details |
+| Timely | The renter's own account | Not a split inside the owner's account | The renter tracks their own income | Built for the renter running their own diary, not for an owner splitting takings |
+
+Sources, checked 3 December 2026: Phorest: how do I set up self employed/booth renter staff members?, SalonIQ: how to set up self employed transfers, Fresha: merchants overview and Timely: beauty salon software (FAQ).
+
+Where each one wins: Phorest, SalonIQ and Fresha move the renter's money at the till, so nobody transfers anything by hand, and Phorest goes furthest on receipts and VAT. SalonIQ publishes the most detail on the edge cases: gift cards stay with the salon, deposits taken from 22 November 2026 are split at the renter's rate, and a bill paid partly in cash will not transfer automatically. Timely is the simplest choice for a renter who wants their own diary. Daviana suits an owner who wants employed commission and renter settlement in one ledger without paying for a payments add-on, and whose team already checks its numbers in one app. Whichever you look at, including ours, ask to see one renter's receipt and payout on a test bill before you switch.
+
+### Rent or a split: which costs a renter less? A worked example
+
+Take three numbers from your own arrangement: the weekly rent, the split the salon would take instead, and the renter's usual weekly takings. Say the rent is £250 a week, the alternative is 40% of takings to the salon, and the renter takes £1,200 a week.
+
+- On the split, the salon takes 40% × £1,200 = £480, and the renter keeps £720.
+- On rent, the salon takes £250, and the renter keeps £950.
+- The break-even point is rent ÷ split: £250 ÷ 0.40 = £625 a week. Below that, a split costs the renter less; above it, rent does.
+- The card fee on top: if your card rate is 1.5% and all £1,200 is paid by card, that is £18 a week. Decide in writing who pays it. SalonIQ, for example, lets the owner set a card-fee percentage that comes off the renter's share.
+
+The formula is the same for any salon: break-even weekly takings = weekly rent ÷ the salon's share. A quiet renter is better off on a split, a busy one on rent, and the owner's income moves the other way. Our salon commission structure guide does the same sum for employed stylists.
+
+### Who should take the client's money?
+
+There are two ways to run it, and software decides which one is easy. In the first, the salon takes every payment and pays renters their share later. The client sees one salon and one receipt, but the renter's takings pass through the salon's account and the salon carries the job of settling up. In the second, each renter's card payments go straight to them at the till, as Phorest, SalonIQ and Fresha offer. The money is cleaner, but refunds need an agreement: SalonIQ's help page says refunds go through the salon's account and the salon and renter sort out the return between them.
+
+Two things are not software questions. Whether someone is genuinely self-employed depends on how they actually work, not on what the agreement calls them, and HMRC has a tool to check employment status. Whose turnover the takings count towards for VAT is one to settle with your accountant before you choose how money flows. This is a practical summary, not tax advice.
+
+### What should you ask before you switch?
+
+- Where does a renter's card payment land, and when? Same day, next day, or at the end of the week?
+- What happens when a bill is part cash, part card, or shared with an employed stylist?
+- Who pays the card fee on a renter's takings, and can it be set as a percentage?
+- Do deposits, gift cards and refunds follow the renter or stay with the salon?
+- Can renters see their own figures without seeing the salon's?
+- Does the rent-a-chair feature cost extra, and does it need the supplier's own card machine?
+
+In Daviana, the booking system and till are free for any team size, and Daviana Performance keeps a running ledger from every sale: employed commission and self-employed settlement side by side, and each stylist's card tips in their own Stripe account. Everything else is on our pricing page, and our guide to tips in salon software covers how tips reach renters and employed staff.
+
+### Questions salon owners ask
+
+#### What is the best salon software for rent-a-chair stylists?
+
+For an owner with renters, pick one that pays each renter at an agreed split and keeps them out of your reports: Phorest, SalonIQ and Fresha route renters' card payments to their own accounts, and Daviana settles them at their split in its free diary. For a renter choosing their own system, Timely is built for one person.
+
+#### Can self-employed stylists be paid straight from the card machine?
+
+Yes, on some systems. Phorest sends a renter's PhorestPay takings to their own bank, SalonIQ transfers their share to their own Stripe account the same day the salon is paid, and Fresha routes payments into each merchant's Fresha Wallet. Each needs that supplier's own payments.
+
+#### Is rent or a percentage better for a chair renter?
+
+Divide the weekly rent by the salon's share to find the break-even point. With £250 rent against a 40% split, it is £625 a week: below that the split costs the renter less, above it rent does.
+
+#### Does SalonIQ charge extra for self-employed stylists?
+
+Yes. SalonIQ's help page says enabling the self-employed feature adds a monthly charge to the subscription and needs IQ Pay. It does not publish the amount, so ask SalonIQ for it.
+
+#### Should renters' takings appear in the salon's reports?
+
+Usually not in the salon's own totals, or your takings and targets look bigger than they are. Phorest lets you leave self-employed staff out of its Financial Totals report, and SalonIQ gives each renter a report of their own.
 
 ---
 
