@@ -2426,6 +2426,7 @@ General-purpose AI receptionists also exist, such as Aira from $24.95 a month (U
 - You are on Phorest, Meevo or Square. Salon Agent books against your live availability in those three and publishes its prices. Remember they are in US dollars.
 - You run your diary in Fresha. Fresha's AI Concierge is an add-on that books, moves and cancels in your Fresha calendar, around the clock, and can transfer a call to the team. Budget £79.95 a location a month plus VAT, and check the per-minute charge once a busy month goes past the 200 included minutes.
 - You run your diary in Booksy. Booksy's AI Receptionist is in beta, books into Booksy, and is free for at least a year for its first 500 sign-ups. Its beta page is written for the US market (a US demo number, dollar figures), so ask Booksy whether it is open to UK salons yet, and note it cannot book appointments protected by a deposit.
+- You run on Phorest. Phorest's own Front Desk AI answers texts and WhatsApp, not calls, so for the phone you need a receptionist that connects to Phorest. Our guide to the best AI receptionist for Phorest compares the options.
 - You are on Vagaro or another system without its own receptionist. Check exactly what happens on the call. Salon Agent, for example, captures the booking and hands it to your team for systems it does not book into live, so a person still has to put it in the diary.
 - You run on Zenoti. Zenoti's own receptionist is built into the platform; ask for the price, as it is not published.
 - You want the phone, the diary and the till in one system. Aria books straight into the Daviana diary, re-checks the slot at the moment of booking, and saves a note of the call on the client's record. If you are staying on another booking system, Aria is not the right choice.
@@ -2486,9 +2487,9 @@ Fresha, Booksy, Treatwell, Salon Agent, Zenoti, Qlient and Aira are trademarks o
 ## What is the best hair colour management software for UK salons?
 
 Source: https://daviana.app/blog/best-hair-colour-management-software/
-Published: 2026-09-26  ·  Updated: 2026-11-06
+Published: 2026-09-26  ·  Updated: 2026-12-02
 
-There are four serious options in the UK: Vish, SalonScale, Color Bar Manager and Daviana ColorLab. They all weigh or track the colour you mix and show what it cost. The best one for you depends mostly on your booking system. Vish plugs into systems such as Phorest and SalonIQ, SalonScale connects directly to Square, Color Bar Manager can start without a scale, and ColorLab shares one record with the Daviana diary and till.
+There are four serious options in the UK: Vish, SalonScale, Color Bar Manager and Daviana ColorLab. They all weigh or track the colour you mix and show what it cost. The best one for you depends mostly on your booking system. Vish plugs into systems such as Phorest and SalonIQ, SalonScale connects to Square, Phorest and Meevo, Color Bar Manager can start without a scale, and ColorLab shares one record with the Daviana diary and till.
 
 ### The short answer
 
@@ -2519,7 +2520,7 @@ Prices are as each company publishes them. Superscripts link to the sources at t
 |  | Published price | Scales | Works with | Devices |
 | --- | --- | --- | --- | --- |
 | Vish | $40 to $365 a month by plan (USD), Enterprise on quote, plus a one-time setup and education fee | Extra, $195 each, and a tablet per scale | Your existing salon software, including Phorest, SalonIQ, Shortcuts, Zenoti, Square and Boulevard | iPad or Android tablet |
-| SalonScale | $49 to $199 a month by number of stylists (USD) | Use a scale you already have; a free precision scale with annual billing | Connects directly to Square; designed to sit alongside other systems | Mobile app |
+| SalonScale | $49 to $199 a month by number of stylists (USD) | Use a scale you already have; a free precision scale with annual billing | Square on every plan; Phorest and Meevo on Luxe or as a paid add-on; any other system by hand at checkout | Mobile app |
 | Color Bar Manager | $15 a week, $47 a month or $464 a year (USD); custom for groups | Not required to start; add them later | Works alongside your existing salon software | Web and iOS |
 | Daviana ColorLab | £80 a month including VAT | A Bluetooth precision scale guides every pour to the gram | Part of Daviana: the same record as the Daviana diary and till | iOS and web |
 
@@ -2528,7 +2529,7 @@ Prices are as each company publishes them. Superscripts link to the sources at t
 Start from the booking system you are keeping, then from how your team works.
 
 - You are staying on Phorest, SalonIQ, Shortcuts or Zenoti. Vish lists integrations with all of them, and a paid Sync+ add-on for Phorest salons. It is the most established choice for a salon that is not changing its diary. See our ColorLab vs Vish comparison.
-- You take payments on Square. SalonScale integrates with Square directly, publishes simple per-stylist-band pricing, and lets you use a scale you already own.
+- You take payments on Square, Phorest or Meevo. SalonScale connects to all three, publishes simple per-stylist-band pricing, and lets you use a scale you already own or its $60 Bluetooth scale. See SalonScale vs Vish for the two side by side.
 - You want to start without changing habits on day one. Color Bar Manager is built to be useful before every stylist weighs every bowl, starts at $15 a week, and has a 30-day money-back guarantee.
 - You want colour on the same record as your diary and till. Daviana ColorLab reads the day's colour clients and per-stylist prices from the Daviana diary and, where a salon turns it on, posts the colour charge back to the appointment. There is no sync to keep in step, the price is in pounds with VAT included, and a formula can start from a photo of the hair.
 
@@ -2560,11 +2561,11 @@ On published prices, Color Bar Manager starts lowest at $15 a week or $47 a mont
 
 #### Does colour management software work with Phorest?
 
-Vish lists Phorest among its integrations and offers a paid Sync+ add-on for Phorest salons. SalonScale integrates directly with Square only. Color Bar Manager says it works alongside existing salon software. Daviana ColorLab is part of Daviana rather than an add-on to Phorest.
+Vish lists Phorest among its integrations and offers a paid Sync+ add-on for Phorest salons. SalonScale connects to Phorest too, included on its Luxe plan and a paid add-on on the others. Color Bar Manager says it works alongside existing salon software. Daviana ColorLab is part of Daviana rather than an add-on to Phorest.
 
 #### Can I charge clients for the extra colour they use?
 
-That is one of the main reasons to weigh. Vish sends exact usage and prices to the front desk, SalonScale connects to Square at checkout, and Daviana ColorLab can post the colour charge back to the appointment. Whichever you use, put your extra-colour policy on your price list so clients are not surprised.
+That is one of the main reasons to weigh. Vish sends exact usage and prices to the front desk, SalonScale sends the colour cost to the appointment in Square, Phorest or Meevo, and Daviana ColorLab can post the colour charge back to the appointment. Whichever you use, put your extra-colour policy on your price list so clients are not surprised.
 
 #### Is colour management software worth it for a solo stylist?
 
@@ -2574,8 +2575,8 @@ Sometimes. A solo stylist knows their own habits, so the saving is smaller than 
 
 - Vish: pricing (plans, scales, tablets, setup and education fee) — checked 2026-09-26
 - Vish: integrations — checked 2026-09-26
-- SalonScale: plans and pricing — checked 2026-09-26
-- SalonScale: FAQ (scales, integrations) — checked 2026-09-26
+- SalonScale: plans and pricing — checked 2026-12-02
+- SalonScale: POS integrations — checked 2026-12-02
 - Color Bar Manager: pricing and product facts — checked 2026-09-26
 
 Vish, SalonScale and Color Bar Manager are trademarks of their owners. We are not affiliated with any of them. Prices and features change, so check with each company before deciding.
@@ -2658,7 +2659,7 @@ This is a practical summary, not legal or tax advice. Check the current minimum 
 
 ### What about self-employed and chair-rental stylists?
 
-Self-employed stylists are usually not paid commission by the salon at all. They keep their own takings and pay the salon rent, or a share, for the chair. Whether someone is genuinely self-employed depends on how they actually work, not on what the contract calls them, and HMRC has a tool to check employment status. Many salons run both arrangements side by side, which is exactly where a spreadsheet starts to struggle.
+Self-employed stylists are usually not paid commission by the salon at all. They keep their own takings and pay the salon rent, or a share, for the chair. Whether someone is genuinely self-employed depends on how they actually work, not on what the contract calls them, and HMRC has a tool to check employment status. Many salons run both arrangements side by side, which is exactly where a spreadsheet starts to struggle. Our guide to salon software for self-employed and rent-a-chair stylists compares how the main UK systems pay renters.
 
 ### What should your salon software do for you?
 
@@ -4417,7 +4418,7 @@ Timely is a trademark of its owner. We are not affiliated with, endorsed by or p
 ## Daviana ColorLab vs Vish
 
 Source: https://daviana.app/compare/daviana-vs-vish/
-Published: 2026-09-26  ·  Updated: 2026-11-06
+Published: 2026-09-26  ·  Updated: 2026-12-02
 
 Vish and Daviana ColorLab are both hair colour management software: a Bluetooth scale at the colour bar, the formula saved to the client, and the cost of the bowl in front of you. The honest difference is where each one lives. Vish plugs into the booking system you already use. ColorLab is part of Daviana, on the same record as the diary and the till.
 
@@ -4462,7 +4463,7 @@ Superscripts link to the source at the foot of the page.
 
 ### How to compare the price for your salon
 
-Vish prices in US dollars by plan, and scales ($195 each), a tablet per scale and a one-time setup fee sit on top. To compare like for like, pick the Vish plan that fits your team, convert it to pounds, add local tax, then add the scales and tablets you need. Set that against £80 a month including VAT for ColorLab. Before either, work out what a head of colour costs you today with our free colour cost calculator: that is the number colour management software is meant to bring down. More on the problem itself in how much hair colour is your salon really wasting?
+Vish prices in US dollars by plan, and scales ($195 each), a tablet per scale and a one-time setup fee sit on top. To compare like for like, pick the Vish plan that fits your team, convert it to pounds, add local tax, then add the scales and tablets you need. Set that against £80 a month including VAT for ColorLab. Before either, work out what a head of colour costs you today with our free colour cost calculator: that is the number colour management software is meant to bring down. Weighing SalonScale against Vish instead? See SalonScale vs Vish. More on the problem itself in how much hair colour is your salon really wasting?
 
 ### Questions about Vish and ColorLab
 
@@ -4493,6 +4494,113 @@ It depends on your team size and whether you already use Daviana. Vish Solo at $
 - Vish: how it works (select and mix, reweigh, charge, track; customer success setup) — checked 2026-09-26
 
 Vish is a trademark of its owner. We are not affiliated with, endorsed by or partnered with them. This page reflects publicly available information on the date shown; Vish may since have changed what it offers, so check with them directly before deciding.
+
+---
+
+## SalonScale vs Vish: which hair colour tool suits a UK salon?
+
+Source: https://daviana.app/compare/salonscale-vs-vish/
+Published: 2026-12-02
+
+Choose SalonScale if you have two or more stylists and want the lower monthly fee and cheaper scales; it connects to Square, Phorest and Meevo. Choose Vish if you are on SalonIQ, Shortcuts or Zenoti, which SalonScale does not connect to, or want a customer success rep and onsite training. For a single stylist, Vish is $9 a month cheaper.
+
+Written by Daviana, which makes a third colour tool, ColorLab. Every SalonScale and Vish fact below is sourced and dated, checked 2026-12-02. We have tried to be fair; if anything here is out of date, tell us and we will correct it.
+
+### SalonScale suits you if
+
+You have 2 or more stylists, take payments on Square, Phorest or Meevo, rent chairs to booth renters, or want to start weighing with a scale you already own.
+
+### Vish suits you if
+
+Your diary is on SalonIQ, Shortcuts, Zenoti, Boulevard or another system SalonScale does not connect to, you work alone, or you want onsite training and a named customer success rep.
+
+### How do SalonScale and Vish compare?
+
+Prices are as each company publishes them, in US dollars. Superscripts link to the sources at the foot of the page. ColorLab is in the last column for salons that would change booking system anyway.
+
+|  | SalonScale | Vish | Daviana ColorLab |
+| --- | --- | --- | --- |
+| Monthly price | $49 (1 stylist), $99 (2 to 3), $149 (4 to 7), $199 (unlimited). Every feature on every plan. 15% off when you pay annually. | $40 (Vish Solo, 1 user), $100 (Starter, 2 chairs), $215 (Vish 5, 2 to 5 chairs), $290 (Vish 10, 6 to 10), $365 (Vish 20, 11+); Enterprise on quote. | £80 a month including VAT, cancel any month. |
+| Currency and tax | US dollars. We found no pound price. | US dollars, subject to local taxes. We found no pound price. | Pounds, VAT included. |
+| Scales | Use any scale and type the grams in, or the $60 Precision Bluetooth Scale (free with annual plans). An Acaia Pearl also connects. | Not in the subscription: $195 each, and you provide an iPad or Android tablet for each scale. | A Bluetooth precision scale guides every pour to the gram. |
+| Setup and training | Self-serve sign-up; demos on request. | One-time location setup and education fee; a customer success rep sets up your system; online or onsite training. | We set your salon up with you and move your clients and prices across. |
+| Booking systems it connects to | Square (every plan), Phorest and Meevo (included on Luxe, paid add-on on the other plans). Anything else: add the cost at checkout by hand. | Lists Meevo, Square, Boulevard, Phorest, Shortcuts, SalonBiz, SalonIQ, Rosy, Envision, Booker, Zenoti and Aura. Optional Sync+ for Phorest salons, $50 to $100 a month. | Part of Daviana: the same record as the Daviana diary and till. It does not plug into other booking systems. |
+| Colour charge at checkout | The colour cost and formula go to the client's appointment notes in your POS, ready to add to the ticket. | Exact usage and prices are sent to the front desk. | Where a salon turns it on, the colour charge posts back to the appointment. |
+| Leftover colour | Tracks waste by stylist and by service. | A reweigh step subtracts leftovers from the recorded formula. | Stock comes off by what was actually poured. |
+| Booth renters | Bar Tab charges renters for the colour they use, settled with rent. | Not stated on the pages we checked. | Not stated. |
+| Cancelling | Cancel monthly or yearly any time; access runs to the end of the period paid. | Not stated on the pricing page. | Cancel any month. |
+
+### Which one costs less for your team?
+
+It turns on how many people mix colour. SalonScale charges by stylist band with every feature on every plan; Vish charges by plan size, and its scales cost more.
+
+- 1 stylist: Vish Solo $40 against SalonScale Solo $49. Vish is cheaper on the fee; SalonScale is cheaper once you add a scale ($60 against $195).
+- 2 to 3 stylists: SalonScale Essentials $99 against Vish Starter $100 (2 chairs) or Vish 5 $215 (3 chairs).
+- 4 to 7 stylists: SalonScale Signature $149 against Vish 5 $215 (up to 5 chairs) or Vish 10 $290.
+- 8 or more: SalonScale Luxe $199, any number of stylists, against Vish 10 $290 or Vish 20 $365.
+
+#### A worked example with your own numbers
+
+Take a salon with 4 colourists on Phorest, wanting one Bluetooth scale. Put your own team size and system in place of ours.
+
+- SalonScale: 4 stylists is the Signature band, $149 a month. Phorest is a paid add-on on Signature (SalonScale does not publish its price), or included on Luxe at $199. One Precision Bluetooth Scale is $60, or free on an annual plan.
+- Vish: 4 chairs is Vish 5, $215 a month, plus Sync+ for Phorest at $50 if you want it, so $215 to $265. One scale is $195, plus a tablet for it, plus the one-time setup and education fee.
+- Convert and add tax: both are listed in US dollars; convert at the day's rate and add VAT where it applies.
+
+On these numbers SalonScale is $16 to $116 a month cheaper on the fee and $135 cheaper on the scale. What either one saves depends on your colour spend: work out what a head of colour costs you today with our free colour cost calculator, then check the saving is bigger than the fee.
+
+### Where SalonScale wins
+
+- Price from two stylists up, and every feature on every plan, so you never upgrade to unlock reporting.
+- Cheaper hardware: a $60 scale, free on annual billing, or start with the scale you have and type the grams in.
+- Booth renters: Bar Tab charges them for the colour they use.
+- Cancel any time, monthly or yearly, with access to the end of the period paid.
+
+### Where Vish wins
+
+- More booking systems, including SalonIQ, Shortcuts and Zenoti, which many UK salons run and SalonScale does not connect to.
+- The cheapest start for one stylist: $40 a month.
+- Hands-on launch: a customer success rep sets your system up, with online or onsite training and scheduled data reviews.
+- The reweigh step: leftovers come off the recorded formula, so the next visit starts from what was really used.
+
+### Where does Daviana ColorLab fit?
+
+- Only if you would use Daviana for bookings. ColorLab does not plug into Phorest, Square or other systems; it reads and writes the same record as the Daviana diary and till, so there is no sync to keep in step.
+- A formula can start from a photo. It suggests shades and grams from a photo and the client's colour history, and asks to confirm when unsure.
+- A UK price: £80 a month including VAT, cancel any month.
+
+Staying on your current system? Pick between SalonScale and Vish above. For the wider field, including Color Bar Manager, read what is the best hair colour management software for UK salons?, or see ColorLab vs Vish head to head. More on the problem itself in how much hair colour is your salon really wasting?
+
+### Questions about SalonScale and Vish
+
+#### Is SalonScale or Vish cheaper?
+
+For one stylist Vish is cheaper: Vish Solo is $40 a month against SalonScale Solo at $49. From two stylists up SalonScale is cheaper on the monthly fee: $99 for 2 to 3 stylists, $149 for 4 to 7 and $199 for unlimited stylists, against Vish Starter at $100 for 2 chairs, Vish 5 at $215, Vish 10 at $290 and Vish 20 at $365. Scales cost $60 each with SalonScale (one free on annual billing) and $195 each with Vish, which also charges a one-time setup and education fee. Both price in US dollars.
+
+#### Do SalonScale and Vish work with Phorest?
+
+Yes, both do. SalonScale connects to Phorest, Square and Meevo; Square is included on every plan, and Phorest and Meevo are included on Luxe ($199) and a paid add-on on the smaller plans. Vish lists Phorest among its point of sale partners and offers an optional Sync+ add-on for Phorest salons on Vish 5, 10 and 20 ($50, $75 and $100 a month).
+
+#### Which one works with SalonIQ or Shortcuts?
+
+Vish. It lists SalonIQ, Shortcuts, Zenoti, Boulevard, Booker, SalonBiz and others among its point of sale partners. SalonScale integrates with Square, Phorest and Meevo; on any other system you add the colour cost to the ticket by hand at checkout.
+
+#### Do I need a Bluetooth scale?
+
+Not with SalonScale: you can use any scale and type the grams in, or use its $60 Precision Bluetooth Scale or an Acaia Pearl to send the grams automatically. Vish uses its own scales at $195 each, plus an iPad or Android tablet for each scale.
+
+#### What if I would change booking system anyway?
+
+Then a colour tool that is part of the booking system is worth a look. Daviana ColorLab sits on the same client record as the Daviana diary and till, so there is no sync to set up, and it costs £80 a month including VAT. If you are staying on your current system, choose between SalonScale and Vish on the integration and team size.
+
+### Sources
+
+- SalonScale: pricing (plans, features by plan, scales, integrations, cancellation), checked 2026-12-02
+- SalonScale: POS integrations (Square, Meevo, Phorest; what is sent; add-on pricing rule), checked 2026-12-02
+- Vish: pricing (plans, scales, tablets, setup and education fee, Sync+ for Phorest, point of sale partners), checked 2026-12-02
+- Vish: how it works (mix, reweigh, charge, customer success, training), checked 2026-12-02
+
+SalonScale and Vish are trademarks of their owners. We are not affiliated with, endorsed by or partnered with either. This page reflects publicly available information on the date shown; either company may since have changed what it offers, so check with them directly before deciding.
 
 ---
 
