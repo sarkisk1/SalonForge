@@ -3806,9 +3806,9 @@ It varies by system, so ask for a list. In Daviana there are no bulk email or SM
 ## Can an AI answer your salon's phone and still book into the real diary?
 
 Source: https://daviana.app/blog/ai-receptionist-real-diary/
-Published: 2026-07-24  ·  Updated: 2026-11-06
+Published: 2026-07-24  ·  Updated: 2026-12-06
 
-Most phone-answering products sit outside your diary and reach into it. Ours doesn't reach into anything, because the phone and the diary are the same system.
+Yes, if the receptionist is part of the diary rather than connected to it from outside. Daviana's AI Receptionist, Aria, books straight into Daviana Diary, the same diary the front desk uses, so a slot closes the moment it is taken and two callers can never be promised it. Aria is £60 a month including VAT; the Diary is free.
 
 ### The short answer
 
@@ -3816,15 +3816,16 @@ Most phone-answering products sit outside your diary and reach into it. Ours doe
 - Because there is only one diary, two callers can never both be told the same slot is free; whoever books first closes it for everyone else.
 - When it doesn't know a price or an answer, it says so honestly and hands the client to a person rather than guessing.
 - A cancelled slot becomes bookable again the instant it's freed, because the phone and the diary are the same record.
+- The AI receptionists built into Fresha, Treatwell, Booksy and Zenoti also book into their own calendar. Salon Agent, Kickcall and MessageMind connect to Phorest from outside.
 - It answers calls and books appointments today inside working salons from London to Saudi Arabia, and partner salons across five countries.
 
-### What happens when two people ring for the same 2pm slot
+### What happens when two people ring for the same 2pm slot?
 
 Two clients call within minutes of each other, both asking for a colour appointment at 2pm on Saturday. If the phone is answered by something sitting outside your diary, it checks a copy of your availability, tells the first caller yes, and moves on — with no way of knowing the same slot was just promised to someone else moments earlier on a different line. Both clients get a text confirming 2pm. One of them turns up to a chair that no longer exists.
 
 Our AI Receptionist doesn’t check a copy of anything. It is the diary answering the phone. When it books that 2pm slot, the slot closes in Daviana Diary — the same appointment diary the front desk is looking at on the same screen — at the same second the words are spoken. The next caller, moments later, is offered the very next available slot, because 2pm has already gone. There is no gap for two people to be told the same true thing at the same time, because there is only one diary and only one moment when a slot gets taken.
 
-### Why “connected to the diary” isn’t the same as “part of the diary”
+### Why isn’t “connected to the diary” the same as “part of the diary”?
 
 Most phone-answering products for salons sit outside the diary and reach into it to check what’s free. That reaching-in takes time, and time is exactly where double-bookings live. A service that connects to your diary is reading a snapshot of it — a few seconds old at best, longer if the connection is slow or the desk just made a change while the client was still on hold. A snapshot is always slightly behind the present moment, and a slightly-behind diary is how one chair ends up promised to two people.
 
@@ -3832,7 +3833,7 @@ Ours has nothing to reach into, because there isn’t a second system on the oth
 
 A phone service that checks your diary is always answering with a few seconds of yesterday. A phone that is the diary can only ever tell a client what’s true this second.
 
-### Two ways to answer the phone, side by side
+### How do the two ways of answering the phone compare?
 
 The difference shows up hardest exactly when a slot is being fought over — a cancellation re-released later in the day, several people ringing about the same Saturday afternoon, a stylist’s column filling while the desk is mid-colour with someone else in the chair.
 
@@ -3843,6 +3844,22 @@ The difference shows up hardest exactly when a slot is being fought over — a c
 | A slot freed by a cancellation | Shows as free once the systems next update one another | Free the moment it’s cancelled, visible to the very next caller |
 | A price question | Quotes a general range, or promises someone will call back | States the stylist’s actual price from the till, or says plainly it doesn’t know |
 | Who untangles the clashes afterwards | Someone at the front desk, usually at the end of a long Saturday | Nobody has to — there was only ever one diary |
+
+### Which salon AI receptionists book straight into the diary?
+
+Several booking systems now have an AI receptionist of their own, built into their own calendar, and some independent ones connect to a booking system from outside. This is how each company describes it on its own website, checked between 26 September and 1 December 2026. The sources are listed in our guides to the best AI receptionist for UK salons and AI receptionists for Phorest.
+
+| AI receptionist | Books into | Built in or connected |
+| --- | --- | --- |
+| Fresha AI Concierge | The Fresha calendar, live | Built into Fresha |
+| Treatwell AI Receptionist | The Treatwell calendar | Built into Treatwell |
+| Booksy AI Receptionist (in beta) | The Booksy calendar, not yet appointments protected by a deposit | Built into Booksy |
+| Zenoti AI Receptionist | Zenoti | Built into Zenoti |
+| Salon Agent | Phorest, Meevo and Square live; with other systems it captures the booking for your team to enter | Connects from outside |
+| Kickcall and MessageMind | Phorest, in real time, as each says | Connect from outside |
+| Daviana Aria | Daviana Diary, the one the front desk uses | Built into Daviana |
+
+So the built-in ones share the point this post makes: one calendar, nothing to catch up. If you are happy on Fresha, Treatwell, Booksy or Zenoti, its own receptionist is the first one to look at, and moving systems only for Aria would make little sense. Phorest’s own Front Desk AI answers texts and WhatsApp, not calls, so a Phorest salon needs a receptionist that connects from outside. Whichever you try, test the case that matters: book the last free slot from the desk while the AI is offering it on the phone, and listen to what it says next.
 
 ### How many bookings do unanswered calls cost? A worked example
 
@@ -3858,13 +3875,13 @@ For a real-world reference point, on one London salon group’s shared line 49% 
 
 If you are weighing up the options, our guide to the best AI receptionist for UK salons compares Treatwell, Salon Agent, Zenoti, Qlient and Daviana Aria, including which diary each one books into. And if your problem is the evening and Sunday calls, we have written up what happens to after-hours calls when nobody is on the desk.
 
-### What it says when it doesn’t know
+### What does it say when it doesn’t know?
 
 The direct answer: it takes a message for the team. The AI Receptionist is straight about price and straight about its own limits. If a client asks something it can’t answer with real certainty — a bespoke colour correction quote, a question about a patch test, anything where a wrong answer would cost more than a short wait — it doesn’t guess and it doesn’t invent a figure. It says so, and takes a message so someone on the team can ring the client back. On price specifically, because it’s reading the same till the front desk uses, it quotes the stylist’s actual price for that service, not a rounded-off average across the salon. If a service isn’t on that stylist’s list, it won’t make one up to sound helpful.
 
 That matters more than it sounds. A wrong price promised on the phone is worse than no price at all — the client arrives expecting one figure, and the desk is left having an awkward conversation to correct it in front of them. A system willing to say “I’m not certain, I’ll have someone call you back” protects a client’s first impression of the salon far better than a confident guess ever does.
 
-### What owners actually notice, week to week
+### What do owners notice, week to week?
 
 Fewer calls ringing out when the desk is busy with someone in the chair, and fewer of the quiet clashes that used to surface later as a double-booked column or a client insisting they were quoted something different. Nobody sits down at the end of the day to reconcile two calendars, because there was only ever the one. The AI Receptionist answers calls and books into the real diary today across our own working salons, from London to Saudi Arabia, and into partner salons across five countries — the same diary the till already runs on too, not a separate system sitting alongside it.
 
@@ -3889,6 +3906,10 @@ A call-answering service usually reaches into your diary from outside it, checki
 #### What happens to a slot when an appointment is cancelled?
 
 It’s released back into the diary the instant it’s cancelled, and the AI Receptionist can offer that exact slot to the very next caller. There’s no delay waiting for a second system to catch up.
+
+#### Which AI receptionists book straight into a salon diary?
+
+The ones built into a booking system book into its own calendar: Fresha’s AI Concierge, Treatwell’s AI Receptionist, Booksy’s (in beta), Zenoti’s and Daviana’s Aria. Salon Agent, Kickcall and MessageMind connect to Phorest from outside and say they book in real time. Test any of them by taking the last free slot from the desk while the AI is offering it.
 
 #### How many salon calls go unanswered?
 
