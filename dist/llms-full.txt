@@ -750,7 +750,7 @@ Superscripts link to the sources at the foot of the page. Prices are as each com
 - Timely, for a published price and short notice. From £4 a week with unlimited team members and 14 days' notice. SMS campaigns and Mailchimp email campaigns come on Boost and Thrive, not Run. The bill adjusts with your bookings, so price it on your real volume. See Daviana vs Timely.
 - Booksy, if you want a marketplace. £40 a month plus £5 for each extra team member, plus VAT, with no commitment. New clients can find you on the Booksy app; if you pay for Boost, it takes 30% of a new client's first visit, minimum £5. See Daviana vs Booksy.
 - Vagaro, for a low fixed price. £20 a month for one calendar for the first six months, then the page shows £30, with a 30-day trial and no cancellation fee. Since 14 July 2026 it takes a one-time 20% fee on brand-new clients from its marketplace and partner network; you avoid it by removing your marketplace listing. See Daviana vs Vagaro.
-- Zenoti, only if you are growing into a chain. Quote only, and its own UK guide says to budget £400 or more a month per location. It is a bigger commitment than SalonIQ, not a smaller one. See Zenoti alternatives.
+- Zenoti, only if you are growing into a chain. Quote only, and its own UK guide says to budget £400 or more a month per location. It is a bigger commitment than SalonIQ, not a smaller one. See SalonIQ vs Zenoti and Zenoti alternatives.
 - Daviana, for a salon that wants monthly terms. A salon booking system and till that is free for any team size and any number of branches, with no setup fee and no minimum term. Extras are paid only if you switch them on: an AI receptionist that answers by voice and books into the diary, and colour weighed and costed to the gram with ColorLab, without a second colour supplier. We run in six working salons, so weigh the track record too. See Daviana vs SalonIQ.
 
 ### What does SalonIQ still do better?
@@ -837,7 +837,7 @@ Superscripts link to the sources at the foot of the page. Prices are as each com
 ### Which alternative fits which salon?
 
 - Phorest, for a large group. The closest match to Zenoti's group tooling. Its multi-location page lists reporting that rolls every site into one view, one client database so history and consultation notes follow the client, staff scheduled across sites, commissions that differ by location, and memberships clients can redeem at any site. It is quote only and runs on a one-year term that renews unless you give two months' notice, so it is a commitment of the same kind. See Phorest alternatives and Daviana vs Phorest.
-- SalonIQ, for a UK group that wants marketing. Several locations from a single account, with centralised reporting, group dashboards and shared client data, from £47 a month for a solo stylist plus a setup fee that includes data migration. Its pricing page and its terms describe the commitment differently, so ask which applies to you. See Daviana vs SalonIQ.
+- SalonIQ, for a UK group that wants marketing. Several locations from a single account, with centralised reporting, group dashboards and shared client data, from £47 a month for a solo stylist plus a setup fee that includes data migration. Its pricing page and its terms describe the commitment differently, so ask which applies to you. See SalonIQ vs Zenoti and Daviana vs SalonIQ.
 - Timely, for two or three sites on a budget. From £4 a week with unlimited team members, multiple locations in every plan and 14 days' notice. The bill adjusts with your bookings, so price it on your real volume. See Timely alternatives.
 - Vagaro, for a low fixed price. £20 a month for one calendar for the first six months, then the page shows £30, with extra calendars at £10 up to seven licences. Since 14 July 2026 it takes a one-time 20% fee on brand-new clients from its marketplace and partner network; you avoid it by removing your marketplace listing. See Daviana vs Vagaro.
 - Daviana, for a salon or small group that wants monthly terms. A salon booking system and till that is free for any team size and any number of branches, with one client record across them and no minimum term. Extras are paid only if you switch them on: an AI receptionist that answers by voice and books into the diary, and colour weighed and costed to the gram with ColorLab. We run in six working salons, so weigh the track record too. See Daviana vs Zenoti.
@@ -4715,6 +4715,117 @@ Then a colour tool that is part of the booking system is worth a look. Daviana C
 - Vish: how it works (mix, reweigh, charge, customer success, training), checked 2026-12-02
 
 SalonScale and Vish are trademarks of their owners. We are not affiliated with, endorsed by or partnered with either. This page reflects publicly available information on the date shown; either company may since have changed what it offers, so check with them directly before deciding.
+
+---
+
+
+## SalonIQ vs Zenoti: which suits a UK salon or salon group?
+
+Source: https://daviana.app/compare/saloniq-vs-zenoti/
+Published: 2026-12-09
+
+Choose SalonIQ if you run one salon or a small UK group and want a published price: £47 a month for a solo stylist up to £137 for 8 or more staff, plus setup from £175 + VAT. Choose Zenoti if you run a growing chain, spa or medspa group and can budget £400 or more a month per location, the figure its own UK guide gives.
+
+Written by Daviana, which makes a third option, the Daviana salon booking system. Every SalonIQ and Zenoti fact below is sourced and dated, checked 2026-12-09. We have tried to be fair; if anything here is out of date, tell us and we will correct it.
+
+### SalonIQ suits you if
+
+You run one to a handful of UK salons, want to see the price before a demo, want SMS and email marketing in every plan, and want a UK company on the phone.
+
+### Zenoti suits you if
+
+You run many sites, a franchise, a spa or a medspa, want payroll, inventory and AI agents in one platform, and can take a quote, an order form and a yearly renewal.
+
+### How do SalonIQ and Zenoti compare?
+
+As each company publishes it. Superscripts link to the sources at the foot of the page. Daviana is in the last column for salons weighing a third option.
+
+|  | SalonIQ | Zenoti | Daviana |
+| --- | --- | --- | --- |
+| Monthly price | By bookable staff: £47 (solo), £67 (2), £77 (3), £87 (4), £97 (5), £107 (6), £117 (7), £137 (8+), on request for 15+. Every plan has the full system. Prices exclude VAT. | Quote only; multi-location pricing is set by your footprint. Its UK guide says to budget £400+ a month per location. | Diary and till free for any team size and any number of branches. Paid extras only if you switch them on. |
+| Setup | From £175 + VAT: installation, unlimited online training, and data build or migration. Live in as little as 2 weeks. | A one-time, non-refundable setup fee per location at Zenoti's current rates. Its UK guide says 4 to 8 weeks for a full rollout. | No setup fee. We set your salon up with you and move your clients and prices across. |
+| Contract and notice | Pricing page: no long-term contracts, cancel with 60 days' notice. Terms: a 12-month initial term, then 90 days' written notice. | Initial term set in your order form, then automatic one-year renewals; either side gives 60 days' notice before the term ends. | No minimum term; cancel any month. |
+| Price rises | The price is the one on its website, and a rise caused by a change in the law is added after notice. | Up to 20% at each renewal unless the order form says otherwise, and at any time on 60 days' written notice. | Prices are on our pricing page. |
+| Texts and calls | Automated SMS and email campaigns in every plan; two-way SMS is a paid upgrade. | Voice, SMS and messaging included, with usage billed by consumption and optional base packs. | Texts 6p each including VAT; email and app reminders free. No bulk campaigns today. |
+| AI receptionist | IQ Connect, powered by Callpad.ai, answers calls and books into the live SalonIQ diary. Price not shown. | A voice AI Receptionist among its AI agents, which need the AI Plus package. Quote only. | Aria answers by voice and books into the Daviana diary, £60 a month including VAT. |
+| Several locations | Several locations from one account, with central reporting, group dashboards and shared client data. 180+ UK salon groups. | Multi-location and franchise management; built for salons, spas, medspas, gyms and barbershops from one site to enterprise. | One client record across branches; staff can work at more than one branch. |
+| Leaving and your data | Client and report exports in the app; further CSV exports on written request for an admin fee. Data deleted or archived 120 days after you leave. | One CSV export if asked within 30 days of the end, charged on time and materials; data may be deleted after that. | Ask us on the demo what comes with you. |
+| Size | 2,500+ UK salons. | 30,000+ businesses in 50+ countries. | Six working salons, including a four-branch London group. |
+
+### Which one costs less for your salon?
+
+SalonIQ, on every number either company publishes. The gap grows with each site, because Zenoti's own guide prices it per location and SalonIQ prices by bookable staff.
+
+- 1 stylist: SalonIQ £47 a month. Zenoti says it may not be the best fit for a single independent salon.
+- 6 bookable staff, one site: SalonIQ £107 a month. Zenoti £400+ a month by its UK guide.
+- 15 or more staff: both on request. Ask SalonIQ whether a group is priced per site or on total staff.
+
+#### A worked example with your own numbers
+
+Take one salon with 6 bookable staff, in its first year. Put your own team size and number of sites in place of ours.
+
+- SalonIQ: £107 × 12 = £1,284, plus setup from £175 + VAT, so about £1,459 plus VAT, before upgrades such as two-way SMS, the branded app or integrated card payments.
+- Zenoti: £400 × 12 = £4,800 or more by its UK guide, plus the setup fee for the location (not published) and your call and text usage. Multiply by your number of sites.
+- Daviana: the diary and till are £0. Adding the AI receptionist is £60 × 12 = £720 a year including VAT.
+
+On these numbers Zenoti comes to about three times SalonIQ in year one for a single six-person salon, before VAT and before either company's extras. Price the phone too: work out what unanswered calls cost you with our free missed call calculator.
+
+### Where SalonIQ wins
+
+- A price you can see before a demo, by team size, with every feature in every plan.
+- Marketing built in: automated SMS and email campaigns to win back lapsed clients, in every plan.
+- A UK company with 2,500+ UK salons, and live in as little as 2 weeks.
+- Shorter notice on its pricing page (60 days), though check the 12-month term in its terms.
+
+### Where Zenoti wins
+
+- Scale: franchises, spas and medspas across many sites, with payroll, inventory and business intelligence in one platform.
+- AI agents beyond the phone: marketing, lead management, scheduling, inventory and chargeback disputes on AI Plus.
+- 24/7 global support, white-glove data migration, and a dedicated customer success manager on AI Plus.
+- Wider business types: one system for a group that also runs gyms or medical aesthetics.
+
+### Where does Daviana fit?
+
+- If you want monthly terms and no setup fee. The diary and till are free for any team size and any number of branches, with no minimum term.
+- If the phone is the problem. Aria answers by voice and books into the same diary, £60 a month including VAT.
+- If colour is a big cost. ColorLab weighs and costs colour to the gram, £80 a month including VAT.
+- Not if campaigns bring your bookings. Daviana does not send bulk text or email campaigns today; SalonIQ does.
+
+Looking wider? See SalonIQ alternatives and Zenoti alternatives, or Daviana head to head with SalonIQ and Zenoti. Running several sites? Read salon software for multiple locations, and before you sign anything, which salon software has no long-term contract.
+
+### Questions about SalonIQ and Zenoti
+
+#### Is SalonIQ or Zenoti cheaper?
+
+SalonIQ, on everything either company publishes. SalonIQ shows a price by bookable staff: £47 a month for a solo stylist, £107 for 6 and £137 for 8 or more, with 15 or more on request, plus a one-time setup fee from £175 + VAT. Zenoti is quote only; its own UK guide says to budget £400 or more a month per location, plus a one-time setup fee per location and usage-based charges for voice and text.
+
+#### Does SalonIQ or Zenoti have a long contract?
+
+Both have a 12-month start in their terms. SalonIQ's pricing page says there are no long-term contracts and you can cancel with 60 days' notice, but its terms and conditions set a 12-month initial term and then 90 days' written notice. Zenoti's initial term is set in your order form, then it renews automatically for a year at a time unless either side gives 60 days' notice before the term ends. Zenoti can raise fees by up to 20% at renewal and, on 60 days' notice, at any time.
+
+#### Which is better for a salon group?
+
+It depends on the size. SalonIQ manages several locations from one account with group dashboards and shared client data, and says 180 or more UK salon groups use it. Zenoti is built for chains, franchises, spas and medspas across many sites, and says over 30,000 businesses in 50+ countries use it. Zenoti's own UK guide says it may not be the best fit for a single independent salon or a team that wants UK-native software with UK-based support.
+
+#### Do SalonIQ and Zenoti have an AI receptionist?
+
+Yes, both answer calls by voice. SalonIQ's IQ Connect, powered by Callpad.ai, checks the live SalonIQ diary and books the appointment; SalonIQ does not show its price. Zenoti's AI Receptionist is part of its AI agents, which need the AI Plus package; it is quote only. Daviana's Aria answers by voice and books into the Daviana diary for £60 a month including VAT.
+
+#### Can I take my data with me if I leave?
+
+From both, with limits. SalonIQ lets you export clients and reports in the app, offers further CSV exports such as bookings, transactions and client notes on written request for an admin fee, and deletes or archives your data 120 days after you leave. Zenoti sends one CSV export if you ask within 30 days of the end, charged on a time and materials basis, and may delete your data after that.
+
+### Sources
+
+- SalonIQ: pricing (price by bookable staff, setup, upgrades, notice, group features), checked 2026-12-09
+- SalonIQ: terms and conditions (8.1 and 8.3 price and VAT; section 13, Term and Termination, printed 12.1; exports 6.4.5 and 6.4.6), checked 2026-12-09
+- SalonIQ: UK salon software (2,500+ UK salons, 180+ groups, live in 2 weeks), checked 2026-12-09
+- SalonIQ: IQ Connect AI receptionist (powered by Callpad.ai), checked 2026-12-09
+- Zenoti: pricing and plans (quote only, usage billing, AI Plus, support, size), checked 2026-12-09
+- Zenoti: terms and conditions, last updated 17 April 2026 (3.6 fee changes, setup fee, 13.1 renewal, 13.2(d) notice, 13.3 data), checked 2026-12-09
+- Zenoti: how UK salons use Zenoti (£400+ a month per location, 4 to 8 weeks, who it fits), checked 2026-12-09
+
+SalonIQ, IQ Connect, Callpad and Zenoti are trademarks of their owners. We are not affiliated with, endorsed by or partnered with either company. This page reflects publicly available information on the date shown; either company may since have changed what it offers, so check with them directly before deciding.
 
 ---
 
