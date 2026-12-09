@@ -20,6 +20,128 @@ Daviana is free: the Diary (booking diary, till, client record and online bookin
 
 ---
 
+## Hair salon software (UK): what does a hair salon need?
+
+Source: https://daviana.app/hair-salon-software/
+Published: 2026-12-09
+
+Hair salon software is the booking diary, till and client record a hairdresser runs the day on. For a hair salon, the parts that matter most are the ones a general booking app skips: colour formulas on the client record, colour booked with its development time, prices that change with the stylist, patch tests and commission. Here is what to check, and how Daviana does each.
+
+### The short answer
+
+- Hair salon software runs the diary, the till and the client record. Most systems do those.
+- What separates them for a hair salon is colour: the formula on the client record, the development time in the booking, and what each bowl costs.
+- Check that a service can have a different price for each stylist, and that patch tests are recorded and flagged.
+- Check commission, the phone, and the contract before the feature list.
+- Daviana was built inside four London hair salons. Its diary, till and client record are free for any team size.
+
+Almost every salon system can book an appointment and take a payment. A hair salon needs more than that, because most of its money and most of its mistakes sit in colour: the formula nobody wrote down, the colour booked with no time to develop, the bowl mixed with twice the product it needed, the client who never had a patch test.
+
+We make Daviana, and we run hair salons ourselves, so read our view with that in mind. This page sets out what to check in any hair salon software, then how Daviana does it. For prices and contracts across the main UK systems, with sources, see our UK salon software comparison.
+
+### What is hair salon software?
+
+Hair salon software, also called hairdresser software or hair salon management software, is one system for the three things the front desk does all day: the appointment diary, the till, and the client record. Around those sit online booking, reminders, deposits, stock, the rota and staff pay.
+
+A barber shop or a nail bar can run on a simple booking app. A hair salon usually can't, because a colour client has a history that matters at every visit: which shade, which developer, how long it was left, how it reacted. If that lives in a paper book or in one stylist's head, it leaves when the stylist does. Our piece on colour formulas when a stylist leaves shows what that costs.
+
+### What does a hair salon need that a booking app does not?
+
+#### Colour formulas on the client record
+
+The formula should sit on the client, not on a card behind the desk, so any stylist at any branch can mix the same colour next time. Better still, it should be weighed rather than written: a formula written as "a bit of 7.1" can't be repeated, and it can't be costed. Our guide to hair colour management software compares Vish, SalonScale, Color Bar Manager and ColorLab, the tools that weigh each bowl.
+
+#### Colour booked with its development time
+
+A roots colour is not one block of time. There is the application, then the time the colour develops, then the wash and the finish. Hair salon software should know a colour service's development time, so the blow-dry is not booked to start while the colour is still developing.
+
+#### Prices that change with the stylist
+
+A balayage with a master colourist costs more than the same service with a stylist. The software should hold a price for each stylist on each service, and only offer a service with the people who actually do it, on the phone and online.
+
+#### Patch tests
+
+A colour client needs a patch test on record before the appointment. The system should record it on the client and flag it in the diary, so the desk sees it before the colour is booked, not on the day.
+
+#### Commission and pay
+
+Most hair salons pay stylists some form of commission, and many work with self-employed or rent-a-chair stylists too. The software should work out commission from what was actually taken, per stylist. Our salon commission structure guide covers the common models.
+
+#### The phone
+
+Stylists can't answer the phone with gloves on. In our own four London salons, 49% of calls to the shared line reached nobody before an AI receptionist went live (287 of 585 calls over 14 days), and 11% afterwards. The method is in our study of 1,844 salon calls.
+
+### What should you ask any hair salon software supplier?
+
+Take these questions to every demo. The right-hand column is how Daviana answers them, so you can hold us to it too.
+
+| What a hair salon needs | Ask the supplier | How Daviana does it |
+| --- | --- | --- |
+| Colour formulas | Does the formula sit on the client record, and can every stylist and branch see it? | On the client record, shared by every branch; with ColorLab it is weighed and costed to the gram |
+| Development time | Does a colour service carry its development time, so the next service is booked after it? | Each colour service carries its development time, and the next service on the visit is timed after it |
+| Prices by stylist | Can one service have a different price for a master colourist, senior stylist and stylist? | A price per stylist on every service, and only stylists who do the service are offered for it |
+| Patch tests | Is a patch test recorded on the client and flagged when they book colour? | Patch tests are recorded on the client and flagged in the diary |
+| Commission and pay | Can stylists see their takings and commission as they go, not just on payday? | Performance shows live takings and commission, including self-employed settlement, at no extra charge |
+| The phone | What happens to a call when everyone is at the basin? | Aria, the AI receptionist, answers and books into the same diary, for £60 a month |
+| Contract and fees | Is there a minimum term, a notice period, or commission on new clients? | No contract, no marketplace and no commission on bookings; the Diary is free |
+
+Ask about the contract before you fall for a feature. Some UK systems set a minimum term or a long notice period, and the marketplaces charge commission on new clients. Our guide to salon software contracts lists what each one says, and how much salon software costs in the UK adds it up over a year.
+
+### What does colour cost you? A worked example
+
+Hair salon software should tell you what colour really costs, because it is usually a hair salon's biggest product cost. Use your own numbers in this sum:
+
+- Cost per gram: the price of a tube divided by its grams. For example, a £9.00 tube of 60 g is 15p a gram.
+- Grams per service: what actually goes in the bowl, including what is left over. For example, 70 g for a roots colour.
+- Colour cost per service: 70 g × 15p = £10.50.
+- Over a week: 40 roots colours × £10.50 = £420 of colour.
+
+If 10 g of each bowl goes in the bin, that is £1.50 a service and £60 a week in this example. Weighing each bowl shows the real figure for your salon, and our colour cost calculator works it out from your own prices. The hair colour waste guide covers where it goes.
+
+### How does Daviana work for a hair salon?
+
+Daviana was built inside GA Salons, a group of four London hair salons in Chelsea, Notting Hill, South Kensington and Wimbledon, by the same team that runs them. It now runs in six working salons. Our GA Salons case study has the numbers.
+
+- The diary, till and client record are free. The Daviana booking system is free for any team size, for as long as you use it, with online booking, deposits and email and app reminders. No contract and no commission on bookings.
+- Colour formulas follow the client. Colour history, notes and patch tests sit on one client record, so a stylist in one branch sees the formula mixed in another.
+- Every bowl weighed and costed. ColorLab weighs each formula on a Bluetooth scale and costs it to the gram against the booking, for £80 a month including VAT.
+- Colour booked with its development time. Each colour service carries its development time, and the AI receptionist can book a manicure while the colour develops as a single visit.
+- A price for each stylist. Every service can have a different price for each stylist, and only stylists who do the service are offered for it.
+- The phone answered. Aria, the AI receptionist, answers day and night and books into the same diary, for £60 a month including VAT.
+- Commission as you go. Performance shows live takings, commission and self-employed settlement, at no extra charge.
+
+Where Daviana falls short today: there are no bulk email or SMS marketing campaigns, and no stock transfer between branches. It runs in six salons, far fewer than the big UK systems. If campaigns matter most to you, a system with them built in will suit you better.
+
+### Which hair salon software fits your salon?
+
+- You do a lot of colour. Put colour formulas, development time and colour costing first. Start with our hair colour software guide.
+- You are a self-employed or rent-a-chair stylist. You need cheap or free booking and simple payments; see salon software for self-employed stylists.
+- You run more than one hair salon. You need one client record across branches and reports per branch; see salon software for multiple locations.
+- You are on Phorest or Zenoti and want out. Check your notice date first: switching from Phorest and switching from Zenoti.
+- You want the diary free, with colour and the phone on the same record. That is what Daviana is built for. Start free and we move your clients, services and prices across for you.
+
+### Questions salon owners ask
+
+#### What is hair salon software?
+
+Hair salon software is the booking diary, till and client record a hairdresser runs the day on. Good hair salon software also keeps colour formulas on the client record, books colour with its development time, prices each service by the stylist doing it, records patch tests and works out commission.
+
+#### What is the best software for a hair salon in the UK?
+
+It depends on how much colour you do, how many stylists and branches you have, and whether you want a marketplace. A colour-heavy salon should put colour formulas, development time and colour costing first. Our UK salon software comparison sets out prices and contracts for Phorest, SalonIQ, Fresha, Booksy, Timely, Treatwell, Vagaro and Daviana, with sources.
+
+#### Is there free hair salon software?
+
+Yes. The Daviana Diary, which is the booking diary, till, client record and online booking, is free for any team size for as long as you use it, with no contract and no commission on bookings. Extras are paid: texts are 6p each, the AI receptionist is £60 a month and ColorLab is £80 a month, including VAT.
+
+#### Can hair salon software store colour formulas?
+
+Most can store a formula as a note. Check whether it sits on the client record where every stylist and branch can see it, and whether it is weighed and costed. In Daviana the formula sits on the client record, and with ColorLab every bowl is weighed on a Bluetooth scale and costed to the gram against the booking.
+
+#### Does Daviana work for a hair salon?
+
+Daviana was built inside GA Salons, a group of four London hair salons, and now runs in six working salons. It covers the diary, till, client record, online booking with deposits, colour costing with ColorLab, an AI receptionist and commission. It has no bulk email or SMS campaigns yet.
+
 ## How much does hair colour management software cost?
 
 Source: https://daviana.app/blog/how-much-does-hair-colour-software-cost/
