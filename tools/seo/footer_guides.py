@@ -2,6 +2,7 @@
 import os, re, sys
 root = sys.argv[1]
 LINKS = [
+    ("/hair-salon-software/", "Hair salon software"),
     ("/blog/best-salon-software-uk/", "Best salon software UK"),
     ("/blog/best-ai-receptionist-for-salons-uk/", "Best AI receptionists for salons"),
     ("/blog/best-hair-colour-management-software/", "Best hair colour software"),
