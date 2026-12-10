@@ -92,6 +92,31 @@
     };
   }
 
+  // ── Load Turnstile only once the page has loaded and the phone is idle (10 Dec 2026).
+  //    Loaded during page load, its challenge ran while visitors were tapping the form:
+  //    on iPhone Safari and in the Facebook app 57% of /trial/ taps took over 0.5 s,
+  //    against 0% on pages without it. A person needs far longer than this to fill the
+  //    form, so the token is still ready before they press the button.
+  var tsStarted = false;
+  function loadTurnstile() {
+    if (tsStarted) return;
+    tsStarted = true;
+    try {
+      var s = document.createElement('script');
+      s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?onload=sfTurnstileReady&render=explicit';
+      s.async = true;
+      document.head.appendChild(s);
+    } catch (e) { /* never block the form */ }
+  }
+  function whenIdle() {
+    if ('requestIdleCallback' in window) window.requestIdleCallback(loadTurnstile, { timeout: 2000 });
+    else setTimeout(loadTurnstile, 500);
+  }
+  if (document.readyState === 'complete') whenIdle();
+  else window.addEventListener('load', whenIdle);
+  // A slow image can hold up 'load'; don't let that leave the form without a token.
+  setTimeout(loadTurnstile, 8000);
+
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', decorateAll);
   } else {
