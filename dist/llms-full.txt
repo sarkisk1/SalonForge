@@ -142,6 +142,109 @@ Most can store a formula as a note. Check whether it sits on the client record w
 
 Daviana was built inside GA Salons, a group of four London hair salons, and now runs in six working salons. It covers the diary, till, client record, online booking with deposits, colour costing with ColorLab, an AI receptionist and commission. It has no bulk email or SMS campaigns yet.
 
+---
+
+## Which scale should a salon use to weigh hair colour?
+
+Source: https://daviana.app/blog/hair-colour-scales-for-salons/
+Published: 2026-12-10
+
+Any digital scale that reads to 1 g, has a tare button and takes a full bowl will weigh hair colour, and UK salon suppliers sell them for about £14 to £16. A Bluetooth scale linked to colour software costs more, but it saves every gram to the client's record and costs the bowl, so nobody has to write the formula down.
+
+### The short answer
+
+- A plain digital scale that reads to 1 g with a tare button weighs colour accurately; UK salon suppliers sell them for about £14 to £16.
+- A plain scale can't remember anything: someone still writes the formula down and works out the cost.
+- A Bluetooth scale linked to colour software saves each bowl to the client and costs it: SalonScale's is $60 (free on yearly plans), Vish's is $195 plus a tablet, and Daviana ColorLab uses an Acaia scale.
+- Buy one scale for every spot where two people mix at the same time.
+- A scale only pays if every bowl gets weighed; the worked example below shows how to size the saving.
+
+Search for "hairdressing colour scales" and you mostly get shop listings. This guide answers the question behind it: what a salon colour scale has to do, what a plain one costs in the UK, what a Bluetooth scale adds when it is linked to colour software (a hair color scale, on American sites), and how to work out whether weighing pays in your own colour bar.
+
+### What should a salon colour scale do?
+
+Five things matter more than the brand on the front.
+
+- Read to 1 g. Formulas are written in grams, so the scale has to show single grams. Some show 0.1 g, which helps with very small amounts of toner or additive.
+- Tare. One press zeroes the empty bowl, and again between shades, so you weigh only what goes in.
+- Room for a full bowl. A flat top wide enough for your bowls and a capacity well above a full mix. The Cool Blades scale below takes 2,000 g.
+- Wipe-clean. A glass or sealed top that colour and bleach will not stain or seep into.
+- A battery you can find. Most use a coin cell; keep a spare at the colour bar so a flat battery doesn't stop a mix.
+
+### What does a plain salon scale cost in the UK?
+
+Here are two that UK salon suppliers list today, with what each page says about them.
+
+|  | Price | Reads to | Capacity | Other |
+| --- | --- | --- | --- | --- |
+| Cool Blades, Hair Tools Digital Measuring Scales | £13.95 | 1 g | 2,000 g | Tare, tempered glass top, 160 × 160 mm, coin-cell battery included |
+| Solo Salon Supplies, Silky Colour Scales | £12.95 ex VAT, £15.54 including VAT | Not stated on the page | Not stated on the page | Tare, several units, compact for a workstation |
+
+Sources, checked 10 December 2026: Cool Blades and Solo Salon Supplies. Colour houses sell their own scales too; Schwarzkopf Professional's has a tare button, switches itself off and takes up to 5 kg, but its UK shop showed us no price.
+
+A plain scale does one job well: it shows the grams. What it can't do is remember them. Someone has to write the formula on a card or type it in, and the cost of the bowl is worked out later, if at all.
+
+### What does a Bluetooth colour scale add?
+
+A connected scale sends each gram to colour software as it is poured. The formula is saved to the client, the bowl is costed from your product prices, and the next visit starts from what was actually mixed rather than what someone remembered to write. Each colour tool handles the scale differently:
+
+|  | Scale it connects to | Scale price | Without a connected scale? |
+| --- | --- | --- | --- |
+| SalonScale | SalonScale Precision Bluetooth Scale, or an Acaia Pearl you already own | $60 plus shipping; free with yearly plans | Yes: use any scale and type the grams in |
+| Vish | Vish's own scale, with an iPad or Android tablet for each scale | $195 per scale, plus the tablet | Built around its scale |
+| Color Bar Manager | A compatible connected scale, added when you want one | Not published | Yes: start without a scale |
+| Daviana ColorLab | An Acaia precision scale over Bluetooth, guiding each pour to the gram | Ask us about the scale when you start | The scale is how ColorLab weighs and costs the bowl |
+
+Sources: SalonScale pricing and Vish pricing, checked 10 December 2026; Color Bar Manager pricing, checked 8 December 2026; our own ColorLab page. SalonScale and Vish price in US dollars, so your card provider converts at the day's rate. What each tool costs a month is in how much hair colour management software costs.
+
+### Will a scale pay for itself? A worked example
+
+Use three numbers from one mixing station: bowls mixed a week, the grams over-mixed on an average bowl (what is left to rinse away), and what a gram of colour costs you. Say a station mixes 40 bowls a week, over-mixes 8 g a bowl, and colour costs 14p a gram (a 60 g tube at £8.40).
+
+- Colour rinsed away = 40 × 8 g × 14p = £44.80 a week at that station.
+- If weighing halves the over-mix (your own estimate; this is an example, not a promise), the saving is £22.40 a week.
+- A plain £14 to £16 scale is paid back inside the first week, but only if someone actually weighs every bowl and the grams get used.
+- A connected tool adds a monthly fee. ColorLab at £80 a month including VAT is about £18.46 a week (£80 × 12 ÷ 52), so this one station covers it with £3.94 a week to spare; two stations at the same rate leave £26.34.
+
+Don't know your grams? Weigh what is left in ten bowls this week and take the average. If you only know your monthly colour bill, the free salon colour cost calculator works from that, and colour cost per gram, explained shows how to price a single bowl.
+
+### How many scales does a salon need?
+
+One for every spot where two people mix at the same time, not one per salon. A colour bar where two colourists mix together at 10am on a Saturday needs two. If you use Vish, each of those scales also needs its own tablet. Keep a plain scale as a spare: if a Bluetooth scale's battery dies mid-morning, the grams can still be weighed and typed in.
+
+### Should you buy a plain or a connected scale?
+
+- Start with a plain scale if you want to test whether weighing changes habits before paying for software, or if formulas are already written in grams on the client card. It is by far the cheapest way to start.
+- Choose SalonScale if you want the cheapest connected scale and the freedom to keep any scale you already own.
+- Choose Vish if you are staying on a booking system it connects to, such as Phorest, SalonIQ, Shortcuts or Zenoti; it works with the widest list. Our SalonScale vs Vish comparison covers the two side by side.
+- Choose Daviana ColorLab if you want the weighed formula, the bowl's cost and the appointment on one client record. It works inside the free Daviana diary, so it suits salons that will run their bookings on Daviana; it is not the pick if you are keeping another diary.
+
+The full feature comparison of the colour tools is in our guide to the best hair colour management software.
+
+### Questions salon owners ask
+
+#### What scale do hairdressers use to weigh colour?
+
+A small digital scale that reads to 1 g, with a tare button to take off the bowl's weight. Salon suppliers sell them from about £14, and colour brands sell their own. Salons that use colour software often use a Bluetooth scale instead, so each bowl's grams go straight onto the client's record.
+
+#### Do I need a Bluetooth scale for colour management software?
+
+Not always. SalonScale lets you type grams in from any scale, and Color Bar Manager lets you start without a scale. Vish is built around its own $195 scale with a tablet for each one, and Daviana ColorLab weighs with an Acaia precision scale over Bluetooth.
+
+#### How much does a salon colour scale cost in the UK?
+
+A plain salon colour scale costs about £14 to £16: Cool Blades sells one for £13.95 and Solo Salon Supplies sells Silky Colour Scales for £15.54 including VAT (checked 10 December 2026). SalonScale's Bluetooth scale is $60, free on yearly plans, and Vish scales are $195 each.
+
+#### How accurate does a hair colour scale need to be?
+
+Reading to 1 g is enough for most bowls, because formulas are written in whole grams. If you often mix very small amounts of toner or additive, a scale that shows 0.1 g makes those easier to hit.
+
+#### Can I use a kitchen scale for hair colour?
+
+It will weigh colour if it reads to 1 g and has a tare button. Keep it for the colour bar only, never for food, and choose one with a flat top you can wipe clean, because colour and bleach will end up on it.
+
+---
+
 ## How much does hair colour management software cost?
 
 Source: https://daviana.app/blog/how-much-does-hair-colour-software-cost/
@@ -2492,6 +2595,7 @@ Prices are as each company publishes them for the UK. Superscripts link to the s
 - You want new clients from an app. Fresha, Treatwell, Booksy and Vagaro all run consumer marketplaces. Fresha has the lowest software price and a 20% one-time fee per new marketplace client. Treatwell takes 35% of a new client's first booking, and nothing on repeats. Booksy charges a flat monthly fee and only takes a new-client fee when you switch Boost on. Vagaro starts at £20 a month for one calendar and takes a one-time 20% on brand-new clients from its marketplace or partner network; see Daviana vs Vagaro.
 - You want the lowest price with no marketplace. Timely starts from £4 a week with unlimited team members and no new client fees, though the weekly price rises with bookings. See Daviana vs Timely.
 - You are a larger salon or a group that wants an established UK system. Phorest and SalonIQ both fit. Phorest is priced by quote on a one-year contract; SalonIQ publishes a starting price and a setup fee. See Daviana vs Phorest and Daviana vs SalonIQ.
+- You run a hair salon that does a lot of colour. Put colour formulas, development time, prices by stylist and patch tests ahead of the marketplace question. Our guide to hair salon software lists what to ask any supplier.
 - You want the diary, colour costing and the phone in one system. Daviana's salon booking system has a free diary and till for any team size, with no marketplace and no minimum term. Its ColorLab weighs and costs colour to the gram, and its AI receptionist books calls into the same diary. Texts, ColorLab and the AI receptionist are paid extras.
 
 ### Which salon software can answer the phone with AI?
@@ -2584,7 +2688,6 @@ Usually yes, but what moves depends on what your current system lets you export.
 - Vagaro Support: Vera Receptionist chatbot (what it does, UK pricing) — checked 2026-10-20
 
 Fresha, Treatwell, Booksy, Vagaro, Vera, Timely, SalonIQ, IQ Connect, Callpad, Phorest and Textie Bestie are trademarks of their owners. We are not affiliated with any of them. Prices and terms change, so check with each company before deciding.
-
 ---
 
 ## What is the best AI receptionist for a UK salon?
