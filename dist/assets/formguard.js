@@ -112,10 +112,16 @@
     if ('requestIdleCallback' in window) window.requestIdleCallback(loadTurnstile, { timeout: 2000 });
     else setTimeout(loadTurnstile, 500);
   }
-  if (document.readyState === 'complete') whenIdle();
-  else window.addEventListener('load', whenIdle);
-  // A slow image can hold up 'load'; don't let that leave the form without a token.
-  setTimeout(loadTurnstile, 8000);
+  // Only pages that opt in load Turnstile (10 Dec 2026). The sign-up forms (/trial/ in every
+  // language) and /aria/ text a code before anything happens, which a fake number can't pass,
+  // so they don't need it. /ai-receptionist/'s "Have Aria ring me" rings with no code step and
+  // sets window.sfTurnstile = 1. The honeypot and render-time fields stay on every form.
+  if (window.sfTurnstile) {
+    if (document.readyState === 'complete') whenIdle();
+    else window.addEventListener('load', whenIdle);
+    // A slow image can hold up 'load'; don't let that leave the form without a token.
+    setTimeout(loadTurnstile, 8000);
+  }
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', decorateAll);
