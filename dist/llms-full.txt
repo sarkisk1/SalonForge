@@ -3013,7 +3013,7 @@ Yes, if it is written into the stylist's pay terms before they start and the pay
 ## Salon no-show policy template (UK, 2026): what should it say?
 
 Source: https://daviana.app/blog/salon-no-show-policy/
-Published: 2026-09-22  ·  Updated: 2026-11-06
+Published: 2026-09-22  ·  Updated: 2026-12-13
 
 A good salon no-show policy says four things in plain words: how much notice a client must give to cancel, what happens if they give less, what happens if they do not turn up, and which bookings need a deposit. Keep it short, show it before the client books, and never charge more than the empty chair actually costs you.
 
@@ -3144,9 +3144,11 @@ A few habits make it easier:
 
 That last point is the one salons most often miss. A client who tries to cancel at 9pm and reaches voicemail has done the right thing, and still leaves you with an empty chair unless someone hears the message in time. Our piece on after-hours salon calls covers how much of that happens outside opening hours.
 
-### What should your booking system do for you?
+### Which salon software can charge a no-show or cancellation fee?
 
-A policy lives or dies on whether the booking system backs it up without the desk having to remember. The things worth checking in any salon software:
+Most UK salon booking systems can, usually by keeping a deposit taken when the client books, or by charging a card saved at booking if the client does not come. Fresha, Booksy, Phorest, Timely, Vagaro, SalonIQ and Daviana all take deposits at booking (checked against each company's own pages on 4 November 2026). Where they differ is in who decides the charge and what happens to a booking nobody paid for.
+
+A policy lives or dies on whether the booking system backs it up without the desk having to remember. Before you rely on any salon software to charge the fee, check four things:
 
 - Can it take a deposit when the client books online, with rules by percentage and booking value?
 - When a client cancels, can the desk choose to keep or refund the deposit, with the reason recorded?
@@ -3176,6 +3178,10 @@ Most salons take a percentage of the booking, often somewhere between 20 and 50 
 #### Should a salon charge a regular client who misses one appointment?
 
 The policy should apply to everyone, but it helps to give the desk one discretionary waiver per client for a genuine emergency, logged against the client record. That keeps goodwill with loyal clients while making repeat no-shows visible.
+
+#### What salon software can charge cancellation fees?
+
+Most UK salon booking systems can, either by keeping a deposit taken at booking or by charging a card the client saved when they booked. Fresha, Booksy, Phorest, Timely, Vagaro, SalonIQ and Daviana all take deposits at booking; our deposits comparison shows how each one handles it. In Daviana the desk chooses whether to keep or refund the deposit when a client cancels, and the reason is recorded. Whatever the software, the fee only holds up if the client saw your policy before booking.
 
 #### Can a salon charge a saved card for a no-show?
 
