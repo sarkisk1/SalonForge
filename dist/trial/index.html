@@ -1141,6 +1141,8 @@ window.SF_QUIZ=function(){var sp=ans.specialism||((document.getElementById('tr-s
     btn.disabled = true; btn.textContent = 'Sending…';
     try {
       if (PLAN) data.plan = PLAN;
+      // 13 Dec 2026: bot check token (/assets/trial-guard.js), '' when switched off.
+      if (window.sfTrialToken) { const tt = await window.sfTrialToken(btn); if (tt) data.turnstileToken = tt; }
       const res = await fetch(TRIAL_API, {
         method:'POST',
         headers:{'Content-Type':'application/json'},
@@ -1343,7 +1345,11 @@ window.SF_QUIZ=function(){var sp=ans.specialism||((document.getElementById('tr-s
   function $(id){ return document.getElementById(id); }
   function ev(n, l){ try { if (window.gtag) gtag('event', n, {event_category:'trial', event_label: l || ''}); } catch (_) {} }
   function post(path, body){
-    return fetch(API + path, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(body)})
+    // 13 Dec 2026: every code send carries a fresh bot-check token (/assets/trial-guard.js).
+    var withToken = (path === '/phone/send' && window.sfTrialToken)
+      ? window.sfTrialToken().then(function(t){ return t ? Object.assign({}, body, {turnstileToken: t}) : body; })
+      : Promise.resolve(body);
+    return withToken.then(function(b){ return fetch(API + path, {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(b)}); })
       .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){ return {ok: r.ok, status: r.status, j: j}; }); });
   }
   function err(id, msg){ var e = $(id); e.textContent = msg || ''; e.classList.toggle('on', !!msg); }
@@ -1816,7 +1822,7 @@ body>.tr-wrap.tr-foot{flex:1 0 auto;width:100%;display:flex;flex-direction:colum
  body:has(#tr-spec-f:not([hidden])) .tr-field{margin-bottom:12px!important}
  body:has(#tr-spec-f:not([hidden])) .tr-reassure{display:none}
 }
-</style><!-- these block the parser: keep them below the page CSS, or the page paints tall and then jumps --><script src="/assets/intl-phone.js?v=2"></script><script src="/assets/formguard.js?v=3"></script><script src="/assets/leadfix.js?v=1"></script>
+</style><!-- these block the parser: keep them below the page CSS, or the page paints tall and then jumps --><script src="/assets/intl-phone.js?v=2"></script><script src="/assets/formguard.js?v=3"></script><script src="/assets/trial-guard.js?v=1"></script><script src="/assets/leadfix.js?v=1"></script>
 
 <!-- sf-resume: fill the form back in from the reminder link (my.daviana.app/api/public/trial/lead/resume) --><script>
 (function(){
