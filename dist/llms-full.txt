@@ -1065,7 +1065,7 @@ Superscripts link to the sources at the foot of the page. Prices are as each com
 - SalonIQ, for a UK group that wants marketing. Several locations from a single account, with centralised reporting, group dashboards and shared client data, from £47 a month for a solo stylist plus a setup fee that includes data migration. Its pricing page and its terms describe the commitment differently, so ask which applies to you. See SalonIQ vs Zenoti and Daviana vs SalonIQ.
 - Timely, for two or three sites on a budget. From £4 a week with unlimited team members, multiple locations in every plan and 14 days' notice. The bill adjusts with your bookings, so price it on your real volume. See Timely alternatives.
 - Vagaro, for a low fixed price. £20 a month for one calendar for the first six months, then the page shows £30, with extra calendars at £10 up to seven licences. Since 14 July 2026 it takes a one-time 20% fee on brand-new clients from its marketplace and partner network; you avoid it by removing your marketplace listing. See Daviana vs Vagaro.
-- Daviana, for a salon or small group that wants monthly terms. A salon booking system and till that is free for any team size and any number of branches, with one client record across them and no minimum term. Extras are paid only if you switch them on: an AI receptionist that answers by voice and books into the diary, and colour weighed and costed to the gram with ColorLab. We run in six working salons, so weigh the track record too. See Daviana vs Zenoti.
+- Daviana, for a salon or small group that wants monthly terms. A salon booking system and till that is free for any team size and any number of branches, with one client record across them and no minimum term. Extras are paid only if you switch them on: an AI receptionist that answers by voice and books into the diary, and colour weighed and costed to the gram with ColorLab. We run in six working salons, so weigh the track record too. See Daviana vs Zenoti and Phorest vs Zenoti.
 
 ### What does Zenoti still do better?
 
@@ -1415,6 +1415,8 @@ Yes. Daviana's diary and till are free forever for any team size, and Square App
 - Fresha, Booksy and Timely have no free plan on their pricing pages.
 - On the software alone, only Daviana stays at £0 when a team grows past four people or opens a second branch.
 - Check what the free plan leaves out: text reminders, deposits, a second location, commission.
+
+Start free, no card
 
 Free means different things on different pricing pages. Some systems are free up to a cap on bookings or staff, some are free for one location only, and some make their money on every card payment. This guide sets out what each free plan includes, what it leaves out, and what each system's software costs as your team grows.
 
@@ -1986,15 +1988,16 @@ Phorest, Timely, Fresha, Booksy and Daviana all keep consultation forms on the c
 
 ---
 
-## What should a salon POS system do?
+## What is the best salon POS system in the UK?
 
 Source: https://daviana.app/blog/salon-pos-system-uk/
-Published: 2026-10-22  ·  Updated: 2026-11-06
+Published: 2026-10-22  ·  Updated: 2026-12-15
 
-A salon POS system is the till that takes payment for a visit. A good one cashes out against the booking, so services, retail, tips and the payment method land on one bill, credited to the right stylist. Most salons don't need a separate POS: they need a booking system whose till does this, and a card reader.
+For most UK salons the best POS system is the till inside their booking system, as long as it cashes out against the booking, so services, retail, tips and the payment method land on one bill, credited to the right stylist. Below we compare seven UK options on software price and card fees, then give an 8-point checklist and a worked bill.
 
 ### The short answer
 
+- Fresha (1.19% + 20p), Booksy (1.29% + 20p + VAT) and Square (1.75%) publish their in-person card rates; Phorest is quote only; Daviana's diary and till are free and take cards through Stripe.
 - Cash out from the appointment, not from a blank keypad, so nothing is typed twice.
 - Split one bill across card, cash, gift voucher and a deposit already paid, and refuse to close it if the parts don't add up.
 - Record services, retail and tips against the stylist who earned them.
@@ -2049,6 +2052,24 @@ Here is a Saturday bill that trips up a weak till. Sam does a root colour, Jo do
 Three payments, two stylists, one product and a tip, all on one visit. When the till gets it right, Sam is credited with £78 of services, £29 of retail and £10 in tips; Jo with £42 of services and £5 in tips. The voucher shows £0 left, the deposit is used up rather than left hanging, and one bottle comes off the retail count. Nobody touches it again at the end of the day.
 
 Now run it on your own till. Take a real busy-day bill with the most payment types you see, and ring it up. Then time how long the end-of-day match takes. If it is 15 minutes a day, six days a week, that is about 6.5 hours a month. At £14 an hour, put in your own rate, that is roughly £91 a month, or £1,092 a year, spent checking the till against the diary.
+
+### Which salon POS systems are best in the UK?
+
+For a salon, the POS is only as good as the booking system behind it, so this compares the till that comes with each system. Prices and card fees are as published on each UK page.
+
+|  | Software price | In-person card fee | Best for |
+| --- | --- | --- | --- |
+| Daviana | Diary and till free for any team size | Through Stripe on a Stripe card reader; ask us for the current rate | Salons that want services, retail, tips and colour on one bill, credited per stylist, with no software fee |
+| Phorest | Quote only | Quote only (PhorestPay) | Larger salons that want marketing and retention tools in the same system |
+| SalonIQ | From £47 a month for a solo stylist; setup from £175 plus VAT | Ask SalonIQ; the amount goes from SalonIQ straight to an integrated card terminal | UK salons and groups that want a UK supplier with integrated card terminals |
+| Fresha | £14.95 a month on your own; £9.95 a month per team member | 1.19% + 20p; card terminal from £6.95 a month | Salons that also want marketplace bookings (20% one-time fee on new marketplace clients) |
+| Booksy | £40 a month plus £5 per extra team member, plus VAT | 1.29% + 20p + VAT; Tap to Pay 0.99% + 20p + VAT | Barbers and solo professionals taking payment on a phone |
+| Timely | From £4, £7 or £9 a week by plan | 1.59% + 5p (checked 13 October 2026) | Small salons that want simple payments with unlimited team members |
+| Square | £0 a month for a single location; paid plans £29 and £69 a month | 1.75% for UK cards | Very small salons that want a low-cost till, with or without a separate booking system |
+
+Sources, checked 15 December 2026 unless shown: Fresha pricing, Booksy pricing, Square pricing and Square for beauty, SalonIQ (integrated card terminal), and Timely pricing. Phorest, SalonIQ and Timely plan prices are from our UK salon software comparison, checked in October 2026; card rates for each provider are worked through in our salon card machine fees guide.
+
+Where each one wins: Booksy has the lowest published in-person rate if you take payment by Tap to Pay on a phone. Fresha's rate is low but its marketplace fee applies to new clients it sends you. Square is the cheapest way to start with a till alone. Phorest and SalonIQ suit salons that want marketing and team tools in the same system as the till. Daviana costs nothing for the diary and till, so the card rate is the only running cost of taking payment.
 
 ### How much does a salon POS system cost in the UK?
 
@@ -5022,7 +5043,7 @@ On these numbers Zenoti comes to about three times SalonIQ in year one for a sin
 - If colour is a big cost. ColorLab weighs and costs colour to the gram, £80 a month including VAT.
 - Not if campaigns bring your bookings. Daviana does not send bulk text or email campaigns today; SalonIQ does.
 
-Looking wider? See SalonIQ alternatives and Zenoti alternatives, or Daviana head to head with SalonIQ and Zenoti. Running several sites? Read salon software for multiple locations, and before you sign anything, which salon software has no long-term contract.
+Looking wider? See SalonIQ alternatives and Zenoti alternatives, or Daviana head to head with SalonIQ and Zenoti, or Phorest vs Zenoti. Running several sites? Read salon software for multiple locations, and before you sign anything, which salon software has no long-term contract.
 
 ### Questions about SalonIQ and Zenoti
 
@@ -5057,6 +5078,119 @@ From both, with limits. SalonIQ lets you export clients and reports in the app, 
 - Zenoti: how UK salons use Zenoti (£400+ a month per location, 4 to 8 weeks, who it fits), checked 2026-12-09
 
 SalonIQ, IQ Connect, Callpad and Zenoti are trademarks of their owners. We are not affiliated with, endorsed by or partnered with either company. This page reflects publicly available information on the date shown; either company may since have changed what it offers, so check with them directly before deciding.
+
+---
+
+
+## Phorest vs Zenoti: which suits a UK salon or salon group?
+
+Source: https://daviana.app/compare/phorest-vs-zenoti/
+Published: 2026-12-16
+
+Choose Phorest if you run one to a few UK salons or clinics with 3 or more staff and want salon marketing, loyalty and consultations, with UK support on call Monday to Saturday. Choose Zenoti if you run a chain, spa or medspa group and can budget £400 or more a month per location, the figure its own UK guide gives. Both are quote only, with yearly renewals.
+
+Written by Daviana, which makes a third option, the Daviana salon booking system. Every Phorest and Zenoti fact below is sourced and dated, checked 2026-12-16. We have tried to be fair; if anything here is out of date, tell us and we will correct it.
+
+### Phorest suits you if
+
+You run one to a handful of salons or clinics with 3 or more staff, want marketing, loyalty, reviews and consultation forms built for salons, and want a local team on the phone six days a week.
+
+### Zenoti suits you if
+
+You run many sites, a franchise, a spa or a medspa, want payroll, inventory and AI agents in one platform with 24/7 support, and can take a quote, an order form and a yearly renewal.
+
+### How do Phorest and Zenoti compare?
+
+As each company publishes it, checked 16 December 2026. Superscripts link to the sources at the foot of the page. Daviana is in the last column for salons weighing a third option.
+
+|  | Phorest | Zenoti | Daviana |
+| --- | --- | --- | --- |
+| Monthly price | Quote only, by plan: Starter (for 3+ staff), Grow, Ultimate and Elite. Every plan has unlimited staff and devices. No free trial; a demo instead. | Quote only; multi-location pricing is set by your footprint. Its UK guide says to budget £400+ a month per location. | Diary and till free for any team size and any number of branches. Paid extras only if you switch them on. |
+| Setup | Set-up, import of your clients, staff and products, and training, with an onboarding specialist. | A one-time, non-refundable setup fee per location at Zenoti's current rates. Its UK guide says 4 to 8 weeks for a full deployment. | No setup fee. We set your salon up with you and move your clients and prices across. |
+| Contract and notice | One year from when Phorest accepts your order, renewing automatically for a year at a time. Written notice at least two months before the anniversary; leave early and you owe the rest of the year. | Initial term set in your order form, then automatic one-year renewals; either side gives 60 days' notice before the term ends. | No minimum term; cancel any month. |
+| Price rises | Not published. We found no price-rise clause in its UK terms; ask for the renewal price in writing. | Up to 20% at each renewal unless the order form says otherwise, and at any time on 60 days' written notice. | Prices are on our pricing page. |
+| Texts and marketing | SMS and email marketing suite, automated reminders and loyalty (Treatcard) from Starter; review and win-back tools from Grow; a branded client app from Ultimate. | Voice, SMS and messaging included, with usage billed by consumption and optional base packs. | Texts 6p each including VAT; email and app reminders free. No bulk campaigns today. |
+| AI tools | Front Desk AI handles booking requests and questions by SMS and WhatsApp. We did not find a voice receptionist on its AI page. | A voice AI Receptionist that answers every call and books, among AI agents that need the AI Plus package. Quote only. | Aria answers by voice and books into the Daviana diary, £60 a month including VAT. |
+| Several locations | Multi-location supported, with staff rosters, performance and commission across all your locations. | Multi-location and franchise management; built for salons, spas, medspas, gyms and barbershops from one site to enterprise. | One client record across branches; staff can work at more than one branch. |
+| Support | A local support team on call Monday to Saturday, on every plan. | 24/7 global support for every customer; a dedicated customer success manager on AI Plus. | The Daviana team, by chat and email. |
+| Leaving and your data | Run its reports and client exports yourself, free, at any time. An export by Phorest's engineers takes up to 15 business days once fees are paid. Data may be destroyed 60 days after the end. | One CSV export if asked within 30 days of the end, charged on time and materials; data may be deleted after that. | Ask us on the demo what comes with you. |
+
+### Which one costs less for your salon?
+
+Neither publishes a price, so the only honest answer comes from two written quotes. What each company does publish points one way: Zenoti's own UK guide prices it at £400 or more a month per location, and says it may not be the best fit for a single independent salon. Phorest's plans start for salons with 3 or more staff.
+
+For scale: in our own experience, one London branch on Phorest came to between £155 and £169 a month including VAT, with one month at £200. That was a couple of years ago on our package, so treat it as a sense of size, not a price list.
+
+#### A worked example with your own numbers
+
+Take one salon in its first year. Put your own Phorest quote and number of sites in place of ours; we use £160 a month for Phorest only as an example.
+
+- Phorest: your quote × 12. At £160 a month that is £1,920 a year, before card fees and paid texts.
+- Zenoti: £400 × 12 = £4,800 or more by its UK guide, plus the setup fee for the location (not published) and your call and text usage. Multiply by your number of sites.
+- Daviana: the diary and till are £0. Adding the AI receptionist is £60 × 12 = £720 a year including VAT.
+
+Then check the exit cost. If you are on Phorest now and moving, your notice has to reach Phorest two months before your anniversary or you pay another year; on Zenoti it is 60 days before the term ends. Price the phone too: work out what unanswered calls cost you with our free missed call calculator.
+
+### Which one is easier to leave?
+
+Phorest, on what each publishes. Its UK terms let you run your own client and sales exports at any time, free, so you can take everything before the contract ends. Zenoti sends one CSV export if you ask in writing within 30 days of the end, charged on time and materials. Both renew for a year if you miss the notice date, so put the date in your diary the day you sign. Leaving Phorest? Our guide to switching from Phorest lists every report to run.
+
+### Where Phorest wins
+
+- Built for salons: marketing, loyalty, reviews, consultation forms and courses sold online, in plans made for salons and clinics.
+- A local support team on call Monday to Saturday, on every plan.
+- Your data, any time: run your own exports, free, without waiting for an engineer.
+- A smaller step up: plans start for teams of 3 or more, where Zenoti's guide says it may not suit a single independent salon.
+
+### Where Zenoti wins
+
+- Scale: franchises, spas and medspas across many sites, with payroll, inventory and business intelligence in one platform.
+- A voice AI receptionist that answers calls and books, with more AI agents on AI Plus.
+- 24/7 global support, white-glove data migration, and a dedicated customer success manager on AI Plus.
+- Wider business types: one system for a group that also runs gyms or medical aesthetics.
+
+### Where does Daviana fit?
+
+- If the yearly renewal is why you are looking. The diary and till are free for any team size and any number of branches, with no minimum term.
+- If the phone is the problem. Aria answers by voice and books into the same diary, £60 a month including VAT.
+- If colour is a big cost. ColorLab weighs and costs colour to the gram, £80 a month including VAT.
+- Not if campaigns bring your bookings. Daviana does not send bulk text or email campaigns today; Phorest does.
+
+Looking wider? See Phorest alternatives and Zenoti alternatives, Daviana head to head with Phorest and Zenoti, or SalonIQ vs Zenoti. Running several sites? Read salon software for multiple locations, and before you sign anything, which salon software has no long-term contract.
+
+### Questions about Phorest and Zenoti
+
+#### Is Phorest or Zenoti cheaper?
+
+Neither publishes a price, so you need a quote from each. Zenoti's own UK guide says to budget £400 or more a month per location, plus a one-time setup fee per location and usage-based charges for voice and text. Phorest quotes by plan (Starter, Grow, Ultimate, Elite). In our own experience, one London branch on Phorest cost between £155 and £169 a month including VAT, a couple of years ago. Prices will have moved, so ask both for a written quote for your team and sites.
+
+#### Do Phorest and Zenoti have long contracts?
+
+Yes, both renew for a year at a time. Phorest's UK terms set a one-year contract that renews automatically unless you give written notice at least two months before the anniversary, and leaving early means paying the rest of the year. Zenoti's first term is set in your order form, then it renews for a year at a time unless either side gives 60 days' notice before the term ends. Zenoti can raise fees by up to 20% at renewal and, on 60 days' notice, at any time.
+
+#### Which is better for a salon group?
+
+For a few UK salons, Phorest: it supports several locations, with staff rosters, performance and commission across all of them, and a local support team on call Monday to Saturday. For a chain, franchise, spa or medspa group across many sites, Zenoti: payroll, inventory and AI agents in one platform and 24/7 global support. Zenoti's own UK guide says it may not be the best fit for a single independent salon.
+
+#### Do Phorest and Zenoti have an AI receptionist?
+
+Zenoti has a voice AI Receptionist that answers calls and books; its AI agents need the AI Plus package, quote only. Phorest's AI features page lists Front Desk AI, which handles booking requests and questions by SMS and WhatsApp; we did not find a voice receptionist there. Daviana's Aria answers calls by voice and books into the Daviana diary for £60 a month including VAT.
+
+#### How do I get my data out of Phorest or Zenoti?
+
+From Phorest, run its own reports and client exports yourself, free, at any time; an export done by Phorest's engineers takes up to 15 business days once all fees are paid, and Phorest may destroy your data 60 days after the contract ends. From Zenoti, ask in writing within 30 days of the end for one CSV export, charged on time and materials; your data may be deleted after that.
+
+### Sources
+
+- Phorest: UK pricing (plans Starter, Grow, Ultimate, Elite; quote only; no free trial; set-up and training; support Mon to Sat), checked 2026-12-16
+- Phorest: UK terms and conditions (13.1 term, renewal and notice; 13.4(c) data and engineer export), checked 2026-12-16
+- Phorest: AI features (Front Desk AI by SMS and WhatsApp), checked 2026-12-16
+- Phorest: features (multi-location, rosters, performance and commission), checked 2026-12-16
+- Zenoti: pricing and plans (quote only, usage billing, AI Receptionist, AI Plus, support, size), checked 2026-12-16
+- Zenoti: terms and conditions, last updated 17 April 2026 (3.6 fee changes, setup fee, 13.1 renewal, 13.2(d) notice, 13.3(g) data), checked 2026-12-16
+- Zenoti: how UK salons use Zenoti (£400+ a month per location, 4 to 8 weeks, who it fits), checked 2026-12-16
+
+Phorest, PhorestPay, Treatcard and Zenoti are trademarks of their owners. We are not affiliated with, endorsed by or partnered with either company. This page reflects publicly available information on the date shown; either company may since have changed what it offers, so check with them directly before deciding. Our Phorest price is from our own invoices, not a published price.
 
 ---
 
@@ -5264,7 +5398,7 @@ Superscripts link to the sources at the foot of the page.
 - SalonIQ. The closest like-for-like: UK salon software with marketing tools and no marketplace, from £47 a month for a solo stylist plus a setup fee. Ask about the contract: its pricing page says no long-term contracts with 60 days' notice, but its terms set a 12-month initial term. See Daviana vs SalonIQ.
 - Booksy. A flat £40 a month plus £5 per extra team member (plus VAT), no commitment, and a consumer app if you want new clients. See Daviana vs Booksy.
 - Vagaro. A marketplace system with a low UK price: £20 a month for one bookable calendar, plus £10 a month for each extra up to seven licences, and no contract. Since 14 July 2026 it takes a one-time 20% fee when a brand-new client books through its marketplace or partner network (Yelp, Google, Apple Maps). You can avoid the fee by taking your listing off its marketplace, but then new clients cannot find you there. See Daviana vs Vagaro.
-- Daviana. A salon booking system and till that is free for any team size, no marketplace and no minimum term. Where Phorest adds colour through a third-party integration such as Vish, Daviana weighs and costs colour with ColorLab and answers the phone with an AI receptionist, all on the same client record. See Daviana vs Phorest.
+- Daviana. A salon booking system and till that is free for any team size, no marketplace and no minimum term. Where Phorest adds colour through a third-party integration such as Vish, Daviana weighs and costs colour with ColorLab and answers the phone with an AI receptionist, all on the same client record. See Daviana vs Phorest. Weighing Zenoti instead? Read Phorest vs Zenoti.
 
 ### What Phorest still does better
 
@@ -5676,6 +5810,101 @@ Posh, Moneypenny, Answer.co.uk, SinglePoint Calls, Ansacom and Virtual Salon Ser
 ---
 
 # Questions about Daviana
+
+---
+
+
+## Which salon software has the best staff target features in the UK?
+
+Source: https://daviana.app/blog/salon-staff-targets-software-uk/
+Published: 2026-12-15
+
+The best one sets each stylist a fair target from their own history, shows them where they stand on their phone as the day rings up, and reads the same sales figures as commission. Phorest, SalonIQ, Timely and Daviana all have staff targets. They differ on who sets the number, what it can measure and whether it costs extra.
+
+### The short answer
+
+- A good target is set from the stylist's own past takings, not a round number the owner likes.
+- Stylists should see progress live on their phone, from the same sales the till records.
+- Phorest's Staff Goals cover retail, services, client visits, rebooking and average bill, but only on some plans.
+- SalonIQ and Timely both let you set targets and track the team against them.
+- Daviana sets each stylist's monthly target from their best recent month, plus a stretch for seniority, at no extra cost.
+
+Most salons already have targets. They live in a manager's head, a spreadsheet or a whiteboard in the staff room, and stylists find out how they did when payslips arrive. Salon software can do better than that, because it already holds every sale. This guide sets out what a staff target feature should do, how the main UK salon systems compare, and a worked example for setting a fair target with your own numbers.
+
+### What should a staff target feature do?
+
+Four things, and most of the value is in the first two:
+
+- Start from real history. A target built from what the stylist actually took last month, or in the same month last year, is one they believe. A target of "£8,000 because that's what we need" is one they ignore.
+- Show progress live. If a stylist can see at 2pm that a retail sale would put them back on pace, the target changes what they do today. A report at the end of the month only explains what already happened.
+- Measure what you want more of. Service takings, retail, rebooking and average bill pull in different directions. Pick one or two, not five.
+- Read the same figures as pay. If the target screen says £6,100 and the commission report says £5,850, you have an argument, not a motivator.
+
+### Which UK salon systems have staff targets?
+
+|  | Who sets the target | What it can measure | Where staff see it | Worth knowing |
+| --- | --- | --- | --- | --- |
+| Daviana | Set automatically from each stylist's history: the best of last month or the same month last year, plus a stretch for seniority | Service and retail takings for the month | Performance, the team app, updating as the till rings up, with team leaderboards | Included with the free diary, alongside commission and tips |
+| Phorest | The stylist or a manager picks a metric, a target and a timeframe | Retail sales, service sales, client visits, rebooking rate, average total, retail or service bill | The Phorest Go app, with progress bars, push notifications and a manager view | Staff Goals is limited to certain subscription packages; goals can carry a custom reward |
+| SalonIQ | You set targets and minimum standards for chosen KPIs | The KPIs you choose | The Team App shows if each person is on or off track | Sends automated end of day, week and month performance summaries |
+| Timely | You set staff targets | Services completed, products sold and rebooking rates | Staff reports | Targets sit inside Timely's staff management features |
+
+Sources, checked 15 December 2026: Phorest: Staff Goals, SalonIQ: team engagement and Timely: staff management. Daviana's targets are described on our salon staff performance app page.
+
+Where each one wins: Phorest measures the most things and lets stylists set their own goals, which suits a salon that wants staff to own their development. SalonIQ's minimum standards suit an owner who wants a floor as well as a goal. Timely is the simplest if you mainly want to see rebooking and retail per person. Daviana does the target-setting for you, so nobody has to agree a number in a review, and the target, the leaderboard and commission all read one set of sales.
+
+### How do you set a fair target for a stylist? A worked example
+
+Put in your own numbers. Say Amira, a senior stylist, took £6,200 last month and £5,800 in the same month last year.
+
+- Start from the better month: £6,200.
+- Add a stretch for seniority. Pick your own figure; here we use 5% for a senior: £6,200 × 1.05 = £6,510.
+- Turn it into a daily pace. With 22 working days: £6,510 ÷ 22 = £296 a day.
+- Check halfway. After 11 days she has taken £3,000. Pace says £3,256, so she is £256 behind. To finish on target she needs £3,510 ÷ 11 = £319 a day for the rest of the month.
+
+The formula is: the better of last month and the same month last year × (1 + stretch) ÷ working days. The halfway check is the part that matters. £23 a day more is one retail product or one add-on treatment, which is something a stylist can act on this afternoon. "You're 4% down" at the end of the month is not.
+
+Use a smaller stretch, or none, for someone new or returning from leave, and set the target per stylist rather than one figure for the whole team.
+
+### Should targets be on takings, retail or rebooking?
+
+Takings are the easiest to understand and the hardest to argue with, because the till already records them. Retail targets work well when retail is a known gap, but a retail-only target can push staff into selling clients products they don't need. Rebooking rate is the best sign of a loyal column, but it moves slowly and is easy to game by booking a client who later cancels.
+
+A good starting point for most salons is one takings target per stylist, with rebooking watched on the side. Add a second target only when the first one is working.
+
+### How do targets fit with commission?
+
+Often a target is the line where a higher commission rate starts. That only works if the stylist can see both on the same screen, from the same sales. Our salon commission structure guide covers flat, tiered and threshold schemes, and why live commission tracking stops payday disputes explains why the numbers have to come from the real diary.
+
+Two cautions. A tiered rate that jumps at the target can make a stylist hold back a sale until the next month, so check how your system treats the tier boundary. And for employed stylists, commission can count towards the minimum wage but a missed target can't take pay below it.
+
+### What should you ask a supplier?
+
+- Who sets the target, and can it be worked out from each stylist's history?
+- Is it on every plan, or an upgrade?
+- Does the stylist see progress live on their phone, or only in a report?
+- Do the target, the leaderboard and commission read the same sales?
+- Can you set different targets for juniors, seniors and part-timers?
+
+In Daviana, targets come with the free salon booking system: the diary and till record every sale, and each stylist opens Performance to their own takings, target, tips and commission for the day and the month so far. For the wider picture of what each system costs, read how much salon software costs in the UK.
+
+### Questions salon owners ask
+
+#### Which salon software has the best staff target features in the UK?
+
+The one that sets each stylist a fair target from their own history, shows progress live on their phone and reads the same sales as commission. Phorest's Staff Goals measure the most things but come only on some plans. SalonIQ adds minimum standards. Timely tracks services, products and rebooking. Daviana sets the target automatically from each stylist's best recent month, at no extra cost.
+
+#### How do you set a sales target for a hairdresser?
+
+Take the better of their last month and the same month last year, add a small stretch for seniority, and divide by working days to get a daily pace. For £6,200 last month and a 5% stretch, the target is £6,510, or £296 a day over 22 days.
+
+#### Should salon staff targets include retail?
+
+Only if retail is a known gap. A takings target is easier to understand and already includes retail. A retail-only target can push stylists into selling products clients don't need, so most salons start with one takings target and add retail later.
+
+#### Can a missed target reduce a stylist's pay below the minimum wage?
+
+No. For employed stylists, commission can count towards the minimum wage, but total pay for the hours worked must still reach it whatever happens to the target.
 
 ---
 

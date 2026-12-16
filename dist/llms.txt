@@ -56,6 +56,7 @@ Sourced from each company's own published pages and dated. Each states plainly w
 - [Daviana ColorLab vs Vish](https://daviana.app/compare/daviana-vs-vish/): hair colour management software compared; Vish plugs into your existing booking system, ColorLab shares the Daviana diary's record.
 - [SalonScale vs Vish](https://daviana.app/compare/salonscale-vs-vish/): two colour bar tools compared for UK salons staying on their booking system; price by team size, scales, Phorest/Square/SalonIQ integrations.
 - [SalonIQ vs Zenoti](https://daviana.app/compare/saloniq-vs-zenoti/): two UK salon systems head to head; SalonIQ's price by bookable staff (from £47 a month) against Zenoti's quote (£400+ a location by its UK guide), contract and renewal terms, AI receptionists, multi-site tools, data on leaving.
+- [Phorest vs Zenoti](https://daviana.app/compare/phorest-vs-zenoti/): two quote-only salon systems head to head for UK salons; Phorest's plans (Starter to Elite, one-year contract, two months' notice) against Zenoti's quote (£400+ a location by its UK guide, yearly renewals, up to 20% rise at renewal), AI tools, multi-site features and how to get your data out of each.
 - [Daviana vs Timely](https://daviana.app/compare/daviana-vs-timely/)
 
 ## Journal
