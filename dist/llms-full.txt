@@ -1713,6 +1713,8 @@ A second salon changes what you need from software. The client who books in one 
 
 We make Daviana, so read our view with that in mind. Every feature and price below for another company comes from its own pages, checked on 3 November 2026, with links under the table.
 
+Running one big salon rather than several branches? Our guide to salon software for a salon with 10 or more staff compares what each system charges per team member.
+
 ### What should salon software do for more than one location?
 
 - One client record across branches. A client who has a colour in one salon and a blow-dry in another should have one history, one set of notes and one patch-test date, not a copy in each branch.
@@ -5810,6 +5812,99 @@ Posh, Moneypenny, Answer.co.uk, SinglePoint Calls, Ansacom and Virtual Salon Ser
 ---
 
 # Questions about Daviana
+
+---
+
+
+## What is the best salon software for a salon with 10 or more staff in the UK?
+
+Source: https://daviana.app/blog/salon-software-for-large-teams-uk/
+Published: 2026-12-17
+
+For a salon with 10 or more staff, the best software is the one whose price doesn't climb with every stylist you add, and which handles the jobs a big team creates: rotas, prices per stylist, a login for each person and commission from the same sales. At 10 staff, per-head pricing alone ranges from £0 to over £160 a month.
+
+### The short answer
+
+- Check how the price grows with your headcount first: per-team-member fees add up fast at 10 or more.
+- Fresha, Booksy and SalonIQ charge for each extra team member. Vagaro stops after eight calendars. Timely prices by bookings, not people.
+- Daviana's diary, till and online booking are free for any team size.
+- A big team also needs rotas that control online booking, prices per stylist, separate logins with the right access, and commission from the till's own sales.
+- Card fees usually cost a busy salon more than the software, so compare both.
+
+A salon with two chairs can run on almost anything. At 10 or more staff the cracks show: the monthly bill grows with every new starter, two people share one login at reception, juniors see the owner's reports, and the commission sheet never quite matches the till. This guide sets out what a bigger team needs, what the main UK systems charge at your headcount, and a worked example you can redo with your own numbers.
+
+If your staff work across more than one branch, read salon software for multiple locations as well. This page is about one salon with a big team.
+
+### What does a salon with 10 or more staff need from its software?
+
+- A price that doesn't punish growth. If every new stylist adds £5 to £10 a month, hiring your eleventh person costs more than it should. Look for a cap, a flat price or no charge per head.
+- A rota that controls online booking. With a dozen people on different days, nights and half days, online booking must only offer slots someone is actually working.
+- Prices and services per stylist. A senior's colour costs more than a junior's, and not everyone does every service. The diary should know both, so the desk and the website quote the right price.
+- A login for each person. At a busy desk, five people may take payments on one screen. Each should sign in as themselves, so every sale, refund and discount has a name, and each should only see what their role needs.
+- Commission, tips and targets from the same sales. The more people you pay, the more a mismatch between the till and the commission sheet costs you in time and trust.
+
+### How much does salon software cost for 10 or more staff?
+
+|  | How the price grows with staff | Monthly software fee at 10 staff | In-person card fee | Worth knowing |
+| --- | --- | --- | --- | --- |
+| Daviana | It doesn't: the diary, till and online booking are free for any team size | £0 | 1.85% + 10p, plus VAT | Commission, tips and targets come with the diary; setup and data moving included |
+| Fresha | £9.95 per bookable team member a month | £99.50 | 1.19% + 20p | Team plan lists login permissions, commissions, wages, pay runs and timesheets; custom rates over 20 team members; 20% (min £4) on new marketplace clients |
+| Booksy | £40 a month, plus £5 for each extra team member, plus VAT | £85 + VAT (£102) | 1.29% + 20p, plus VAT | All features in one price; Boost charges 30% (min £5) on new marketplace clients if you turn it on |
+| SalonIQ | £47 for one stylist, plus £10 a month per extra team member, plus VAT | £137 + VAT (£164.40) | Not published (integrated card payments is an upgrade) | Setup from £175 + VAT; KPIs, commission reporting and staff scheduling in every plan; the page also offers 8+ and 15+ team options, so confirm your price |
+| Vagaro | £20 a month (regularly £30), plus £10 per extra calendar up to seven, then no more | £90 (£100 at £30) | Not on the UK pricing page | The cap means the 9th to 50th calendars cost nothing extra |
+| Timely | Unlimited team members; plans from £4, £7 or £9 a week, adjusting with your bookings | Depends on your weekly bookings | 1.59% + 5p (custom rate over 15 bookings a week) | Targets, staff-specific pricing and team payouts are an Advanced team management add-on at £8 a week |
+| Phorest | By quote | Ask for a quote at your headcount | Not published | Staff Goals only on some packages |
+
+Sources, checked 17 December 2026: Fresha pricing, Booksy pricing, SalonIQ pricing (the per-member rate is in the page's published price data), Vagaro UK pricing, Timely pricing and Phorest pricing. Daviana's prices are on our pricing page. Fresha and Vagaro don't say whether VAT is added, so ask.
+
+### Where does each system win for a big team?
+
+Fresha is the strongest here on payroll: its Team plan lists wages, pay runs and timesheets alongside commissions and login permissions, which suits a salon that runs payroll in-house. It also has the lowest published in-person card rate in the table. Booksy has the cheapest extra seat of the per-head systems at £5. Vagaro's calendar cap makes it predictable once you pass eight people. Timely never charges per person, which suits a large team with a modest number of bookings. SalonIQ bundles team KPIs, commission reporting and scheduling into every plan and is UK-based.
+
+Daviana wins on price at any headcount, and on keeping the team's numbers in one place. The rota and opening hours decide what online booking offers, each service holds a price per stylist and who is allowed to do it, everyone signs in with their own PIN on the shared screen with an access level that fits their job, and each stylist sees their takings, commission, tips and target in Performance. What it doesn't have yet: clock in and out, or a pay-run engine. It records the commission and hourly rates your payroll needs, but your payroll provider or accountant runs the pay itself. Its card rate is also higher on paper than Fresha's, Booksy's or Timely's, so a salon with high card takings should do the sum below.
+
+### What would your team cost? A worked example
+
+Put in your own numbers. Say you have 12 bookable staff and take £25,000 a month by card in 450 payments (an average bill of about £56).
+
+- Software fee, per month. Fresha 12 × £9.95 = £119.40. Booksy £40 + 11 × £5 = £95 + VAT = £114. SalonIQ £47 + 11 × £10 = £157 + VAT = £188.40, plus setup. Vagaro £20 + 7 × £10 = £90. Daviana £0.
+- Card fees, per month. Fresha: 1.19% × £25,000 + 450 × 20p = £297.50 + £90 = £387.50. Daviana: 1.85% × £25,000 + 450 × 10p = £462.50 + £45 = £507.50, plus VAT = £609.
+- Together. Fresha £119.40 + £387.50 = £506.90. Daviana £0 + £609 = £609.
+
+So at this card volume Fresha comes out about £100 a month cheaper on fees alone, before its 20% charge on any new marketplace clients. The formula for any system is: monthly fee at your headcount + (card rate × card takings) + (fixed fee × number of payments). With fewer card payments, or more staff, the free diary closes the gap. Our salon card machine fees guide has every rate side by side, and how much salon software costs in the UK covers the full year.
+
+### What should you ask a supplier before you sign?
+
+- What will I pay at my headcount, and at five more people?
+- Who counts as a team member: bookable stylists only, or reception and managers too?
+- Can each person have their own login, and can I limit what juniors see?
+- Does the rota control online booking, including half days and holidays?
+- Do commission, tips and targets read the same sales as the till, and is that on every plan?
+- What are the card fees, and is there a better rate at my volume?
+
+In Daviana all of this sits on the free salon booking system: one diary, one till and one client record for the whole team, whatever its size.
+
+### Questions salon owners ask
+
+#### What is the best salon software for a salon with 10 or more staff?
+
+The one whose price does not climb with every stylist you add, and which handles rotas, per-stylist prices, separate staff logins and commission from the same sales. Fresha is strongest on pay runs and timesheets but charges £9.95 per team member. Vagaro stops charging per calendar after eight. Timely charges by bookings. Daviana's diary and till are free for any team size.
+
+#### How much does salon software cost for 10 staff in the UK?
+
+From the published prices on 17 December 2026: Fresha £99.50 a month, Booksy £85 plus VAT, SalonIQ £137 plus VAT and a setup fee, Vagaro £90 a month at its current £20 rate. Timely depends on your bookings and Phorest is by quote. Daviana's diary and till are £0. Card fees come on top of all of them.
+
+#### Which salon software doesn't charge per team member?
+
+Timely has unlimited team members on every plan and prices by bookings instead. Vagaro charges £10 per extra calendar up to seven, then nothing more. Daviana's diary, till and online booking are free for any team size. Fresha, Booksy and SalonIQ add a monthly charge for each extra team member.
+
+#### Does a salon with 10 or more staff need payroll in its booking software?
+
+It helps if you run payroll in-house. Fresha's Team plan lists wages, pay runs and timesheets. Daviana records commission, tips and hourly rates for the pay run but has no clock in and out or pay-run engine, so a payroll provider or accountant runs the pay itself.
+
+#### Can each stylist have their own login on a shared reception screen?
+
+Yes in most systems built for teams. Fresha lists login permissions on its Team plan. In Daviana each person signs in with their own PIN on the shared screen and sees what their access level allows, so a junior can book and take payments without seeing the owner's reports.
 
 ---
 
