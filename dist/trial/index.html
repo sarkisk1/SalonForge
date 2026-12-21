@@ -1874,5 +1874,6 @@ f.addEventListener("invalid",function(e){var el=e.target;e.preventDefault();el.c
 },true);
 f.addEventListener("input",function(e){if(e.target.classList)clear(e.target);},true);
 f.addEventListener("change",function(e){if(e.target.classList)clear(e.target);},true);})();</script>
+<script>/* E12 (21 Dec 2026): fill in the salon name and mobile typed on the homepage, then delete them. Empty fields only; skipped when the reminder link is refilling the form. */(function(){function go(){try{var raw=sessionStorage.getItem("sf_home_step");if(!raw)return;sessionStorage.removeItem("sf_home_step");if(window.SF_RESUME)return;var o=JSON.parse(raw)||{};if(!o.at||Date.now()-o.at>3600000)return;var sa=document.getElementById("tr-salon"),mo=document.getElementById("tr-mobile");if(sa&&o.salon&&!sa.value){sa.value=String(o.salon).slice(0,120);sa.dispatchEvent(new Event("input",{bubbles:true}));}if(mo&&o.mobile&&!mo.value){if(window.sfPhone&&sfPhone.set)sfPhone.set(mo,String(o.mobile).slice(0,20));else mo.value=String(o.mobile).slice(0,20);mo.dispatchEvent(new Event("input",{bubbles:true}));}if(window.gtag)gtag("event","home_step_prefilled",{event_category:"trial"});}catch(_){}}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();})();</script>
 </body>
 </html>
