@@ -1346,10 +1346,18 @@ window.SF_QUIZ=function(){var sp=ans.specialism||((document.getElementById('tr-s
     if (apps.ios) $('ss-ios').href = apps.ios;
     if (apps.android) $('ss-android').href = apps.android;
     if (/Android/i.test(navigator.userAgent || '')) { $('ss-android').className = 'btn btn-g'; $('ss-ios').className = 'btn ss-alt'; $('ss-android').parentNode.insertBefore($('ss-android'), $('ss-ios')); }
-    $('ss-pw').innerHTML = j.welcomeTextSent === true ? "Toca <b>Set my password</b> en el SMS que acabamos de enviar al {mobile}.".replace('{mobile}', esc(lead.mobile))
+    $('ss-pw').innerHTML = j.welcomeTextSent === true ? "Abre DavianaGo y toca <b>Text me a code instead</b>. No necesitas contraseña."
       : j.welcomeTextSent === false ? "Abre DavianaGo, toca <b>¿Olvidaste tu contraseña?</b> e introduce {email}. Te enviamos un código de 6 dígitos por email.".replace('{email}', em)
       : "Toca el enlace del SMS o del email que te acabamos de enviar y elige una contraseña.";
     $('ss-si').innerHTML = "Abre DavianaGo y entra con {email} y esa contraseña.".replace('{email}', em);
+    // 22 Dec 2026: the welcome text has had no link since 19 Nov, but this screen still said
+    // "tap Set my password in the text". Same steps as the text: a texted code, no password.
+    // The button is English in the app in every language, so its name is not translated.
+    if (j.welcomeTextSent === true) {
+      $('ss-pw').parentNode.querySelector('b').textContent = "Entra con tu móvil";
+      $('ss-si').parentNode.querySelector('b').textContent = "Escribe el código";
+      $('ss-si').innerHTML = "Introduce {mobile} y escribe el código que te enviamos por SMS.".replace('{mobile}', '<b>' + esc(lead.mobile) + '</b>');
+    }
     var by = j.keySentBy || {};
     $('ss-keynote').textContent = by.email ? "¿También en un ordenador? Te hemos enviado la descarga para Mac y Windows y tu clave de licencia a {email}.".replace('{email}', lead.email) : "¿También en un ordenador? La descarga para Mac y Windows y tu clave de licencia te llegan por email.";
     if (j.downloads) { $('ss-mac').href = j.downloads.mac; $('ss-win').href = j.downloads.windows; }
@@ -1471,7 +1479,9 @@ window.SF_QUIZ=function(){var sp=ans.specialism||((document.getElementById('tr-s
 
   $('ss-otp-go').addEventListener('click', function(){
     var code = ($('ss-otp').value || '').replace(/\D/g, '');
-    if (code.length < 4) { err('ss-code-err', 'Introduce el código de 6 cifras que te hemos enviado.'); return; }
+    if (!code.length) { err('ss-code-err', 'Introduce el código de 6 cifras que te hemos enviado.'); return; }
+    // 22 Dec 2026: 5 digits were sent for checking and came back as "isn't right, or it has expired".
+    if (code.length !== 6) { ev('otp_wrong_length', String(code.length)); err('ss-code-err', "El código tiene 6 cifras. Has escrito {n}. Revisa el SMS e inténtalo de nuevo.".replace('{n}', code.length)); return; }
     var b = $('ss-otp-go'); b.disabled = true; b.textContent = 'Checking…';
     post('/phone/check', {mobile: lead.mobile, email: lead.email, code: code}).then(function(x){
       b.disabled = false; b.textContent = 'Confirmar mi número';

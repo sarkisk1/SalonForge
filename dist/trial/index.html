@@ -1366,10 +1366,18 @@ window.SF_QUIZ=function(){var sp=ans.specialism||((document.getElementById('tr-s
     if (apps.ios) $('ss-ios').href = apps.ios;
     if (apps.android) $('ss-android').href = apps.android;
     if (/Android/i.test(navigator.userAgent || '')) { $('ss-android').className = 'btn btn-g'; $('ss-ios').className = 'btn ss-alt'; $('ss-android').parentNode.insertBefore($('ss-android'), $('ss-ios')); }
-    $('ss-pw').innerHTML = j.welcomeTextSent === true ? "Tap <b>Set my password</b> in the text we’ve just sent to {mobile}.".replace('{mobile}', esc(lead.mobile))
+    $('ss-pw').innerHTML = j.welcomeTextSent === true ? "Open DavianaGo and tap <b>Text me a code instead</b>. No password needed."
       : j.welcomeTextSent === false ? "Open DavianaGo, tap <b>Forgot password?</b> and enter {email}. We email you a 6-digit code.".replace('{email}', em)
       : "Tap the link in the text or email we’ve just sent you, and choose a password.";
     $('ss-si').innerHTML = "Open DavianaGo and sign in with {email} and that password.".replace('{email}', em);
+    // 22 Dec 2026: the welcome text has had no link since 19 Nov, but this screen still said
+    // "tap Set my password in the text". Same steps as the text: a texted code, no password.
+    // The button is English in the app in every language, so its name is not translated.
+    if (j.welcomeTextSent === true) {
+      $('ss-pw').parentNode.querySelector('b').textContent = "Sign in with your mobile";
+      $('ss-si').parentNode.querySelector('b').textContent = "Type in the code";
+      $('ss-si').innerHTML = "Enter {mobile}, then type in the code we text you.".replace('{mobile}', '<b>' + esc(lead.mobile) + '</b>');
+    }
     var by = j.keySentBy || {};
     $('ss-keynote').textContent = by.email ? "On a computer too? We’ve emailed the Mac and Windows download and your licence key to {email}.".replace('{email}', lead.email) : "On a computer too? The Mac and Windows download and your licence key are on their way by email.";
     if (j.downloads) { $('ss-mac').href = j.downloads.mac; $('ss-win').href = j.downloads.windows; }
@@ -1491,7 +1499,9 @@ window.SF_QUIZ=function(){var sp=ans.specialism||((document.getElementById('tr-s
 
   $('ss-otp-go').addEventListener('click', function(){
     var code = ($('ss-otp').value || '').replace(/\D/g, '');
-    if (code.length < 4) { err('ss-code-err', 'Please enter the 6-digit code we texted you.'); return; }
+    if (!code.length) { err('ss-code-err', 'Please enter the 6-digit code we texted you.'); return; }
+    // 22 Dec 2026: 5 digits were sent for checking and came back as "isn't right, or it has expired".
+    if (code.length !== 6) { ev('otp_wrong_length', String(code.length)); err('ss-code-err', "The code has 6 digits. You’ve typed {n}. Please check the text and try again.".replace('{n}', code.length)); return; }
     var b = $('ss-otp-go'); b.disabled = true; b.textContent = 'Checking…';
     post('/phone/check', {mobile: lead.mobile, email: lead.email, code: code}).then(function(x){
       b.disabled = false; b.textContent = 'Confirm my number';
