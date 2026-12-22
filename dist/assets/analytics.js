@@ -5,7 +5,21 @@
 (function () {
   var KEY = "phc_BqD4S9B2Poy5pTsCaYkABG3tkTcqHDsrXV78K3ePGGjc";
   var q = [];                                         // events raised before the library has loaded
-  function cap(name, props) { if (window.posthog && posthog.__loaded) posthog.capture(name, props); else q.push([name, props]); }
+  function cap(name, props, opt) { if (window.posthog && posthog.__loaded) posthog.capture(name, props, opt); else q.push([name, props, opt]); }
+
+  // Time on page: one time_on_page event at 5, 15 and 30 seconds of the page being visible.
+  // $pageleave can't be trusted for this: closing the page inside the Instagram or Facebook
+  // iPhone browser rarely sends one (86% of iPhone ad visits had none, 2026-12-22), so those
+  // visits looked like 0 seconds. Sent at once, not batched, so closing the page can't lose it.
+  var MARKS = [5, 15, 30], seen = 0;
+  var tick = setInterval(function () {
+    if (document.visibilityState === "hidden") return;
+    seen++;
+    if (seen === MARKS[0]) {
+      cap("time_on_page", { seconds: MARKS.shift() }, { send_instantly: true });
+      if (!MARKS.length) clearInterval(tick);
+    }
+  }, 1000);
 
   // The existing forms already announce a successful submit to Google/Meta. Piggy-back on
   // that instead of editing five form handlers: same trigger, so counts line up with Ads.
@@ -45,7 +59,7 @@
       loaded: function (ph) {
         ph.register({ site: "marketing", page_lang: document.documentElement.lang || "en" });
         try { window.__phId = ph.get_distinct_id(); } catch (e) {}   // sent with form posts so the worker can stitch server-side events to this browser
-        while (q.length) { var e = q.shift(); ph.capture(e[0], e[1]); }
+        while (q.length) { var e = q.shift(); ph.capture(e[0], e[1], e[2]); }
         // posthog-js does not raise the first $pageview when it is initialised from this loader
         // (verified: zero events on a bare page). If the library has not sent one shortly after
         // load, send it ourselves. The before_send flag stops a double count if a library
