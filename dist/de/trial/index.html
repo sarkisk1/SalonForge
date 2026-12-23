@@ -1258,7 +1258,7 @@ window.SF_QUIZ=function(){var sp=ans.specialism||((document.getElementById('tr-s
     if (apps.ios) $('ss-ios').href = apps.ios;
     if (apps.android) $('ss-android').href = apps.android;
     if (/Android/i.test(navigator.userAgent || '')) { $('ss-android').className = 'btn btn-g'; $('ss-ios').className = 'btn ss-alt'; $('ss-android').parentNode.insertBefore($('ss-android'), $('ss-ios')); }
-    $('ss-pw').innerHTML = j.welcomeTextSent === true ? "Öffnen Sie DavianaGo und tippen Sie auf <b>Text me a code instead</b>. Kein Passwort nötig."
+    $('ss-pw').innerHTML = j.welcomeTextSent === true ? "Öffnen Sie DavianaGo, geben Sie {mobile} ein und tippen Sie auf <b>Text me a code</b>. Kein Passwort nötig.".replace('{mobile}', '<b>' + esc(lead.mobile) + '</b>')
       : j.welcomeTextSent === false ? "Öffnen Sie DavianaGo, tippen Sie auf <b>Passwort vergessen?</b> und geben Sie {email} ein. Wir schicken Ihnen einen 6-stelligen Code per E-Mail.".replace('{email}', em)
       : "Tippen Sie auf den Link in der SMS oder E-Mail, die wir Ihnen gerade geschickt haben, und wählen Sie ein Passwort.";
     $('ss-si').innerHTML = "Öffnen Sie DavianaGo und melden Sie sich mit {email} und diesem Passwort an.".replace('{email}', em);
@@ -1268,7 +1268,7 @@ window.SF_QUIZ=function(){var sp=ans.specialism||((document.getElementById('tr-s
     if (j.welcomeTextSent === true) {
       $('ss-pw').parentNode.querySelector('b').textContent = "Mit Ihrer Handynummer anmelden";
       $('ss-si').parentNode.querySelector('b').textContent = "Code eingeben";
-      $('ss-si').innerHTML = "Geben Sie {mobile} ein und dann den Code, den wir Ihnen per SMS schicken.".replace('{mobile}', '<b>' + esc(lead.mobile) + '</b>');
+      $('ss-si').innerHTML = "Geben Sie den 6-stelligen Code ein, den wir Ihnen per SMS schicken.";
     }
     var by = j.keySentBy || {};
     $('ss-keynote').textContent = by.email ? "Auch am Computer? Den Download für Mac und Windows und Ihren Lizenzschlüssel haben wir an {email} geschickt.".replace('{email}', lead.email) : "Auch am Computer? Der Download für Mac und Windows und Ihr Lizenzschlüssel kommen per E-Mail.";
