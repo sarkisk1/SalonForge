@@ -1258,7 +1258,7 @@ window.SF_QUIZ=function(){var sp=ans.specialism||((document.getElementById('tr-s
     if (apps.ios) $('ss-ios').href = apps.ios;
     if (apps.android) $('ss-android').href = apps.android;
     if (/Android/i.test(navigator.userAgent || '')) { $('ss-android').className = 'btn btn-g'; $('ss-ios').className = 'btn ss-alt'; $('ss-android').parentNode.insertBefore($('ss-android'), $('ss-ios')); }
-    $('ss-pw').innerHTML = j.welcomeTextSent === true ? "Ouvrez DavianaGo et touchez <b>Text me a code instead</b>. Pas besoin de mot de passe."
+    $('ss-pw').innerHTML = j.welcomeTextSent === true ? "Ouvrez DavianaGo, entrez {mobile} et touchez <b>Text me a code</b>. Pas besoin de mot de passe.".replace('{mobile}', '<b>' + esc(lead.mobile) + '</b>')
       : j.welcomeTextSent === false ? "Ouvrez DavianaGo, touchez <b>Mot de passe oublié ?</b> et saisissez {email}. Nous vous envoyons un code à 6 chiffres par e-mail.".replace('{email}', em)
       : "Touchez le lien dans le SMS ou l’e-mail que nous venons de vous envoyer et choisissez un mot de passe.";
     $('ss-si').innerHTML = "Ouvrez DavianaGo et connectez-vous avec {email} et ce mot de passe.".replace('{email}', em);
@@ -1268,7 +1268,7 @@ window.SF_QUIZ=function(){var sp=ans.specialism||((document.getElementById('tr-s
     if (j.welcomeTextSent === true) {
       $('ss-pw').parentNode.querySelector('b').textContent = "Connectez-vous avec votre mobile";
       $('ss-si').parentNode.querySelector('b').textContent = "Saisissez le code";
-      $('ss-si').innerHTML = "Entrez {mobile}, puis saisissez le code reçu par SMS.".replace('{mobile}', '<b>' + esc(lead.mobile) + '</b>');
+      $('ss-si').innerHTML = "Saisissez le code à 6 chiffres reçu par SMS.";
     }
     var by = j.keySentBy || {};
     $('ss-keynote').textContent = by.email ? "Aussi sur un ordinateur ? Nous avons envoyé le téléchargement Mac et Windows et votre clé de licence à {email}.".replace('{email}', lead.email) : "Aussi sur un ordinateur ? Le téléchargement Mac et Windows et votre clé de licence arrivent par e-mail.";

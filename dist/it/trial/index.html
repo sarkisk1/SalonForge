@@ -1346,7 +1346,7 @@ window.SF_QUIZ=function(){var sp=ans.specialism||((document.getElementById('tr-s
     if (apps.ios) $('ss-ios').href = apps.ios;
     if (apps.android) $('ss-android').href = apps.android;
     if (/Android/i.test(navigator.userAgent || '')) { $('ss-android').className = 'btn btn-g'; $('ss-ios').className = 'btn ss-alt'; $('ss-android').parentNode.insertBefore($('ss-android'), $('ss-ios')); }
-    $('ss-pw').innerHTML = j.welcomeTextSent === true ? "Apri DavianaGo e tocca <b>Text me a code instead</b>. Non serve una password."
+    $('ss-pw').innerHTML = j.welcomeTextSent === true ? "Apri DavianaGo, inserisci {mobile} e tocca <b>Text me a code</b>. Non serve una password.".replace('{mobile}', '<b>' + esc(lead.mobile) + '</b>')
       : j.welcomeTextSent === false ? "Apri DavianaGo, tocca <b>Password dimenticata?</b> e inserisci {email}. Ti inviamo un codice di 6 cifre per email.".replace('{email}', em)
       : "Tocca il link nell’SMS o nell’email che ti abbiamo appena inviato e scegli una password.";
     $('ss-si').innerHTML = "Apri DavianaGo e accedi con {email} e quella password.".replace('{email}', em);
@@ -1356,7 +1356,7 @@ window.SF_QUIZ=function(){var sp=ans.specialism||((document.getElementById('tr-s
     if (j.welcomeTextSent === true) {
       $('ss-pw').parentNode.querySelector('b').textContent = "Accedi con il tuo cellulare";
       $('ss-si').parentNode.querySelector('b').textContent = "Inserisci il codice";
-      $('ss-si').innerHTML = "Inserisci {mobile}, poi scrivi il codice che ti mandiamo via SMS.".replace('{mobile}', '<b>' + esc(lead.mobile) + '</b>');
+      $('ss-si').innerHTML = "Scrivi il codice di 6 cifre che ti mandiamo via SMS.";
     }
     var by = j.keySentBy || {};
     $('ss-keynote').textContent = by.email ? "Anche sul computer? Ti abbiamo inviato il download per Mac e Windows e la tua chiave di licenza a {email}.".replace('{email}', lead.email) : "Anche sul computer? Il download per Mac e Windows e la tua chiave di licenza arrivano per email.";
