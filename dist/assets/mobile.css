@@ -82,3 +82,7 @@ html:not([data-page="index"]) body .pgw{width:min(1240px,calc(100% - 96px));max-
 /* Journal posts: the 720px article column only needs side padding once the screen is narrower than the column. */
 @media(max-width:720px){html:not([data-page="index"]) article.art{--gutter:20px}}
 @media(max-width:600px){html:not([data-page="index"]) article.art{--gutter:16px}}
+
+/* Comparison pages: the 880px column needs the same side padding once the screen is narrower than the column. */
+@media(max-width:920px){html:not([data-page="index"]) .cmp{--gutter:20px}}
+@media(max-width:600px){html:not([data-page="index"]) .cmp{--gutter:16px}}
