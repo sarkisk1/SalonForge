@@ -2583,7 +2583,7 @@ Yes, if it gives each person their own column, knows who does which treatment, a
 ## What is the best salon software in the UK?
 
 Source: https://daviana.app/blog/best-salon-software-uk/
-Published: 2026-09-26  ·  Updated: 2026-11-06
+Published: 2026-09-26  ·  Updated: 2026-12-23
 
 There is no single best salon software. The right one depends on whether you want new clients from a marketplace app, how big your team is, and what you will pay for over a year. Fresha, Treatwell, Booksy and Vagaro bring marketplace clients for a fee. Timely is the cheapest paid system to start without a marketplace, and Daviana's diary is free. Phorest and SalonIQ are established UK systems for larger salons. Daviana suits salons that also want colour costing and an AI receptionist on the same record.
 
@@ -2630,7 +2630,7 @@ Most of the big UK systems now offer an AI front desk of some kind. Each one boo
 | Treatwell | AI Receptionist, launched 7 September 2026. Answers calls and manages appointments in the Treatwell calendar | From £69 a month |
 | Fresha | AI Concierge. Books, moves and cancels in the Fresha calendar on the call, and answers messages | £79.95 a location a month plus VAT, with 200 minutes and 500 messages included, then 48p a minute and 3p a message |
 | Booksy | AI Receptionist, in beta. Books into Booksy in English or Spanish, but not yet appointments protected by a deposit | Free for at least 12 months for the first 500 providers to sign up. The beta page is written for the US, so ask Booksy about UK access |
-| Vagaro | Vera Receptionist is a chatbot for messages from its listing page and, with a text plan, SMS. Over SMS it sends a booking link rather than booking. No voice receptionist found | Free in the UK for a limited time |
+| Vagaro | Vera Receptionist is a chatbot for messages from its listing page and, with a text plan, SMS. Over SMS it sends a booking link rather than booking. No voice receptionist found | £10 a month in the UK, plus a paid text plan |
 | SalonIQ | IQ Connect, powered by Callpad.ai. Answers calls, checks the live SalonIQ diary and books there and then | Not published |
 | Phorest | Front Desk AI answers SMS and WhatsApp messages, not voice calls | An add-on to any plan, priced on quote |
 | Timely | No voice receptionist of its own found. Its AI tool, Textie Bestie, helps write SMS messages to clients | None listed |
@@ -2708,7 +2708,7 @@ Usually yes, but what moves depends on what your current system lets you export.
 - Vagaro: United Kingdom pricing (from £20 a month, cancel any time) — checked 2026-10-20
 - Vagaro Support: plans and pricing (UK calendar licences) — checked 2026-10-20
 - Vagaro Support: new customer fees for UK businesses (20% from 14 July 2026) — checked 2026-10-20
-- Vagaro Support: Vera Receptionist chatbot (what it does, UK pricing) — checked 2026-10-20
+- Vagaro Support: Vera Receptionist chatbot (what it does, UK pricing) — checked 2026-12-23
 
 Fresha, Treatwell, Booksy, Vagaro, Vera, Timely, SalonIQ, IQ Connect, Callpad, Phorest and Textie Bestie are trademarks of their owners. We are not affiliated with any of them. Prices and terms change, so check with each company before deciding.
 ---
@@ -3879,13 +3879,14 @@ A list of their regular colour clients, the last formula for each one with grams
 ## How much does hair colour cost per gram, and per client?
 
 Source: https://daviana.app/blog/colour-cost-per-gram/
-Published: 2026-07-24  ·  Updated: 2026-11-06
+Published: 2026-07-24  ·  Updated: 2026-12-20
 
 Most salons price a colour service by the tube and guess the rest. Weigh the bowl instead, and the real cost of a head of colour turns out to be a number you can act on.
 
 ### The short answer
 
-- A head of colour costs the grams in the bowl times each shade’s cost per gram, plus developer. In the worked example below that is £8.94 on a £95 service, or 9.4%.
+- Cost per gram is what you paid for the pack divided by the grams in it: a 60 g tube at £8.40 is 14p a gram.
+- A client’s colour costs the grams in the bowl times each product’s cost per gram, plus developer. In the worked example below that is £8.94 on a £95 full head, or 9.4%, and £4.47 on a £60 root tint.
 - Colour is usually the second-biggest cost in a salon after wages, and the one least often measured.
 - Pricing by the tube hides waste. Weighing the bowl to the gram shows the real cost of every head.
 - Across 19,949 colour bowls weighed inside our own salons, the gap between what was mixed and what was used was consistently the largest single source of colour spend.
@@ -3936,6 +3937,21 @@ Step 4: price the leftovers. If 15 g of that 120 g bowl is still in the bowl at 
 
 If you only have invoices and no scale yet, you can still get an average. Monthly colour and developer spend times twelve, divided by colour heads a week times fifty-two, is your cost per head: £2,400 a month across 60 heads a week works out at £9.23 a head. The colour cost calculator does that sum in your browser. Just remember it is an average, and the average is what hides a root touch-up and a full balayage inside the same figure.
 
+### How much does each colour service cost per client?
+
+The same sum works for every service on your menu. Here it is for four common ones, using the example prices from above (14p a gram for colour and toner shades bought at that price, 0.9p a gram for developer) plus a lightener at 4p a gram. The grams and the service prices are examples too: put in what your stylists actually mix and what you actually charge.
+
+| Service (example) | In the bowl | Product cost | Price | Colour cost % |
+| --- | --- | --- | --- | --- |
+| Root tint | 30 g shade, 30 g developer | £4.47 | £60 | 7.5% |
+| Full head | 60 g shade, 60 g developer | £8.94 | £95 | 9.4% |
+| Toner or gloss | 30 g toner at 12p, 60 g developer | £4.14 | £40 | 10.4% |
+| Highlights with toner | 60 g lightener, 120 g developer, then the toner bowl | £7.62 | £130 | 5.9% |
+
+Two things show up even in made-up figures. First, the cheapest bowl is not the cheapest service to run: in this example the toner costs the least in pounds but the most as a share of its price. Second, two stylists doing the same root tint can sit either side of the line. If one mixes 30 g and the other 45 g, the second head costs about £2.20 more, and that difference only appears once each bowl is weighed against the client it was for.
+
+To get your own table, take one week of real bowls per service, average the grams, and run the same sum. The colour cost calculator gives you the salon-wide average from your invoices to check it against, and ColorLab records the weight of every bowl on the client’s record as it is mixed.
+
 ### The number to actually chase
 
 Once you can see cost per head, the useful number is colour cost as a percentage of the colour service price.
@@ -3976,6 +3992,10 @@ Most owners are surprised by the size of that gap. Almost nobody is surprised by
 If you want to know where to look first, we have written up where colour waste actually happens in a working salon.
 
 ### Questions salon owners ask
+
+#### How do I work out hair colour cost per gram?
+
+Divide what you paid for the pack by the grams or millilitres in it. A 60 g tube bought at £8.40 is 14p a gram, and a 1 litre developer bought at £9 is 0.9p a gram. Use the invoice price you actually paid, after any trade discount.
 
 #### What is a good colour cost percentage for a salon?
 
@@ -5083,6 +5103,125 @@ SalonIQ, IQ Connect, Callpad and Zenoti are trademarks of their owners. We are n
 
 ---
 
+## Phorest vs Vagaro: which suits a UK salon?
+
+Source: https://daviana.app/compare/phorest-vs-vagaro/
+Published: 2026-12-23
+
+Choose Vagaro if you are a solo stylist or small team who wants a published price (from £20 a month), no contract and a marketplace. Choose Phorest if you have 3 or more staff and want salon marketing, loyalty and guided set-up, and can accept a quote and a one-year contract. Vagaro takes 20% of a new marketplace client's first booking.
+
+Written by Daviana, which makes a third option, the Daviana salon booking system. Every Phorest and Vagaro fact below is sourced and dated, checked 2026-12-23. We have tried to be fair; if anything here is out of date, tell us and we will correct it.
+
+### Phorest suits you if
+
+You have 3 or more staff, want marketing, loyalty, reviews and consultation forms built for salons, and would rather have a team set it up with you than work it out on a free trial.
+
+### Vagaro suits you if
+
+You want to see the price, try it for 30 days and leave when you like, take cards at a low published rate, and be listed on a marketplace, knowing what it takes from a new client's first booking.
+
+### How do Phorest and Vagaro compare?
+
+As each company publishes it, checked 23 December 2026. Superscripts link to the sources at the foot of the page. Vagaro's pages do not say whether its UK prices include VAT, and Phorest's do not say whether its text rates do, so ask both. Daviana is in the last column for salons weighing a third option.
+
+|  | Phorest | Vagaro | Daviana |
+| --- | --- | --- | --- |
+| Monthly price | Quote only, by plan: Starter (for 3+ staff), Grow, Ultimate and Elite. Every plan has unlimited staff and devices. | £20 for one bookable calendar, plus £10 for each extra one, up to seven; more are then free, so £90 at most before add-ons. Shown as reduced from £30. | Diary and till free for any team size and any number of branches. Paid extras only if you switch them on. |
+| Free trial | None; a demo instead. | 30 days. | No trial clock: the diary is free, with no card. |
+| Contract and notice | One year, renewing automatically for a year at a time. Written notice at least two months before the anniversary; leave early and you owe the rest of the year. | Cancel at any time, with no set-up or cancellation fees on the software. The free card reader carries a £100 fee if you stop taking payments through Vagaro within 12 months. | No minimum term; cancel any month. |
+| New clients | No marketplace listed on its features page. An Ads Manager for Facebook and Instagram is included on Elite and optional on other plans. | A marketplace. In the UK, a one-time 20% fee when a new client books through it or its partners (Yelp, Google, Apple Maps). You can opt out by removing your listing. | No marketplace and no fee per client. |
+| Card fees | PhorestPay rates are not on its pricing page; ask for them in the quote. | 1.15% + 20p per chip or tap, 1.4% + 25p keyed in, and 7p more for Tap to Pay on a phone. No monthly fee. | Through the Daviana till; see our guide to card machine fees. |
+| Texts | 9.5p each on Starter, 8.2p on Grow, 7p on Ultimate; Elite includes 500, then 7p. | A text plan from £15 a month for 250 credits, then 7p per extra credit. | 6p each including VAT; email and app reminders free. No bulk campaigns today. |
+| Marketing and loyalty | SMS and email marketing and a loyalty scheme (Treatcard) from Starter; review tools and automatic win-back texts from Grow. | Loyalty, memberships, packages, daily deals and 1,000 emails a month included. | No bulk campaigns, loyalty scheme or memberships today. |
+| Forms and your own app | Consultation forms sent before the visit from Grow; a branded client app from Ultimate. | Forms £10 a month; a branded app £50 a month plus a £50 one-time fee; a website £15 a month. | Consultation forms included. No branded app or website builder. |
+| AI tools | Front Desk AI handles booking requests and questions by SMS and WhatsApp. We did not find a voice receptionist on its AI page. | Vera Receptionist, a chatbot: £10 a month and a text plan. It books in the chat on your Vagaro listing; by text it sends a link instead. | Aria answers calls by voice and books into the Daviana diary, £60 a month including VAT. |
+| Several locations | Rosters, stock and reports by branch, or all branches in one view. | A Multi-Location plan with syncing between sites; custom price. | One client record across branches; staff can work at more than one branch. |
+| Support | A local support team on call Monday to Saturday, on every plan. | 24/7 live phone, email and chat. | The Daviana team, by chat and email. |
+| Leaving and your data | Run its reports and client exports yourself at any time. An export by its engineers takes up to 15 business days once fees are paid. Data may be destroyed 60 days after the end. | Export each report and your client list before you cancel; only the account owner can export clients. After that you must reactivate, and pay again, to get them. | Ask us on the demo what comes with you. |
+
+### Which one costs less for your salon?
+
+On the software alone, Vagaro is likely to be cheaper for a small team: its price is published and stops rising after seven extra calendars. The gap narrows once you add texts, forms and the marketplace fee, and Phorest's quote covers unlimited staff. The fair test is one month with everything you would use.
+
+For scale: in our own experience, one London branch on Phorest came to between £155 and £169 a month including VAT, with one month at £200. That was a couple of years ago on our package, so treat it as a sense of size, not a price list.
+
+#### A worked example with your own numbers
+
+Take a salon with five people taking bookings. Put your own quote, new clients and average bill in place of ours; we use £160 a month for Phorest, four new marketplace clients a month and a £60 bill only as examples.
+
+- Phorest: your quote × 12. At £160 a month that is £1,920 a year, before card fees and paid texts.
+- Vagaro, software: £20 + (4 × £10) = £60 a month. Add the smallest text plan (£15) and forms (£10) and it is £85 a month, or £1,020 a year.
+- Vagaro, marketplace: 4 new clients × £60 × 20% = £48 a month, or £576 a year. That makes £1,596, before card fees. If you opt out of the marketplace, this line is £0.
+- Daviana: the diary and till are £0. Adding the AI receptionist is £60 × 12 = £720 a year including VAT.
+
+Vagaro also offers its software for as little as £0 if you add a platform fee of up to 3% to transactions. Your clients pay that fee, so check with Vagaro how it fits UK rules on card surcharges before you turn it on. And price the phone: work out what unanswered calls cost you with our free missed call calculator.
+
+### Which one is easier to leave?
+
+Vagaro, on the contract: you can cancel at any time, while Phorest renews for a year if your notice is less than two months before the anniversary. On your data, both let you run your own exports, but the timing differs. With Vagaro, save every report and your client list before you cancel, or you will have to restart the subscription to reach them. With Phorest, do it before the contract ends. Leaving Phorest? Our guide to switching from Phorest lists every report to run.
+
+### Where Phorest wins
+
+- Marketing built for salons: SMS and email campaigns, loyalty, reviews and win-back texts, with results tracked to the till.
+- Set-up done with you: import of clients, staff and products, and training, on every plan.
+- Unlimited staff on every plan, so the price does not count calendars.
+- No marketplace fee on a new client's first booking.
+
+### Where Vagaro wins
+
+- A published price and a free trial: from £20 a month, with 30 days to try it.
+- No contract: cancel at any time, with no cancellation fee on the software.
+- Published card rates: 1.15% + 20p per chip or tap, with no monthly fee.
+- A marketplace where new clients can find you, and 24/7 support by phone, email and chat.
+
+### Where does Daviana fit?
+
+- If you want neither a yearly contract nor a price per calendar. The diary and till are free for any team size and any number of branches, with no minimum term and no fee on new clients.
+- If the phone is the problem. Aria answers by voice and books into the same diary, £60 a month including VAT.
+- If colour is a big cost. ColorLab weighs and costs colour to the gram, £80 a month including VAT.
+- Not if campaigns, memberships or a marketplace bring your bookings. Daviana has none of the three today. Phorest has the first two; Vagaro has all three.
+
+Looking wider? See Phorest alternatives, Daviana head to head with Phorest and Vagaro, or Phorest vs Zenoti. Before you sign anything, read which salon software has no long-term contract.
+
+### Questions about Phorest and Vagaro
+
+#### Is Phorest or Vagaro cheaper?
+
+Vagaro publishes a price and it is low: £20 a month for one bookable calendar and £10 for each extra one, up to seven, so a five-person team is £60 a month before add-ons. Texts start at £15 a month and forms are £10. Phorest is quote only, so ask for one with the same features included. In our own experience, one London branch on Phorest cost between £155 and £169 a month including VAT, a couple of years ago.
+
+#### Do Phorest and Vagaro have contracts?
+
+Phorest does; Vagaro does not. Phorest's UK terms set a one-year contract that renews automatically unless you give written notice at least two months before the anniversary, and leaving early means paying the rest of the year. Vagaro says you can cancel at any time with no cancellation fee on the software. Its free card reader does carry a £100 fee if you stop processing payments with Vagaro within 12 months.
+
+#### Does Vagaro take commission in the UK?
+
+Yes, on some new clients. Since 14 July 2026 Vagaro charges a one-time 20% fee when a new client books through its marketplace or partners such as Google, Yelp and Apple Maps. Existing clients, and bookings through your own widget, website, Facebook or Instagram, are free unless one of its deals applies. You can opt out by removing your marketplace listing.
+
+#### Which is better for a small salon?
+
+For one or two people, Vagaro: it starts at £20 a month with a 30-day free trial, and Phorest says its plans are perfect for 3 or more staff. For a team that wants marketing, loyalty and reviews set up with it, Phorest is worth a quote. If you want no monthly fee, Daviana's diary and till are free for any team size.
+
+#### Do Phorest and Vagaro have an AI receptionist that answers calls?
+
+We did not find one at either. Phorest's Front Desk AI handles booking requests by SMS and WhatsApp. Vagaro's Vera Receptionist is a chatbot at £10 a month plus a text plan. Daviana's Aria answers calls by voice and books into the Daviana diary for £60 a month including VAT.
+
+### Sources
+
+- Phorest: UK pricing (plans, quote only, no free trial, text rates, set-up, support Mon to Sat), checked 2026-12-23
+- Phorest: UK terms and conditions (13.1 term, renewal and notice; 13.4(c) data and engineer export), checked 2026-12-23
+- Phorest: AI features (Front Desk AI by SMS and WhatsApp), checked 2026-12-23
+- Phorest: features (several locations, rosters, reports), checked 2026-12-23
+- Vagaro: UK pricing (£20 a month, extra calendars, add-ons, free trial, support), checked 2026-12-23
+- Vagaro Support: plans, pricing and premium features (UK calendars, text plans, add-ons, payroll), checked 2026-12-23
+- Vagaro Support: new customer fees in the United Kingdom (20% from 14 July 2026), checked 2026-12-23
+- Vagaro: UK card processing rates, checked 2026-12-23
+- Vagaro Support: Vera Receptionist chatbot (what it does, text limits, UK price), checked 2026-12-23
+- Vagaro Support: cancel your subscription (exporting reports and clients first), checked 2026-12-23
+
+Phorest, PhorestPay, Treatcard, Vagaro and Vera are trademarks of their owners. We are not affiliated with, endorsed by or partnered with either company. This page reflects publicly available information on the date shown; either company may since have changed what it offers, so check with them directly before deciding. Our Phorest price is from our own invoices, not a published price.
+
+---
+
 
 ## Phorest vs Zenoti: which suits a UK salon or salon group?
 
@@ -5158,7 +5297,7 @@ Phorest, on what each publishes. Its UK terms let you run your own client and sa
 - If colour is a big cost. ColorLab weighs and costs colour to the gram, £80 a month including VAT.
 - Not if campaigns bring your bookings. Daviana does not send bulk text or email campaigns today; Phorest does.
 
-Looking wider? See Phorest alternatives and Zenoti alternatives, Daviana head to head with Phorest and Zenoti, or SalonIQ vs Zenoti. Running several sites? Read salon software for multiple locations, and before you sign anything, which salon software has no long-term contract.
+Looking wider? See Phorest alternatives and Zenoti alternatives, Daviana head to head with Phorest and Zenoti, or SalonIQ vs Zenoti and Phorest vs Vagaro. Running several sites? Read salon software for multiple locations, and before you sign anything, which salon software has no long-term contract.
 
 ### Questions about Phorest and Zenoti
 
@@ -5199,11 +5338,11 @@ Phorest, PhorestPay, Treatcard and Zenoti are trademarks of their owners. We are
 ## Daviana vs Vagaro
 
 Source: https://daviana.app/compare/daviana-vs-vagaro/
-Published: 2026-10-14  ·  Updated: 2026-11-06
+Published: 2026-10-14  ·  Updated: 2026-12-23
 
 Vagaro is £20 a month for one calendar and £10 for each extra person. Daviana's diary is free for any team size, with no marketplace fee. Since July 2026 Vagaro takes 20% of a new client's first booking through its marketplace. Daviana also answers the phone by voice and costs colour to the gram.
 
-Written by Daviana. Every Vagaro fact below is sourced and dated, checked 2026-10-14. We have tried to be fair; if anything here is out of date, tell us and we will correct it.
+Written by Daviana. Every Vagaro fact below is sourced and dated, checked 2026-10-14; Vera Receptionist's UK price was re-checked 2026-12-23. We have tried to be fair; if anything here is out of date, tell us and we will correct it.
 
 ### Vagaro suits you if
 
@@ -5224,7 +5363,7 @@ Superscripts link to the source at the foot of the page. Vagaro's pages do not s
 | Marketplace and new-client fee | No marketplace. No fee per client. | Yes. Since 14 July 2026, a one-time 20% fee when a new customer books through the Vagaro Marketplace or partner network (Yelp, Google, Apple Maps), taken as a 20% deposit. Opt out by delisting. |
 | Card processing | Through the Daviana till | 1.15% + 20p per dip or tap, 1.4% + 25p keyed in, 1.15% + 27p tap to pay. No monthly cost. |
 | Reminders and texts | Appointment reminders by email and app notification. No SMS reminders or text campaigns today. | Unlimited notifications and reminders are listed as included. Text plans start at £15 a month for 250 credits, then 7p per extra credit. |
-| The phone answered by AI | Yes. Answers by voice and books into the same diary | No voice receptionist found. Vera Receptionist is a chatbot for listing-page messages and SMS; over SMS it sends a booking link rather than booking. Free in the UK for a limited time. |
+| The phone answered by AI | Yes. Answers by voice and books into the same diary | No voice receptionist found. Vera Receptionist is a chatbot for listing-page messages and SMS; over SMS it sends a booking link rather than booking. £10 a month in the UK, plus a paid text plan. |
 | Colour weighed and costed to the gram | Yes, built in | No colour-weighing or gram-costing feature found in its UK pricing page or pricing article |
 | Team performance and pay | Performance app included: live takings, leaderboards, commission and self-employed settlement | Advanced reporting included. Vagaro Payroll is listed as not available in the UK. |
 | Marketing, loyalty and memberships | No bulk SMS campaigns or loyalty scheme today | Memberships, packages, gift certificates, loyalty, Daily Deals and 1,000 free marketing emails a month included |
@@ -5246,7 +5385,7 @@ Superscripts link to the source at the foot of the page. Vagaro's pages do not s
 
 ### How to compare the price for your salon
 
-Vagaro's base price is per calendar, so count the people who take bookings. To compare like for like: start at £20 a month, add £10 for each additional bookable person (a five-stylist salon is £60, a seven-stylist salon £80), then add the extras you would actually use. A text plan is £15 to £20 a month for 250 to 350 credits, forms are £10, a website £15. Then estimate the marketplace fee: if 6 new clients a month find you on Vagaro and spend £60 each, 20% of £360 is £72 a month. Card fees come on top for both of us. Set the total against our Diary, which is free at any team size and has no fee per client. If colour or the phone is part of the decision, try our colour cost calculator or missed call calculator first; they show whether ColorLab or the AI Receptionist would pay for itself.
+Vagaro's base price is per calendar, so count the people who take bookings. To compare like for like: start at £20 a month, add £10 for each additional bookable person (a five-stylist salon is £60, a seven-stylist salon £80), then add the extras you would actually use. A text plan is £15 to £20 a month for 250 to 350 credits, forms are £10, a website £15. Then estimate the marketplace fee: if 6 new clients a month find you on Vagaro and spend £60 each, 20% of £360 is £72 a month. Card fees come on top for both of us. Set the total against our Diary, which is free at any team size and has no fee per client. If colour or the phone is part of the decision, try our colour cost calculator or missed call calculator first; they show whether ColorLab or the AI Receptionist would pay for itself. Weighing Vagaro against Phorest? Read Phorest vs Vagaro.
 
 ### Questions about Vagaro and Daviana
 
@@ -5260,7 +5399,7 @@ Yes, since 14 July 2026. Vagaro charges a one-time 20% fee when a brand-new cust
 
 #### Does Vagaro have an AI receptionist that answers the phone?
 
-Not by voice, based on what Vagaro publishes. Its Vera Receptionist is a chatbot that replies to messages from your Vagaro listing page and, with a text plan, to SMS. Over SMS it cannot book or reschedule directly; it sends the client a link instead. In the UK it is free for a limited time. Daviana's AI Receptionist answers the phone call by voice and books into the same diary the front desk uses.
+Not by voice, based on what Vagaro publishes. Its Vera Receptionist is a chatbot that replies to messages from your Vagaro listing page and, with a text plan, to SMS. Over SMS it cannot book or reschedule directly; it sends the client a link instead. In the UK it costs £10 a month and needs a paid text plan. Daviana's AI Receptionist answers the phone call by voice and books into the same diary the front desk uses.
 
 #### Am I tied in with Vagaro?
 
@@ -5275,7 +5414,7 @@ We found no colour-weighing or gram-costing feature in Vagaro's UK pricing page 
 - Vagaro: United Kingdom pricing (from £20 a month, included features, cancel any time, 30-day free trial) (checked 2026-10-14)
 - Vagaro Support: plans, pricing and premium features (UK calendar licences, card rates, add-on prices, text plans, Payroll availability) (checked 2026-10-14)
 - Vagaro Support: new customer fees for businesses in the United Kingdom (20% from 14 July 2026) (checked 2026-10-14)
-- Vagaro Support: Vera Receptionist chatbot (what it does, SMS limits, UK pricing) (checked 2026-10-14)
+- Vagaro Support: Vera Receptionist chatbot (what it does, SMS limits, UK pricing) (checked 2026-12-23)
 
 Vagaro is a trademark of its owner. We are not affiliated with, endorsed by or partnered with them. This page reflects publicly available information on the date shown; Vagaro may since have changed what it offers, so check with them directly before deciding.
 
@@ -5400,7 +5539,7 @@ Superscripts link to the sources at the foot of the page.
 - SalonIQ. The closest like-for-like: UK salon software with marketing tools and no marketplace, from £47 a month for a solo stylist plus a setup fee. Ask about the contract: its pricing page says no long-term contracts with 60 days' notice, but its terms set a 12-month initial term. See Daviana vs SalonIQ.
 - Booksy. A flat £40 a month plus £5 per extra team member (plus VAT), no commitment, and a consumer app if you want new clients. See Daviana vs Booksy.
 - Vagaro. A marketplace system with a low UK price: £20 a month for one bookable calendar, plus £10 a month for each extra up to seven licences, and no contract. Since 14 July 2026 it takes a one-time 20% fee when a brand-new client books through its marketplace or partner network (Yelp, Google, Apple Maps). You can avoid the fee by taking your listing off its marketplace, but then new clients cannot find you there. See Daviana vs Vagaro.
-- Daviana. A salon booking system and till that is free for any team size, no marketplace and no minimum term. Where Phorest adds colour through a third-party integration such as Vish, Daviana weighs and costs colour with ColorLab and answers the phone with an AI receptionist, all on the same client record. See Daviana vs Phorest. Weighing Zenoti instead? Read Phorest vs Zenoti.
+- Daviana. A salon booking system and till that is free for any team size, no marketplace and no minimum term. Where Phorest adds colour through a third-party integration such as Vish, Daviana weighs and costs colour with ColorLab and answers the phone with an AI receptionist, all on the same client record. See Daviana vs Phorest. Weighing Zenoti instead? Read Phorest vs Zenoti. Or a lower published price? Read Phorest vs Vagaro.
 
 ### What Phorest still does better
 
@@ -6000,6 +6139,88 @@ Only if retail is a known gap. A takings target is easier to understand and alre
 #### Can a missed target reduce a stylist's pay below the minimum wage?
 
 No. For employed stylists, commission can count towards the minimum wage, but total pay for the hours worked must still reach it whatever happens to the target.
+
+---
+
+## Which salon software has the best memberships and package features in the UK?
+
+Source: https://daviana.app/blog/salon-memberships-packages-software-uk/
+Published: 2026-12-22
+
+For true monthly memberships, Phorest, Fresha and Zenoti bill the client's card each month and track what is left. Timely has no membership feature and uses packages or credits instead. Daviana sells prepaid courses at the till but has no recurring memberships yet. Choose by whether you want monthly billing or paid-up bundles.
+
+### The short answer
+
+- A membership is a monthly charge for an allowance. A package or course is paid once for a fixed number of visits.
+- Phorest has credit, service and discount memberships with recurring billing, and clients can join online or in the salon's own app.
+- Fresha memberships mix services, products and discounts, with a billing cycle and a cancellation notice period you choose.
+- Zenoti adds freeze or skip, family sharing and use across locations, built for spa and salon groups.
+- Timely says it has no membership feature and suggests packages or credits as a workaround.
+- Daviana sells courses and redeems them at the till. It does not run recurring memberships.
+
+Memberships are one of the few ways a salon can make next month's income more predictable. Packages do a similar job with less admin: the client pays now and comes back to use what they bought. Most UK salon systems can do one or the other, and a few can do both well. This guide explains the difference, compares five systems on what they actually offer, and gives you a sum to run on your own prices before you launch either.
+
+### What is the difference between a salon membership and a package?
+
+A membership charges the client's saved card on a cycle, usually monthly, for an allowance that refreshes each time: two blow-dries a month, a monthly facial, a credit to spend, or a standing discount. The client can usually cancel with notice. You get a smaller, steadier income, and you take on failed card payments and cancellations.
+
+A package, often called a course in UK salons, is paid once up front: six laser sessions, five blow-dries, a course of facials. The system counts the sessions down as they are used, and usually has an expiry date. You get the money now, but until the sessions are used you owe the client that time.
+
+### Which UK salon systems have memberships and packages?
+
+|  | Recurring memberships | Packages or courses | How clients pay | Worth knowing |
+| --- | --- | --- | --- | --- |
+| Phorest | Yes: credit, service and discount memberships, open-ended or for a set term | Service memberships give a set number of services each cycle | Recurring billing; clients join and manage it online or in the salon's branded app | Unused credit can roll over if your policy allows; members are flagged so staff spot them. Price by quote |
+| Fresha | Yes: benefits can be services, products or discounts, recurring or one-time | Yes, sold packages are tracked per client | Saved card through Fresha Payments; sold online or at checkout | You set the billing cycle, cancellation notice period and which locations accept it |
+| Zenoti | Yes: unlimited tiers with auto-billing and renewals | Yes, prepaid treatment packages | Auto-billing on a stored card | Freeze or skip, family and friends sharing, use at any location, plus loyalty points. Price by quote |
+| Timely | No membership feature, by Timely's own help centre | Yes: packages, such as 5 blow-dries for £100, and client credit | A payment link, a saved card through TimelyPay with signed consent, or outside Timely | As a workaround you sell the package or credit again each time the client pays |
+| Daviana | No recurring memberships today | Yes: courses of one or more services with a session count and an expiry, usable across your branches | Paid at the till | Courses are redeemed at the till and sit on the client record, so any stylist can see what is left |
+
+Sources, checked 22 December 2026: Phorest: memberships (UK), Phorest support: types of memberships, Fresha: create a membership, Zenoti: memberships and packages and Timely: memberships workaround. Daviana's till and courses are part of the salon booking system and till.
+
+Where each one wins: Phorest has the clearest choice of membership models and lets clients manage their membership themselves, which suits a premium salon building a members' list. Fresha is the most configurable for a small salon that wants to try a membership without a sales call. Zenoti is the strongest for a spa or a group that needs freezes, shared memberships and redemption at every site. Timely suits a salon that is happy with packages. Daviana suits a salon that sells courses and wants them on the same client record as colour history, deposits and visits; if monthly memberships are the centre of your plan, one of the first three will serve you better today.
+
+### Should you sell memberships or packages? A worked example
+
+Use your own numbers. You need the price of the service, how often a regular comes, and the price you would charge.
+
+- Full price per month. A blow-dry at £35, for a client who comes twice a month, is £70.
+- Membership discount. At £60 a month for two blow-dries, the discount is (£70 − £60) ÷ £70 = 14%.
+- The real test. If that client used to come once a month (£35) and the membership brings them in twice (£60), you take £25 more from them each month, even after the discount. If they already came twice, you have given away £10 a month for predictability.
+- The package version. Six blow-dries for £189 is £31.50 each, 10% off. You get £189 today, and you owe six appointments until they are used.
+
+So a membership pays when it adds visits, and a package pays when you want the cash now and the client is happy to commit. Many salons start with a package on their most-repeated service, then test a membership once they know how often their regulars actually come back.
+
+### What should a membership feature handle?
+
+- Consent and cancelling. The client agrees in writing that you can charge their card each cycle, and knows how to cancel and how much notice you need.
+- The allowance. What refreshes each cycle, and what happens to unused sessions or credit.
+- Members at the desk. Members are flagged in the diary and the discount or session applies at the till without anyone remembering it.
+- Failed payments. What happens when a card is declined, and who is told.
+- Branches. Whether a membership bought at one salon works at the others.
+- Reports. Active members, money taken, and sessions you still owe.
+
+### How do you run packages well without monthly billing?
+
+Sell them at the till like any other item, set an expiry the client can see, and keep the session count on the client record, not on a paper card. Book the next session before the client leaves, the same way you would protect a booking with a deposit. A good salon CRM shows the remaining sessions next to visit history and notes, so a stylist who has never met the client can still redeem the right course. For laser, skin and other treatments sold in courses, our guide to booking systems for beauty clinics covers forms and patch tests too.
+
+### Questions salon owners ask
+
+#### Which salon software has the best memberships and package features in the UK?
+
+For monthly memberships billed to a saved card, Phorest, Fresha and Zenoti all have them built in. Zenoti adds freeze or skip and family sharing for groups. Timely says it has no membership feature and suggests packages or credits instead. Daviana sells prepaid courses at the till but does not run recurring memberships today.
+
+#### What is the difference between a salon membership and a package?
+
+A membership charges the client every month for an allowance that refreshes, such as two blow-dries or a credit to spend. A package, or course, is paid once up front for a fixed number of sessions that count down until they are used or expire.
+
+#### Does Timely have salon memberships?
+
+Not as a feature. Timely's own help centre says it does not currently have a feature for managing memberships, and suggests two workarounds: a package for a set number of services, or credit sold to the client each time they pay.
+
+#### Does Daviana have salon memberships?
+
+Not recurring ones. Daviana sells courses: a prepaid bundle of one or more services with a session count and an expiry date, usable across your branches and redeemed at the till. There is no monthly membership billing, so a membership-led salon may be better served by a system built for that.
 
 ---
 
