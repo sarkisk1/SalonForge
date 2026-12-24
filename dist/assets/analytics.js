@@ -41,6 +41,17 @@
   var CONV = /^(\/(es|fr|de|it|ru)\/)?\/?(trial|demo|pricing|free|contact|welcome)\//.test(location.pathname.replace(/^\/(es|fr|de|it|ru)\//, "/"));
   var RECORD = CONV || Math.random() < 0.25;
 
+  // 24 Dec 2026: the trial page prints the owner's mobile and email back to them ("We've texted
+  // a code to +44..."), and that text was readable in replays. Every text node goes through here:
+  // emails and phone numbers are starred out, everything else is recorded as it is.
+  // Anything inside [data-ph-mask] is starred out whole.
+  function maskText(text, el) {
+    if (!text) return text;
+    try { if (el && el.closest && el.closest("textarea, [data-ph-mask]")) return text.replace(/\S/g, "*"); } catch (e) {}
+    return text.replace(/[^\s@<>()]+@[^\s@<>()]+\.[^\s@<>()]+/g, "*****@*****")
+      .replace(/(?:\+|\b0)\d(?:[\s().-]?\d){7,13}/g, "**********");
+  }
+
   var s = document.createElement("script");
   s.async = true; s.src = "https://eu-assets.i.posthog.com/static/array.js";
   s.onload = function () {
@@ -48,11 +59,11 @@
     posthog.init(KEY, {
       api_host: "https://eu.i.posthog.com", ui_host: "https://eu.posthog.com",
       defaults: "2025-05-24", persistence: "sessionStorage", person_profiles: "identified_only",
-      // Session replay (masked inputs — phone/email/name are never recorded): every visit to a
+      // Session replay (typed text masked; phone numbers and emails printed on the page starred out by maskText): every visit to a
       // conversion page (trial/demo/pricing/free/contact, any language), 1 in 4 elsewhere, so the
       // replay quota lasts the month. Heatmaps ride on the same stream.
       disable_session_recording: !RECORD, respect_dnt: true, capture_pageview: true, capture_pageleave: true,
-      session_recording: { maskAllInputs: true, maskTextSelector: "input, textarea, [data-ph-mask]", recordCrossOriginIframes: false },
+      session_recording: { maskAllInputs: true, maskTextSelector: "*", maskTextFn: maskText, recordCrossOriginIframes: false },
       enable_heatmaps: true,
       before_send: function (ev) { if (ev && ev.event === "$pageview") window.__phPV = true; return ev; },
       autocapture: { dom_event_allowlist: ["click", "submit"], capture_copied_text: false },
