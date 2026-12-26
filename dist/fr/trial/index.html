@@ -1748,10 +1748,13 @@ body>.tr-wrap.tr-foot{flex:1 0 auto;width:100%;display:flex;flex-direction:colum
 <script id="tr-missing">/* 26 Oct 2026: the browser's own "fill this in" bubble is easy to miss on a phone, so a press on
    Get set up with a field left empty (usually team size) did nothing visible. Show it next to the field instead. */
 (function(){var f=document.getElementById("tr-form");if(!f)return;var T={fill:"Merci de remplir ce champ",choose:"Merci de choisir une option"},busy=0;
-function clear(el){el.classList.remove("tr-miss");var m=el.parentNode.querySelector(".tr-missmsg");if(m)m.remove();}
+/* 26 Dec 2026: a phone number of the wrong length was also told "fill this in"; show the box's own message
+   (intl-phone.js). Phone boxes sit in a row with the country picker, so their message goes under the whole row. */
+function row(el){return el.closest(".sf-tel")||el;}
+function clear(el){var r=row(el),m=r.parentNode.querySelector(".tr-missmsg"),b=r===el?el:r.querySelector("input");b.classList.remove("tr-miss");if(m)m.remove();}
 f.addEventListener("invalid",function(e){var el=e.target;e.preventDefault();el.classList.add("tr-miss");
- if(!el.parentNode.querySelector(".tr-missmsg")){var m=document.createElement("p");m.className="tr-missmsg";m.setAttribute("role","alert");
-  m.textContent=el.tagName==="SELECT"?T.choose:T.fill;el.insertAdjacentElement("afterend",m);}
+ var r=row(el),m=r.parentNode.querySelector(".tr-missmsg");if(!m){m=document.createElement("p");m.className="tr-missmsg";m.setAttribute("role","alert");r.insertAdjacentElement("afterend",m);}
+ m.textContent=el.validity.customError?el.validationMessage:el.tagName==="SELECT"?T.choose:T.fill;
  if(busy)return;busy=1;setTimeout(function(){busy=0;},0);
  el.scrollIntoView({block:"center",behavior:"smooth"});try{el.focus({preventScroll:true});}catch(_){}
  try{var go=function(){posthog.capture("trial_form_invalid",{field:el.id||el.name});};if(window.posthog)go();else if(window.sfLater)sfLater(function(){if(window.posthog)go();});}catch(_){}
