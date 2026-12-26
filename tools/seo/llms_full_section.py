@@ -2,7 +2,7 @@
 """Print one dist page as a markdown section for dist/llms-full.txt.
 
     python3 tools/seo/llms_full_section.py dist/compare/daviana-vs-vagaro/index.html
-    python3 tools/seo/llms_full_section.py --check        # list pages missing from llms-full.txt
+    python3 tools/seo/llms_full_section.py --check        # list pages and product FAQ answers missing from llms-full.txt
     python3 tools/seo/llms_full_section.py --drift        # list sections that no longer match the live page
 
 The section follows the existing llms-full.txt shape: "## <H1>", Source,
@@ -162,15 +162,54 @@ def section(path):
     return "\n".join(head) + "\n\n" + "\n\n".join(body) + "\n"
 
 
+FAQ_PAGES = ("diary", "ai-receptionist", "colorlab", "bar", "performance",
+             "tools/missed-call-calculator", "tools/colour-cost-calculator")
+
+
+def faq_section(page, title):
+    """A product or tool page's FAQPage JSON-LD as a "## <title>" block."""
+    out = [f"## {title}", "", f"Source: {SITE}/{page}/", ""]
+    for q, a in faqs(page):
+        out += [f"### {q}", "", a, ""]
+    return "\n".join(out)
+
+
+def faqs(page):
+    src = Path("dist", page, "index.html").read_text()
+    found = []
+
+    def walk(x):
+        if isinstance(x, list):
+            for v in x:
+                walk(v)
+        elif isinstance(x, dict):
+            if x.get("@type") == "FAQPage":
+                for q in x["mainEntity"]:
+                    found.append((clean(q["name"]), clean(re.sub(r"<[^>]+>", "", q["acceptedAnswer"]["text"]))))
+            else:
+                for v in x.values():
+                    walk(v)
+    for block in re.findall(r"<script[^>]*ld\+json[^>]*>(.*?)</script>", src, re.S):
+        walk(json.loads(block))
+    return found
+
+
 def check():
     full = Path("dist/llms-full.txt").read_text()
     missing = []
+    norm = _norm(full)
+    for page in FAQ_PAGES:
+        pairs = faqs(page)
+        if not pairs:
+            missing.append(f"{SITE}/{page}/ has no FAQPage")
+        missing += [f"{SITE}/{page}/ FAQ: {q}" for q, a in pairs
+                    if f"### {q}" not in full or _norm(a) not in norm]
     for d in ("blog", "compare"):
         for p in sorted(Path("dist", d).glob("*/index.html")):
             url = f"{SITE}/{d}/{p.parent.name}/"
             if f"Source: {url}" not in full:
                 missing.append(url)
-    print("\n".join(missing) or "llms-full.txt covers every /blog/ and /compare/ page")
+    print("\n".join(missing) or "llms-full.txt covers every /blog/ and /compare/ page and product FAQ")
     return 1 if missing else 0
 
 

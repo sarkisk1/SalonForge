@@ -2,7 +2,7 @@
 
 Everything below is published at https://daviana.app and may be quoted with attribution to Daviana.
 
-Last updated: 2026-12-08. Contents: what Daviana is; every journal post, newest first; every comparison with other salon software; the product and pricing FAQs.
+Last updated: 2026-12-26. Contents: what Daviana is; every journal post, newest first; every comparison with other salon software; the product and pricing FAQs.
 
 ## What Daviana is
 
@@ -15,6 +15,8 @@ Daviana is one connected system that runs a whole salon. Its five products read 
 - **Daviana Performance** (https://daviana.app/performance/): the team app for salon staff. Live revenue, leaderboards, commission, self-employed settlement and tips for every stylist, read straight from the sales the salon already rang up. Included free with the Diary.
 
 Daviana is for hair, nail and beauty salons, from one person working alone to a group with several branches. The Diary is free for any team size. ColorLab is for salons doing colour work.
+
+Daviana runs as an app: Mac or Windows on the front desk computer, and the free DavianaGo app on iPhone (App Store) and Android (Google Play) for the team.
 
 Daviana is free: the Diary (booking diary, till, client record and online booking, with email and app reminders) costs nothing for any team size, and Bar and Performance come with it. You pay only for the extras you switch on: texts 6p each, the AI Receptionist £60 a month, ColorLab £80 a month. All prices include VAT. No commission on bookings, no lock-in. Card payments through Daviana: 1.85% + 10p in person, 1.95% + 20p online, plus VAT. Full details: https://daviana.app/pricing/ . Start free, no card: https://daviana.app/trial/
 
@@ -6349,7 +6351,7 @@ Yes. It was built for a group, not retrofitted to one. Each salon gets its own d
 
 ### What do I need to run it?
 
-The diary, till and reporting run on what you already have: it works in a web browser and on iOS.
+A computer or phone you already have. Install Daviana on a Mac or Windows computer for the front desk, and your team can use the free DavianaGo app on an iPhone or Android phone. You sign up on our website, then download the app and log in.
 
 ### Is Daviana a good booking system for nail and beauty salons?
 
@@ -6441,6 +6443,66 @@ Use the free salon colour cost calculator. It works from your own spend, not ind
 
 ---
 
+## Questions about Daviana Bar, drinks ordering for the salon floor
+
+Source: https://daviana.app/bar/
+
+### What is Daviana Bar?
+
+Daviana Bar is drinks ordering for the salon floor. Tap a coffee, tea or a glass of something for the client in the chair and it posts to their bill at that salon's price and deducts the stock, to the ingredient, the moment you tap. It is part of Daviana Diary, so the drink sits on the same client record, till and stock count as the haircut.
+
+### How much does Bar cost?
+
+Nothing extra. Bar comes with Daviana Diary, which is free for any team size. You pay only for the extras you switch on: texts are 6p each, the AI Receptionist is £60 a month and ColorLab is £80 a month, including VAT. See pricing.
+
+### How does Bar deduct stock for each drink?
+
+Every drink has a recipe. An Americano takes a coffee pod, a cappuccino a pod and 150 ml of milk, a tea four grams. Fractions build up quietly and whole units come off the count, so the number on the shelf matches the number in the system.
+
+### Will reception still have to remember who had a drink?
+
+No. The drink lands on the client's bill as its own line the moment it is sent, at the right price for that salon. There is no paper chit and no free-text note, so it is already on the bill when the client gets to the desk.
+
+### What happens if a drink is taken off a bill?
+
+Bar catches it. If a drink is removed or zeroed before checkout, it records who did it, for which client and how much, and puts it in a plain daily report. Complimentary drinks are fine; they are just visible. Our guide to salon stock going missing covers the wider leaks.
+
+### Does Bar remember a client's usual drink?
+
+Yes. Bar reads who has just checked in from the diary and offers their usual, learned from what they ordered last time, such as an Americano with oat milk. The team does not have to remember it.
+
+---
+
+## Questions about Daviana Performance, the team app
+
+Source: https://daviana.app/performance/
+
+### What is Daviana Performance?
+
+Daviana Performance is the team app for salon staff: live revenue, targets, leaderboards, commission, self-employed settlement and tips for every stylist. It reads every sale, appointment and tip straight from Daviana Diary, so there are no exports and nothing is typed twice.
+
+### How much does Performance cost?
+
+Nothing extra. Performance is included with Daviana Diary, which is free for any team size. You pay only for the extras you switch on: texts are 6p each, the AI Receptionist is £60 a month and ColorLab is £80 a month, including VAT. See pricing.
+
+### How does Performance work out commission?
+
+A running commission ledger builds itself from every sale. Commission can be a flat rate on services, tiered on retail products, with overrides by category, and employed rates and self-employed settlement sit side by side. It gives you the commission figure for pay day; it does not run payroll itself. Our guide to a fair salon commission structure covers the common models.
+
+### Does it work for self-employed stylists and chair renters?
+
+Yes. Self-employed stylists settle in the app at their agreed split, so there is no reconciliation call and no mismatched totals at the end of the week. More in our guide to salon software for self-employed stylists.
+
+### How do stylists see their tips?
+
+Tips come in from the card reader on their own, read-only from Stripe, so each stylist sees exactly what they made and which client left it. See how salon tips software works.
+
+### How are stylist targets set?
+
+From each stylist's real history, not a round guess: the best of last month or the same month last year, plus a stretch for seniority. Every stylist opens the app to their own number for the day and the month so far.
+
+---
+
 ## Questions about Daviana pricing
 
 Source: https://daviana.app/pricing/
@@ -6456,6 +6518,50 @@ Yes. The Diary is free on its own, and each extra is priced on its own. They sha
 ### Does Daviana charge commission on bookings?
 
 No. The Diary is free, and what you pay for extras does not change with the number of bookings you take. If you take card payments through Daviana, there is a fee on each card payment: 1.85% + 10p in person and 1.95% + 20p online, plus VAT, with Stripe's own charges included. Client lists are not marketed to other salons.
+
+---
+
+## Questions about the missed call calculator
+
+Source: https://daviana.app/tools/missed-call-calculator/
+
+### How do I find out how many calls my salon misses?
+
+Your phone system keeps a call log, and it will show answered and unanswered calls by day and hour. Look at a Saturday specifically — missed calls cluster in the busiest hours, which are also the hours nobody has a spare hand.
+
+### Do people really not call a salon back?
+
+Some do, particularly existing clients who want their own stylist. New clients generally do not — they are choosing a salon, not chasing one, and there is another number in the search results. That is why the calculator lets you set the call-back rate yourself rather than assuming it.
+
+### Is voicemail not enough?
+
+Voicemail catches the message but not the booking. It also puts the work back on the caller at the exact moment they were ready to commit. Most salons find the voicemail box has far fewer messages in it than they had missed calls.
+
+### Does this calculator send my numbers anywhere?
+
+No. It runs entirely in your browser, nothing is submitted, and there is no form to fill in to see the result.
+
+---
+
+## Questions about the colour cost calculator
+
+Source: https://daviana.app/tools/colour-cost-calculator/
+
+### What is a good colour cost percentage for a salon?
+
+Many owners aim to keep colour product cost under about 10% of the colour service price. The more useful comparison is against your own number last quarter — the direction of travel tells you more than the absolute figure, because a salon doing mostly blonde work will sit higher than one doing mostly root touch-ups.
+
+### Should I include developer in the spend figure?
+
+Yes. Developer is a real part of what goes in the bowl and leaving it out will understate your cost per head noticeably. Leave out foils, gloves, tools and anything you would not weigh.
+
+### Why is my cost per head different from what my supplier quotes?
+
+A supplier quotes the cost of a tube. Your cost per head depends on how much of that tube actually goes on a head versus down the plughole, which is the part no invoice can show you.
+
+### Does this calculator store my figures?
+
+No. It runs in your browser only, nothing is sent anywhere, and there is no form to fill in.
 
 ---
 

@@ -20,6 +20,7 @@ Daviana is for hair, nail and beauty salons, from one person working alone to a 
 ## Key facts
 - 19,949 colour formulas weighed and costed to date.
 - Running inside 6 salons, London to Saudi Arabia; partner salons in 5 countries.
+- Runs as an app: Daviana for Mac or Windows on the front desk computer, and the free DavianaGo app on iPhone (App Store) and Android (Google Play) for the team.
 - Products share one record — booking a client in the diary is the same record the colour and the till read.
 - A live demonstration line anyone can ring, no signup: +44 7460 096908.
 - Daviana Diary is free for any team size, no card: https://daviana.app/trial/
